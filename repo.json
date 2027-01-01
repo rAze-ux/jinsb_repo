@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "467 unique packages from 27 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-01 19:14 UTC",
+  "description": "467 unique packages from 27 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-01 19:24 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -2759,12 +2759,12 @@
     {
       "id": "gravity",
       "name": "Gravity",
-      "version": "1.0.40",
+      "version": "1.0.43",
       "author": "killed.wtf",
       "description": "In-place UIKit gravity for Home Screen icons, with bounded rebuilds, tilt, shake toggle, and page and rotation recovery. / Твик для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的插件。",
       "section": "Home Screen",
-      "file": "https://jinsb.killed.wtf/packages/gravity-1.0.40.json",
-      "sha256": "3e38bf9347395e8a8642bf0ce5e2ddb10caa20eddecf2931f979d1e257af43c5"
+      "file": "https://jinsb.killed.wtf/packages/gravity-1.0.43.json",
+      "sha256": "2da7572197fb0ed03c065af42b80a0bb1cc87b828dee43e4df49f3a1252ec705"
     },
     {
       "id": "com.mrp0tat00.gravitylite",
@@ -3191,9 +3191,9 @@
       "author": "VityaIG1",
       "description": "Meet up to ten Home Screen cats. Pick them up, set them on icons, or watch them roam and do Dock parkour. / Твик для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的插件。",
       "section": "Home Screen",
-      "file": "https://vityaig1.github.io/VityaRepo/packages/com.vityaig1.tilcayo-2.0.json",
+      "file": "https://vityaig1.github.io/VityaRepo/repo/packages/com.vityaig1.tilcayo-2.0.json",
       "sha256": "eb208dd7c9c2a2a4b4e55ae94f979e49a4b90c38f7e7f6d7a20257d8a188429a",
-      "icon": "https://vityaig1.github.io/VityaRepo/icons/com.vityaig1.tilcayo.png"
+      "icon": "https://vityaig1.github.io/VityaRepo/repo/icons/com.vityaig1.tilcayo.png"
     },
     {
       "id": "aoiw.snowfall",
