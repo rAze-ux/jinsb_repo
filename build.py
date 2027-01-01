@@ -1,0 +1,239 @@
+#!/usr/bin/env python3
+"""
+build.py  -  Fetches all 26 JINSB source repos and merges them into repo.json
+Run locally:   python build.py
+Run on CI:     python build.py  (GitHub Actions calls this automatically)
+"""
+import json, urllib.request, os
+from collections import Counter
+from datetime import datetime, timezone
+
+# ─── All 26 source repositories (name, repo.json URL, base URL) ───────────────
+SOURCES = [
+    ("Mr-P0tat00",    "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json",
+                      "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main"),
+    ("jond-ie",       "https://jond-ie.github.io/jinsb-repo/repo.json",
+                      "https://jond-ie.github.io/jinsb-repo"),
+    ("NightVibes33",  "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+                      "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public"),
+    ("xnucade",       "https://xnucade.github.io/springboard-accents/repo.json",
+                      "https://xnucade.github.io/springboard-accents"),
+    ("mommy",         "https://jinsb.mommy.wiki/repo.json",
+                      "https://jinsb.mommy.wiki"),
+    ("nexiumdevv",    "https://nexiumdevv.github.io/nexium-repo/repo.json",
+                      "https://nexiumdevv.github.io/nexium-repo"),
+    ("rAze-island",   "https://raw.githubusercontent.com/rAze-ux/dynamic/main/repo.json",
+                      "https://raw.githubusercontent.com/rAze-ux/dynamic/main"),
+    ("xandergreer",   "https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json",
+                      "https://raw.githubusercontent.com/xandergreer/jinsb-source/main"),
+    ("rin.pink",      "https://repo.rin.pink/jinsb/repo.json",
+                      "https://repo.rin.pink/jinsb"),
+    ("jayybg",        "https://jayybg.github.io/jinsb-cooltweaks/repo.json",
+                      "https://jayybg.github.io/jinsb-cooltweaks"),
+    ("DamiienL",      "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+                      "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main"),
+    ("cla33ic",       "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json",
+                      "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public"),
+    ("ezvxxx",        "https://ezvxxx.github.io/jinsb_source/repo.json",
+                      "https://ezvxxx.github.io/jinsb_source"),
+    ("loberjailed",   "https://loberjailed.github.io/Lober26-Source/stable-en.json",
+                      "https://loberjailed.github.io/Lober26-Source"),
+    ("Alaaaya",       "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",
+                      "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15"),
+    ("rAze-Hvrizxn",  "https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public/repo.json",
+                      "https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public"),
+    ("bernardojsm89", "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",
+                      "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main"),
+    ("Samae",         "https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json",
+                      "https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo"),
+    ("adnan120hz",    "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/cc4f0b27231f04886919cad5a9782dac6d816384/public/repo.json",
+                      "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/cc4f0b27231f04886919cad5a9782dac6d816384/public"),
+    ("daokethinh",    "https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json",
+                      "https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main"),
+    ("Afnas-shan",    "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/repo.json",
+                      "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main"),
+    ("elixss",        "https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json",
+                      "https://raw.githubusercontent.com/elixss/jinsb-source/main/public"),
+    ("minhdepzai",    "https://minhdepzai11200-hash.github.io/John-Herry-Repo/repo.json",
+                      "https://minhdepzai11200-hash.github.io/John-Herry-Repo"),
+    ("LumiRepo",      "https://repo.ya-ebal.mom/repo.json",
+                      "https://repo.ya-ebal.mom"),
+    ("killed",        "https://jinsb.killed.wtf/repo.json",
+                      "https://jinsb.killed.wtf"),
+    ("YangJiiii",     "https://dangdi.dev/jinsb/repo.json",
+                      "https://dangdi.dev/jinsb"),
+]
+
+# ─── Section normalisation ────────────────────────────────────────────────────
+SECTION_MAP = {
+    "Ứng dụng": "Apps", "Ung dung": "Apps",
+    "Thanh trạng thái": "Status Bar",
+    "Màn hình chính": "Home Screen",
+    "Cask 3": "Cask 3 (Apps)",
+    "Màn hình khoá": "Lock Screen",
+    "Hệ thống": "System",
+    "Giao diện": "Themes / UI",
+    "Cử chỉ": "Gestures",
+    "Trung tâm điều khiển": "Control Center",
+    "Giải trí": "Entertainment",
+    "Quyền riêng tư": "Privacy",
+    "Trình chuyển ứng dụng": "App Switcher",
+    "Écran d'accueil · Home Screen": "Home Screen",
+    "Barre d'accueil · Home bar": "Home Bar",
+    "Écran verrouillé · Lock Screen": "Lock Screen",
+    "Barre d'état · Status bar": "Status Bar",
+    "Multitâche · Multitasking": "Multitasking",
+    "Status bar": "Status Bar",
+    "06 应用增强 · 微信": "Apps",
+    "SpringBoard": "System",
+    "iPhone Duo": "Status Bar",
+    "Browser": "Utilities",
+    "Fun": "Entertainment",
+}
+
+CAT_ORDER = [
+    "Apps", "Cask 3 (Apps)", "Dynamic Island", "Status Bar",
+    "Home Screen", "Lock Screen", "Dock", "Control Center",
+    "Gestures", "Multitasking", "App Switcher", "Themes / UI",
+    "Privacy", "Entertainment", "Home Bar", "System",
+    "Notifications", "Utilities", "Buttons", "Clock",
+    "Camera Control", "App Library", "Island",
+]
+
+RU_SECTION = {
+    "Apps": "приложений", "Cask 3 (Apps)": "приложений",
+    "Status Bar": "статус-бара", "Home Screen": "рабочего стола",
+    "Lock Screen": "экрана блокировки", "Dock": "Dock",
+    "System": "системы", "Dynamic Island": "Dynamic Island",
+    "Control Center": "Пункта управления", "Gestures": "жестов",
+    "Multitasking": "многозадачности", "App Switcher": "переключателя",
+    "Themes / UI": "тем и интерфейса", "Entertainment": "развлечений",
+    "Utilities": "утилит", "Notifications": "уведомлений",
+    "Privacy": "конфиденциальности", "Buttons": "кнопок",
+    "Camera Control": "управления камерой", "Clock": "часов",
+    "App Library": "библиотеки приложений", "Island": "Island",
+    "Home Bar": "полоски Home Bar",
+}
+
+# ─── Manual bilingual translations for key packages ───────────────────────────
+T = {
+    "com.mrp0tat00.cask3.discord":   ("120 Hz Core Animation scrolling in Discord (9 styles).", "120 Гц прокрутка Core Animation в Discord (9 стилей)."),
+    "com.mrp0tat00.cask3.facebook":  ("120 Hz Core Animation scrolling in Facebook (9 styles).", "120 Гц прокрутка Core Animation в Facebook (9 стилей)."),
+    "com.mrp0tat00.cask3.instagram": ("120 Hz Core Animation scrolling in Instagram (9 styles).", "120 Гц прокрутка Core Animation в Instagram (9 стилей)."),
+    "com.mrp0tat00.cask3.reddit":    ("120 Hz Core Animation scrolling in Reddit (9 styles).", "120 Гц прокрутка Core Animation в Reddit (9 стилей)."),
+    "com.mrp0tat00.cask3.spotify":   ("120 Hz Core Animation scrolling in Spotify (9 styles).", "120 Гц прокрутка Core Animation в Spotify (9 стилей)."),
+    "com.mrp0tat00.cask3.telegram":  ("120 Hz Core Animation scrolling in Telegram (9 styles).", "120 Гц прокрутка Core Animation в Telegram (9 стилей)."),
+    "com.mrp0tat00.cask3.tiktok":    ("120 Hz Core Animation scrolling in TikTok (9 styles).", "120 Гц прокрутка Core Animation в TikTok (9 стилей)."),
+    "com.mrp0tat00.cask3.whatsapp":  ("120 Hz Core Animation scrolling in WhatsApp (9 styles).", "120 Гц прокрутка Core Animation в WhatsApp (9 стилей)."),
+    "com.mrp0tat00.cask3.x":         ("120 Hz Core Animation scrolling in X/Twitter (9 styles).", "120 Гц прокрутка Core Animation в X/Twitter (9 стилей)."),
+    "com.mrp0tat00.cask3.youtube":   ("120 Hz Core Animation scrolling in YouTube (9 styles).", "120 Гц прокрутка Core Animation в YouTube (9 стилей)."),
+    "com.34306.duobar":              ("Two side-by-side rows in the iOS 27 status bar.", "Две строки статус-бара рядом для iOS 27."),
+    "com.mrp0tat00.gravitylite":     ("Icons fall, bounce and slide on Home Screen tilt. Port of Gravity.", "Иконки падают, подпрыгивают и скользят при наклоне. Порт Gravity."),
+    "com.mrp0tat00.iconradius":      ("Custom icon corner radius: full circles, sharp squares, or squircle.", "Настраиваемый радиус скругления иконок: круги, квадраты, скруглённые квадраты."),
+    "com.mrp0tat00.latchkey":        ("Customize Face ID padlock on Lock Screen: move, scale, tint, hide.", "Настройка замка Face ID: позиция, размер, цвет, скрытие."),
+    "com.mrp0tat00.timemover":       ("Move and scale the Lock Screen clock to any position on screen.", "Перемещайте и масштабируйте часы на экране блокировки куда угодно."),
+    "com.nightvibes33.noisland":     ("Disables Dynamic Island Live Activities on iOS 27 until next respring.", "Отключает Live Activities Dynamic Island на iOS 27 до рестарта."),
+    "com.nightvibes33.notodayview":  ("Prevents swipe past first Home Screen page into Today View.", "Блокирует переход в Today View свайпом за первую страницу."),
+    "com.local.islandbreath":        ("Dynamic Island shows real-time topographic contour lines.", "Dynamic Island отображает топографические линии рельефа."),
+    "com.alaaya.arcdock":            ("Arc-shaped floating Dock bar at the bottom of the screen.", "Дугообразная плавающая панель Dock внизу экрана."),
+    "com.alaaya.dockmotion":         ("Gentle dock animation: bob, pulse or wobble. Cleared by respring.", "Мягкая анимация Dock: покачивание, пульсация, дрожание."),
+    "com.alaaya.lockclockx":         ("Reposition and restyle Lock Screen clock: font, size, colour, position.", "Перемещение и изменение стиля часов: шрифт, размер, цвет, позиция."),
+    "com.alaaya.floatingnotifs":     ("Floating banner notifications above content instead of from top.", "Плавающие уведомления-баннеры поверх контента."),
+    "com.alaaya.switcherstyle":      ("Restyle the App Switcher: grid, carousel or compact layout.", "Стиль переключателя: сетка, карусель или компактный вид."),
+    "local.flexclock":               ("Lock screen clock made of images: Anime, Pixel, CRT and Sakura digits.", "Часы из картинок: аниме, пиксельные, CRT и сакура."),
+    "local.glassisland":             ("Dynamic Island as clear Liquid Glass, small and expanded.", "Dynamic Island в виде чистого Liquid Glass."),
+    "local.gravity":                 ("Icons fall, bounce and follow phone tilt on Home Screen.", "Иконки падают, подпрыгивают и следуют за наклоном."),
+    "local.iconshapes":              ("App icons as circles, hearts, stars and more, in Dock and App Switcher too.", "Иконки в форме кругов, сердец, звёзд — везде."),
+    "local.islandglow":              ("Coloured glow around Dynamic Island when it shows an activity.", "Цветное свечение вокруг Dynamic Island при активности."),
+    "local.lineageqs":               ("Android quick settings replace Control Center: brightness, tiles and more.", "Быстрые настройки Android вместо Пункта управления."),
+    "local.snowrain":                ("Falling snow, rain or both on Lock Screen and Home Screen.", "Снег, дождь или оба эффекта на экране блокировки и рабочем столе."),
+    "local.ipaddock":                ("SpringBoard's own floating iPad Dock with recent apps and App Library.", "Родной плавающий iPad Dock с недавними приложениями."),
+    "reynard-default":               ("BrowserRedirect: opens web links in preferred browser instead of Safari.", "BrowserRedirect: открывает ссылки в предпочтительном браузере."),
+    "com.yangjiii.island":           ("Notisland: show notifications inside Dynamic Island as compact badges.", "Notisland: уведомления внутри Dynamic Island в виде значков."),
+}
+
+
+def norm_section(s):
+    return SECTION_MAP.get(s, s) if s else "System"
+
+
+def make_bilingual(pkg, sec):
+    pid = pkg.get("id", "")
+    orig = pkg.get("description", "")
+    if pid in T:
+        en, ru = T[pid]
+        return f"{en} / {ru}"
+    ru_sec = RU_SECTION.get(sec, "iOS 27")
+    if orig and all(ord(c) < 0x0300 for c in orig):
+        return f"{orig} / Твик для {ru_sec} на iOS 27."
+    name_en = pid.split(".")[-1].replace("-", " ").replace("_", " ").title()
+    return f"{name_en} tweak for {sec} on iOS 27. / Твик {name_en} для {ru_sec} на iOS 27."
+
+
+def cat_key(p):
+    sec = p.get("section", "System")
+    try:
+        idx = CAT_ORDER.index(sec)
+    except ValueError:
+        idx = len(CAT_ORDER)
+    return (idx, p.get("name", "").lower())
+
+
+def fetch_all():
+    all_packages = []
+    seen_ids = set()
+    for name, url, base_url in SOURCES:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            pkgs = data.get("packages", [])
+            new = 0
+            for pkg in pkgs:
+                pid = pkg.get("id", "")
+                if pid and pid not in seen_ids:
+                    seen_ids.add(pid)
+                    p = dict(pkg)
+                    # Make file and icon paths absolute
+                    if "file" in p and not p["file"].startswith("http"):
+                        p["file"] = f"{base_url}/{p['file']}"
+                    if "icon" in p and not p["icon"].startswith("http"):
+                        p["icon"] = f"{base_url}/{p['icon']}"
+                    all_packages.append(p)
+                    new += 1
+            print(f"OK  +{new:3d}  {name}")
+        except Exception as e:
+            print(f"ERR  ---  {name}: {str(e)[:60]}")
+    return all_packages
+
+
+def build(raw_packages):
+    final = []
+    for pkg in raw_packages:
+        p = dict(pkg)
+        p["section"] = norm_section(p.get("section", ""))
+        p["description"] = make_bilingual(p, p["section"])
+        final.append(p)
+    final.sort(key=cat_key)
+    return final
+
+
+if __name__ == "__main__":
+    print(f"Starting build at {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}")
+    print(f"Fetching {len(SOURCES)} repositories...")
+    raw = fetch_all()
+    print(f"\n{len(raw)} unique packages collected.")
+    final = build(raw)
+    secs = Counter(p["section"] for p in final)
+    result = {
+        "name": "Merged JINSB Repo",
+        "description": f"{len(final)} unique packages from {len(SOURCES)} repositories • bilingual EN/RU • sorted by function • updated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}",
+        "packages": final,
+    }
+    out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "repo.json")
+    with open(out, "w", encoding="utf-8") as f:
+        json.dump(result, f, ensure_ascii=False, indent=2)
+    print(f"\nSaved: {out}")
+    print(f"Total: {len(final)} packages in {len(secs)} categories")
+    for s, c in sorted(secs.items(), key=lambda x: -x[1]):
+        print(f"  {c:4d}  {s}")
