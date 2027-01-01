@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "479 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-01 23:10 UTC",
+  "description": "479 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-01 23:15 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -4809,7 +4809,7 @@
       "description": "Material edge-swipe back gesture: a glass drop with an arrow follows your finger from the screen edge. Works on the Home Screen and, added to an app from the settings screen, inside that app. / Твик для жестов на iOS 27. / 适用于 iOS 27 手势的插件。",
       "section": "Gestures",
       "file": "https://vityaig1.github.io/VityaRepo/repo/packages/com.vityaig1.backdrop-1.0.json",
-      "sha256": "e83783c8464b09c425c1af8d49060163f3b871d4005ead9b70382a0813b5241b",
+      "sha256": "4b9d23b73bf72422ffe3421f449903da2a71afc280b5b942c9b9c8ee339caa81",
       "icon": "https://vityaig1.github.io/VityaRepo/repo/icons/com.vityaig1.backdrop.png"
     },
     {
