@@ -1,11 +1,11 @@
 # Auto-update JINSB merged repo from 26 sources
-# Runs every 6 hours and commits updated repo.json
+# Runs every 15 minutes and commits updated repo.json
 
 name: Update Merged JINSB Repo
 
 on:
   schedule:
-    - cron: "0 */6 * * *"  # every 6 hours
+    - cron: "*/15 * * * *"  # every 15 minutes
   workflow_dispatch:  # manual trigger
 
 jobs:
