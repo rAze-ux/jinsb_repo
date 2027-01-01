@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build.py  -  Fetches all 27 JINSB source repos and merges them into repo.json
+build.py  -  Fetches all 28 JINSB source repos and merges them into repo.json
 Run locally:   python build.py
 Run on CI:     python build.py  (GitHub Actions calls this automatically)
 """
@@ -8,7 +8,7 @@ import json, urllib.request, os
 from collections import Counter
 from datetime import datetime, timezone
 
-# ─── All 27 source repositories (name, repo.json URL, base URL) ───────────────
+# ─── All 28 source repositories (name, repo.json URL, base URL) ───────────────
 SOURCES = [
     ("Mr-P0tat00",    "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json",
                       "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main"),
@@ -64,6 +64,8 @@ SOURCES = [
                       "https://dangdi.dev/jinsb"),
     ("Tilcayo",       "https://vityaig1.github.io/VityaRepo/repo/repo.json",
                       "https://vityaig1.github.io/VityaRepo/repo"),
+    ("meowfox",       "https://jinsb.meowfox.net/repo.json",
+                      "https://jinsb.meowfox.net"),
 ]
 
 # ─── Section normalisation ────────────────────────────────────────────────────
