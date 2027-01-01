@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "455 unique packages from 26 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-01 15:18 UTC",
+  "description": "455 unique packages from 26 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-01 15:38 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -2745,12 +2745,12 @@
     {
       "id": "gravity",
       "name": "Gravity",
-      "version": "1.0.39",
+      "version": "1.0.40",
       "author": "killed.wtf",
       "description": "In-place UIKit gravity for Home Screen icons, with bounded rebuilds, tilt, shake toggle, and page and rotation recovery. / Твик для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的插件。",
       "section": "Home Screen",
-      "file": "https://jinsb.killed.wtf/packages/gravity-1.0.39.json",
-      "sha256": "2463351611dddd9f9a2c5a1b6282c421a779b37787d7993829ba5b25d7c2fcf5"
+      "file": "https://jinsb.killed.wtf/packages/gravity-1.0.40.json",
+      "sha256": "3e38bf9347395e8a8642bf0ce5e2ddb10caa20eddecf2931f979d1e257af43c5"
     },
     {
       "id": "com.mrp0tat00.gravitylite",
@@ -3788,12 +3788,12 @@
     {
       "id": "com.jxyytf.slidetounlock",
       "name": "Slide to Unlock",
-      "version": "1.0",
+      "version": "1.1",
       "author": "jxyytf",
       "description": "The classic slider is back on the lock screen: glass, the original look or only the text, with your own words and colors. / Твик для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的插件。",
       "section": "Lock Screen",
-      "file": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.slidetounlock-1.0.json",
-      "sha256": "86dc5f81b445367e201b96b4b1929019d985a1ed1ac994d4e45cb5212a66469a",
+      "file": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.slidetounlock-1.1.json",
+      "sha256": "63b4ef0bd5b9e6a0c78680fae4acb1d5487f5aa53dc8936a03e5af3e82ce98c2",
       "icon": "https://jayybg.github.io/jinsb-cooltweaks/icons/com.jxyytf.slidetounlock.png"
     },
     {
@@ -7570,12 +7570,12 @@
     {
       "id": "com.jxyytf.zeppelin",
       "name": "Zeppelin Reborn",
-      "version": "1.0",
+      "version": "1.1",
       "author": "jxyytf",
       "description": "Your own text or emoji next to the clock, a gradient status bar, and hearts, stars or dots as signal bars. / Твик для системы на iOS 27. / 适用于 iOS 27 系统的插件。",
       "section": "System",
-      "file": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.zeppelin-1.0.json",
-      "sha256": "4bccc906c2494f19dcd25d25d1420a36f0c92272e3457ca73ee6e062d0783879",
+      "file": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.zeppelin-1.1.json",
+      "sha256": "43e562789183700422a2c1bf282c82b22c0f71decd36fac15f4daa56761501ce",
       "icon": "https://jayybg.github.io/jinsb-cooltweaks/icons/com.jxyytf.zeppelin.png"
     },
     {
