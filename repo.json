@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "480 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-01 23:30 UTC",
+  "description": "480 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-01 23:45 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -4817,10 +4817,10 @@
       "name": "Backdrop",
       "version": "1.0",
       "author": "VityaIG1",
-      "description": "Material edge-swipe back gesture: a glass drop with an arrow follows your finger from the screen edge. Works on the Home Screen and, added to an app from the settings screen, inside that app. / Твик для жестов на iOS 27. / 适用于 iOS 27 手势的插件。",
+      "description": "Android-style back gesture for iOS: swipe in from either screen edge, drag the Material 3 Expressive cookie along the edge and let go to go back. Works on the Home Screen and in any app you add from the Backdrop settings screen. / Твик для жестов на iOS 27. / 适用于 iOS 27 手势的插件。",
       "section": "Gestures",
       "file": "https://vityaig1.github.io/VityaRepo/repo/packages/com.vityaig1.backdrop-1.0.json",
-      "sha256": "3a795eea50a13503438d10bd116d589369c8cd40e82c2eda203687974e0db82b",
+      "sha256": "f9a7ac061182fae38a8332c211fe8709901f374b08cb8c629b32c4040b9ccc4d",
       "icon": "https://vityaig1.github.io/VityaRepo/repo/icons/com.vityaig1.backdrop.png"
     },
     {
