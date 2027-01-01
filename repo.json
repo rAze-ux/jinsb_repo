@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "467 unique packages from 27 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-01 19:24 UTC",
+  "description": "471 unique packages from 27 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-01 20:58 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -400,13 +400,13 @@
     {
       "id": "com.bytevalley.spotify.lyrics",
       "name": "Lời bài hát nâng cao\nSpotify · 歌词增强",
-      "version": "0.0.7-js.3",
+      "version": "0.0.7-js.9",
       "author": "ByteValley",
       "description": "Lyrics tweak for Apps on iOS 27. / Твик Lyrics для приложений на iOS 27. / 适用于 iOS 27 应用的 Lyrics 插件。",
       "section": "Apps",
       "app": "com.spotify.client",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.bytevalley.spotify.lyrics-0.0.7-js.3.json",
-      "sha256": "d514d49c6a92f2a1243e2af90c90528eb372cc61f11a4e9336603e7f464ae6e4",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.bytevalley.spotify.lyrics-0.0.7-js.9.json",
+      "sha256": "9cc9dea1d608857fbbaa6977c3161ced830a4bc3d48093b011bdc948ba85646f",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.bytevalley.spotify.lyrics.png"
     },
     {
@@ -687,13 +687,13 @@
     {
       "id": "com.boshao.wechatlite",
       "name": "WeChat Lite (nâng cao)\nWeChat Lite (Pro) · 微信增强 Lite",
-      "version": "0.3-zh1",
+      "version": "1.0",
       "author": "boshao1996 · 007over汉化",
       "description": "Wechatlite tweak for Apps on iOS 27. / Твик Wechatlite для приложений на iOS 27. / 适用于 iOS 27 应用的 Wechatlite 插件。",
       "section": "Apps",
       "app": "com.tencent.xin",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.boshao.wechatlite-0.3-zh1.json",
-      "sha256": "19a651240f0639d7f5de0314bdec7501d5c38cd14988a8e8888d47f99da5164d",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.boshao.wechatlite-1.0.json",
+      "sha256": "a762a3658047896bca5d7250696f7f670b13d1ee61ad24317e413882995ad482",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.boshao.wechatlite.png"
     },
     {
@@ -1416,12 +1416,12 @@
     {
       "id": "my.source.islandlyrics",
       "name": "Lời bài hát đảo thông minh\nDynamic Island Lyrics · 灵动岛歌词",
-      "version": "0.20.0",
+      "version": "0.46.0",
       "author": "QQ127",
       "description": "Islandlyrics tweak for Dynamic Island on iOS 27. / Твик Islandlyrics для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Islandlyrics 插件。",
       "section": "Dynamic Island",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.islandlyrics-0.20.0.json",
-      "sha256": "5897511a2fea2ab4eb97fd9c4971225b525f0f72d2044c1887278529a3055fbe",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.islandlyrics-0.46.0.json",
+      "sha256": "4a2e8145917cee8085a0f28307205c037318253324f3b8db1f5d0a853b23db2c",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/my.source.islandlyrics.png"
     },
     {
@@ -1438,12 +1438,12 @@
     {
       "id": "my.source.qqmusiclyrics",
       "name": "Nguồn lời QQ Music\nQQ Music Lyrics · QQ音乐歌词源",
-      "version": "0.2.0",
+      "version": "0.5.0",
       "author": "QQ127",
       "description": "Qqmusiclyrics tweak for Dynamic Island on iOS 27. / Твик Qqmusiclyrics для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Qqmusiclyrics 插件。",
       "section": "Dynamic Island",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.qqmusiclyrics-0.2.0.json",
-      "sha256": "0d8969e6cb82c06a7db05a2bf0f59dec37e9b8f23c294d452a51ae7ab860c67f",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.qqmusiclyrics-0.5.0.json",
+      "sha256": "7f8a43eeaa828131522d16c40482d00c743131eaf2f577884ebcd1a635343635",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/my.source.qqmusiclyrics.png"
     },
     {
@@ -1686,6 +1686,16 @@
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.houdini27.batterylab-1.0-zh1.json",
       "sha256": "627c88d01971d2a5a9fb95b135971843a85c1b6523efa5460bcde5a02624d5a5",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.houdini27.batterylab.png"
+    },
+    {
+      "id": "com.jinsb.carrieroverride",
+      "name": "Carrier Override",
+      "version": "1.0.2",
+      "author": "jinsb",
+      "description": "Change the primary and secondary SIM names live, or persist the names through StatusBarOverrides.archive when the app API is available. / Твик для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的插件。",
+      "section": "Status Bar",
+      "file": "https://jinsb.killed.wtf/packages/com.jinsb.carrieroverride-1.0.2.json",
+      "sha256": "fea064dcba22fa32aa23ee60c0c9010b60dd98fdd8b644482a6ec35d5bef22de"
     },
     {
       "id": "com.bvn.jinsb.batterydetails",
@@ -2080,13 +2090,13 @@
     {
       "id": "com.leslie.nethudplus",
       "name": "Kiểu dáng\nNetHUD+ · 样式",
-      "version": "1.1",
+      "version": "1.2",
       "author": "Leslie & Muse",
       "description": "Nethudplus tweak for Status Bar on iOS 27. / Твик Nethudplus для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Nethudplus 插件。",
       "section": "Status Bar",
       "only": "bar",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leslie.nethudplus-1.1.json",
-      "sha256": "4455f2c4de2b495e60ee07ea6b7231a347ae99f769457f94fb8cd5e1877ccea3",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leslie.nethudplus-1.2.json",
+      "sha256": "f02fee5ef1477daf5cf4b681a84fe9f653cf305fff94fe70f05fc026cfaa49ce",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.leslie.nethudplus.png"
     },
     {
@@ -2759,12 +2769,12 @@
     {
       "id": "gravity",
       "name": "Gravity",
-      "version": "1.0.43",
+      "version": "1.0.42",
       "author": "killed.wtf",
       "description": "In-place UIKit gravity for Home Screen icons, with bounded rebuilds, tilt, shake toggle, and page and rotation recovery. / Твик для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的插件。",
       "section": "Home Screen",
-      "file": "https://jinsb.killed.wtf/packages/gravity-1.0.43.json",
-      "sha256": "2da7572197fb0ed03c065af42b80a0bb1cc87b828dee43e4df49f3a1252ec705"
+      "file": "https://jinsb.killed.wtf/packages/gravity-1.0.42.json",
+      "sha256": "156655b71581d843134132c8a10c4acc22c08a2dd88a32802826d97544ae8e1d"
     },
     {
       "id": "com.mrp0tat00.gravitylite",
@@ -2851,6 +2861,17 @@
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.drift-0.1.11.json",
       "sha256": "44b06a2af75dac23dffff21f148bc80b14c175ac7f0c15a0afe97d02c9875e0d",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.strezzy.drift.png"
+    },
+    {
+      "id": "com.jxyytf.iconchanger",
+      "name": "Icon Changer",
+      "version": "1.0",
+      "author": "jxyytf",
+      "description": "Any photo as an app icon: hold an app, tap \"Change icon\" and pick one. No bundle identifiers, and the original is one tap away. / Твик для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的插件。",
+      "section": "Home Screen",
+      "file": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.iconchanger-1.0.json",
+      "sha256": "fb26d207313a49eeeb159e09f19d7aaaaeccef7279eadea1b652cdb426a953a9",
+      "icon": "https://jayybg.github.io/jinsb-cooltweaks/icons/com.jxyytf.iconchanger.png"
     },
     {
       "id": "com.houdini27.ghosticons",
@@ -3187,12 +3208,12 @@
     {
       "id": "com.vityaig1.tilcayo",
       "name": "Tilcayo",
-      "version": "2.0",
+      "version": "2.2",
       "author": "VityaIG1",
-      "description": "Meet up to ten Home Screen cats. Pick them up, set them on icons, or watch them roam and do Dock parkour. / Твик для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的插件。",
+      "description": "Bring up to ten Tilcayo cats to your Home Screen. Pick them up, sit them on icons, watch them roam, nap on the Dock, run up the walls and do parkour, and nibble your sole Dock app. Ideas or feedback? Message @VityaV on Telegram. / Твик для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的插件。",
       "section": "Home Screen",
-      "file": "https://vityaig1.github.io/VityaRepo/repo/packages/com.vityaig1.tilcayo-2.0.json",
-      "sha256": "eb208dd7c9c2a2a4b4e55ae94f979e49a4b90c38f7e7f6d7a20257d8a188429a",
+      "file": "https://vityaig1.github.io/VityaRepo/repo/packages/com.vityaig1.tilcayo-2.2.json",
+      "sha256": "3e5faf3da9dce1e0e8c1892fbda8ac91bde699fa94a0318c420dc0f740d5a92e",
       "icon": "https://vityaig1.github.io/VityaRepo/repo/icons/com.vityaig1.tilcayo.png"
     },
     {
@@ -3540,12 +3561,12 @@
     {
       "id": "io.github.justaiden9.bloom",
       "name": "Hiệu ứng nở thông báo\nBloom · 通知光晕花开",
-      "version": "2.1.1-zh1",
+      "version": "2.1.2-zh1",
       "author": "Aiden · 007over汉化",
       "description": "Bloom tweak for Lock Screen on iOS 27. / Твик Bloom для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Bloom 插件。",
       "section": "Lock Screen",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.bloom-2.1.1-zh1.json",
-      "sha256": "f5e1fa3ebb52dbc9e8a14f96ca2a8efba578afd97c93231acf8f3f679689c8e7",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.bloom-2.1.2-zh1.json",
+      "sha256": "2514cc0a37c08480725c899ef047f93a83003f7d77ea5124015e92faba31fede",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.justaiden9.bloom.png"
     },
     {
@@ -3601,6 +3622,28 @@
       "file": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.34306.lockhtml-1.3.json",
       "sha256": "7b19a53ce261652a6262e5325d9530555af15f55ec09498f9b105632c649a5c8",
       "icon": "https://jayybg.github.io/jinsb-cooltweaks/icons/com.34306.lockhtml.png"
+    },
+    {
+      "id": "com.xandergreer.lockhtmltouch",
+      "name": "LockHTML Touch",
+      "version": "1.0",
+      "author": "xandergreer",
+      "description": "Lets you touch the page that LockHTML Reborn shows on the lock screen. The page lies behind everything else there, so iOS takes the touches first; this passes them on. Needs LockHTML Reborn. Swiping up still unlocks. / Твик для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的插件。",
+      "section": "Lock Screen",
+      "prefs": [
+        {
+          "key": "still",
+          "title": "Keep the lock screen still while you draw",
+          "kind": "switch",
+          "default": true
+        },
+        {
+          "key": "note",
+          "kind": "note",
+          "title": "On: swiping sideways draws instead of opening the camera or widgets. Touches on notifications, buttons and the passcode are never passed to the page."
+        }
+      ],
+      "script": "// LockHTML Touch - passes touches on the lock screen to the page of LockHTML Reborn.\n//\n// LockHTML Reborn puts its web view at the very back of the cover sheet. iOS has full-screen views in front of it, and\n// they take every touch, whatever \"Let it receive touches\" says. This tweak watches the events of the lock screen's\n// window, always lets iOS handle them as usual, and repeats them inside the page as pointer, touch and click events.\n//\n// Not passed on: the passcode (the page may come from the internet), notifications, and buttons such as the flashlight.\n\nconst WEB_TAG = 934521;                                    // the tag LockHTML Reborn gives its web view\nconst PRIVATE = /passcode|numberpad|keypad|keyboard|pinpad/i, BUSY = /notification.*(cell|platter|shortlook|longlook)/i;\nconst BEGAN = 0, MOVED = 1, STILL = 2, ENDED = 3, CANCELLED = 4, GAP = 12;      // (ms between two moves: about 60-80 a second)\n\n// Runs in the page. kind: 0 down, 1 move, 2 up, 3 cancel; w: the width of the web view in points.\nconst RECEIVER = \"window.__lockTouch||(window.__lockTouch=(function(){var on={};return function(k,id,x,y,w){\" +\n  \"var s=innerWidth/w||1;x*=s;y*=s;var f=on[id];\" +\n  \"if(k===0){f=on[id]={t:document.elementFromPoint(x,y)||document.documentElement,x:x,y:y,far:0,at:Date.now(),first:!Object.keys(on).length}}if(!f)return;\" +\n  \"if(Math.abs(x-f.x)+Math.abs(y-f.y)>10)f.far=1;f.cx=x;f.cy=y;if(k>1)delete on[id];\" +\n  \"var o={bubbles:true,cancelable:true,composed:true,view:window,clientX:x,clientY:y,screenX:x,screenY:y};\" +\n  \"var p=Object.assign({pointerId:id,pointerType:'touch',isPrimary:f.first,width:20,height:20,pressure:k>1?0:.5,button:k===1?-1:0,buttons:k>1?0:1},o);\" +\n  \"f.t.dispatchEvent(new PointerEvent(['pointerdown','pointermove','pointerup','pointercancel'][k],p));\" +\n  \"try{var mk=function(i,q){return new Touch({identifier:+i,target:q.t,clientX:q.cx,clientY:q.cy,pageX:q.cx,pageY:q.cy})},all=Object.keys(on).map(function(i){return mk(i,on[i])});\" +\n  \"f.t.dispatchEvent(new TouchEvent(['touchstart','touchmove','touchend','touchcancel'][k],{bubbles:true,cancelable:true,composed:true,touches:all,targetTouches:all.filter(function(q){return q.target===f.t}),changedTouches:[mk(id,f)]}))}catch(e){}\" +\n  \"if(k===2&&!f.far&&Date.now()-f.at<700)f.t.dispatchEvent(new MouseEvent('click',o))}})());\";\n\nlet on = true, passcode = false, hooked = null, seq = 0, web = null, width = 0, lastEvent = 0;\nconst fingers = new Map();                                 // the touches that are passed on: hash -> { id, x, y, sent }\nlet frozen = [];                                           // scroll views that are held still meanwhile\nconst said = {};\nfunction say(key, msg) { if (said[key] !== msg) { said[key] = msg; log(\"LockHTML Touch:\", msg); } }\nfunction attempt(what, fn) { try { return fn(); } catch (e) { say(what, what + \": \" + e); return null; } }\n\nfunction coverSheet() {\n  const m = cls(\"SBLockScreenManager\").sharedInstance(), c = m ? m.coverSheetViewController() : null;\n  return c ? c.viewIfLoaded() : null;\n}\nfunction shared(name, sels) { const c = cls(name); if (!c) return null; for (const s of sels) if (c.respondsToSelector_(s)) return c.call(s); return null; }\nfunction away() {                                          // no lock screen, or the display is off\n  const p = shared(\"SBCoverSheetPresentationManager\", [\"sharedInstance\"]), b = shared(\"SBBacklightController\", [\"sharedInstanceForMainDisplay\", \"sharedInstance\"]);\n  return !!(p && p.respondsToSelector_(\"isVisible\") && !p.isVisible()) || !!(b && b.respondsToSelector_(\"screenIsOn\") && !b.screenIsOn());\n}\nfunction thaw() { const l = frozen; frozen = []; for (const v of l) attempt(\"scrolling\", () => v.setScrollEnabled_(true)); }\nfunction forget() {\n  if (fingers.size && web) attempt(\"page\", () => run([...fingers.values()].map(f => `__lockTouch(3,${f.id},${f.x},${f.y},${width})`).join(\";\")));\n  fingers.clear(); thaw();\n}\nfunction run(code) { if (code && web) web.evaluateJavaScript_completionHandler_(\"window.__lockTouch&&(function(){\" + code + \"})()\", null); }\n\n// A finger comes down. Is it on the free part of the lock screen? -> the scroll views below it, or null: leave it alone.\nfunction free(window, touch) {\n  if (passcode) { say(\"why\", \"a touch was left alone: passcode\"); return null; }\n  const host = coverSheet(), w = host ? host.window() : null; if (!w || !w.isEqual_(window)) return null;\n  const page = host.viewWithTag_(WEB_TAG); if (!page) { say(\"why\", \"no page of LockHTML Reborn on the lock screen\"); return null; }\n  const scrolls = [], Scroll = cls(\"UIScrollView\"), Control = cls(\"UIControl\");\n  let v = touch.view();\n  for (let i = 0; v && i < 60; i++, v = v.superview()) {\n    const name = String(v.class());\n    if (v.isEqual_(page)) return null;                     // it reaches the page by itself\n    if (PRIVATE.test(name) || BUSY.test(name) || v.isKindOfClass_(Control)) { say(\"why\", \"a touch was left alone: \" + name); return null; }\n    if (v.isKindOfClass_(Scroll) && v.isScrollEnabled()) scrolls.push(v);\n  }\n  web = page; width = page.bounds()[2]; return scrolls;\n}\n\nfunction watch(window, event) {\n  if (Number(event.type()) !== 0) return \"\";               // 0: touches\n  const set = event.touchesForWindow_(window); if (!set) return \"\";\n  const now = Date.now(), out = []; lastEvent = now;\n  for (const t of set.allObjects()) {\n    const phase = Number(t.phase()); if (phase === STILL || (phase !== BEGAN && !fingers.size)) continue;\n    const key = String(t.hash()); let f = fingers.get(key);\n    if (phase === BEGAN) {\n      const scrolls = free(window, t); if (!scrolls) continue;\n      const [x, y] = t.locationInView_(web); f = { id: 100 + (++seq % 1000), x, y, sent: now }; fingers.set(key, f);\n      // Not from the bottom edge: that is the swipe that unlocks.\n      if (pref(\"still\") !== false && y < web.bounds()[3] - 70) for (const s of scrolls) { s.setScrollEnabled_(false); frozen.push(s); }\n      out.push(`__lockTouch(0,${f.id},${x},${y},${width})`); say(\"first\", \"passing touches to the page\"); continue;\n    }\n    if (!f) continue;\n    if (passcode) { out.push(`__lockTouch(3,${f.id},${f.x},${f.y},${width})`); fingers.delete(key); continue; }\n    if (phase === MOVED && now - f.sent < GAP) continue;\n    const [x, y] = t.locationInView_(web); f.x = x; f.y = y; f.sent = now;\n    out.push(`__lockTouch(${phase === MOVED ? 1 : phase === ENDED ? 2 : 3},${f.id},${x},${y},${width})`);\n    if (phase !== MOVED) fingers.delete(key);\n  }\n  return out.join(\";\");\n}\n\nfunction onEvent(self, orig, event) {\n  let code = \"\"; if (on && event) code = attempt(\"touch\", () => watch(self, event)) || \"\";\n  orig();                                                  // iOS always gets the event\n  if (code) attempt(\"page\", () => { if (code.startsWith(\"__lockTouch(0\") || code.includes(\";__lockTouch(0\")) web.evaluateJavaScript_completionHandler_(RECEIVER, null); run(code); });\n  if (!fingers.size && frozen.length) thaw();\n}\n\n// The passcode comes up on the same screen.\nfor (const c of [\"SBDashBoardLockScreenEnvironment\", \"SBLockScreenViewControllerBase\"])\n  hook(c, \"setPasscodeLockVisible:intent:ignoringPreflightRequirementsForPresentation:animated:completion:\", (self, orig, visible) => { passcode = !!visible; if (passcode) forget(); orig(); });\n\nfunction tick() {\n  if (!on) return;\n  if (!hooked) attempt(\"window\", () => {                   // the lock screen has a window only while it is there\n    const host = coverSheet(), w = host ? host.window() : null; if (!w) return;\n    const name = String(w.class()); if (hook(name, \"sendEvent:\", onEvent) !== false) { hooked = name; log(\"LockHTML Touch: watching\", name); } else say(\"window\", \"cannot watch \" + name);\n  });\n  if ((fingers.size || frozen.length) && Date.now() - lastEvent > 5000) forget();       // an end that never came\n  if (passcode && attempt(\"display\", away)) passcode = false;\n}\n\nlog(\"LockHTML Touch 1.0: start on\", device.model, \"iOS\", device.system);\ntick(); every(1, tick);\nonPrefs(() => { if (pref(\"still\") === false) thaw(); });\nonSwitch(state => { on = !!state; if (!on) forget(); });\n"
     },
     {
       "id": "com.cla33ic.lockicon",
@@ -3786,12 +3829,12 @@
     {
       "id": "local.clockline.time",
       "name": "Phông đồng hồ khoá\nClockline · 锁屏时钟字体",
-      "version": "0.3.1-zh1",
+      "version": "0.3.2-zh1",
       "author": "skoobertsigma · 007over汉化",
       "description": "Time tweak for Lock Screen on iOS 27. / Твик Time для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Time 插件。",
       "section": "Lock Screen",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.clockline.time-0.3.1-zh1.json",
-      "sha256": "2ee1f178727572eaafc49ecf8bf34bb881f817982fd50cd49017bb2bfb0fd405",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.clockline.time-0.3.2-zh1.json",
+      "sha256": "e07ba048c863178fa92eb1c4451eb0b6a808b0efaaf25f7900103da4c931e02e",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/local.clockline.time.png"
     },
     {
@@ -4265,12 +4308,12 @@
     {
       "id": "com.custom.sidedock",
       "name": "Dock bên cạnh\nSideDock · 侧边程序坞",
-      "version": "1.0-zh1",
+      "version": "2.4-zh1",
       "author": "H250604 · 007over汉化",
       "description": "Sidedock tweak for Dock on iOS 27. / Твик Sidedock для Dock на iOS 27. / 适用于 iOS 27 程序坞的 Sidedock 插件。",
       "section": "Dock",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.custom.sidedock-1.0-zh1.json",
-      "sha256": "c1dc7ab4cd3bbbffd03e802088e13ac0b48f8ea80134ac88274488d03d7d7f9d",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.custom.sidedock-2.4-zh1.json",
+      "sha256": "482abda59f2175a5f71bc71c0bb2f035d6024c0862438e73312e8bb3c62047cc",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.custom.sidedock.png"
     },
     {
@@ -4287,12 +4330,12 @@
     {
       "id": "gohu.paddock",
       "name": "Dock kiểu iPad\nPadDock · iPad 风格 Dock",
-      "version": "0.1-zh1",
+      "version": "0.3-zh1",
       "author": "gohu · 007over汉化",
       "description": "Paddock tweak for Dock on iOS 27. / Твик Paddock для Dock на iOS 27. / 适用于 iOS 27 程序坞的 Paddock 插件。",
       "section": "Dock",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/gohu.paddock-0.1-zh1.json",
-      "sha256": "e125ad046ec6f3cc024c38624a6eff428ce5d7bd6f407d16429ae546079fbf1b",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/gohu.paddock-0.3-zh1.json",
+      "sha256": "6dc5249b0fd95350af05833e3a4b7d657c34cd13c8398321b5f95a87e2dd0223",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/gohu.paddock.png"
     },
     {
@@ -4719,12 +4762,12 @@
     {
       "id": "local.lineageqs",
       "name": "LineageQS",
-      "version": "0.3",
+      "version": "0.4",
       "author": "Lumid, after makr (MakrSas)",
       "description": "Android quick settings replace Control Center: brightness, tiles and more. / Быстрые настройки Android вместо Пункта управления. / Android 风格快捷设置替换控制中心：亮度、磁贴等。",
       "section": "Control Center",
-      "file": "https://repo.ya-ebal.mom/jinsb/packages/local.lineageqs-0.3.json",
-      "sha256": "16f8a621d95fc8f8a9ba41168725ba97f4cf168c792f9d30454431fd9eb2ae9c",
+      "file": "https://repo.ya-ebal.mom/jinsb/packages/local.lineageqs-0.4.json",
+      "sha256": "8184b635288ac6f6d01f00ef0e87d6189161b7cab104c6fed86ee025fec106f8",
       "icon": "https://repo.ya-ebal.mom/jinsb/icons/local.lineageqs.png"
     },
     {
@@ -4741,12 +4784,12 @@
     {
       "id": "com.urzex.classiccc16",
       "name": "Trung tâm điều khiển kiểu iOS 16\nClassicCC16 · iOS 16 风格控制中心",
-      "version": "1.0.2-zh1",
+      "version": "1.0.4-zh1",
       "author": "urzex-cool · 007over汉化",
       "description": "Classiccc16 tweak for Control Center on iOS 27. / Твик Classiccc16 для Пункта управления на iOS 27. / 适用于 iOS 27 控制中心的 Classiccc16 插件。",
       "section": "Control Center",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.urzex.classiccc16-1.0.2-zh1.json",
-      "sha256": "2c05b4f75de29c430c32f2e6ea0e94bc2f90f022637aadf22d2c8c99e2b3c752",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.urzex.classiccc16-1.0.4-zh1.json",
+      "sha256": "228aceed57e4efeb491ff300038e94c6e0a22d18c7166bfc5ac11210f97a263c",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.urzex.classiccc16.png"
     },
     {
@@ -4763,13 +4806,13 @@
     {
       "id": "com.leguan.jinsb.edgequickpanel",
       "name": "Bảng tiện ích thanh bên\nEdgeQuickPanel · 侧边全能效率面板",
-      "version": "1.2.0",
+      "version": "1.5.0",
       "author": "樂樂觀",
       "description": "Edgequickpanel tweak for Gestures on iOS 27. / Твик Edgequickpanel для жестов на iOS 27. / 适用于 iOS 27 手势的 Edgequickpanel 插件。",
       "section": "Gestures",
       "only": "bar",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.edgequickpanel-1.2.0.json",
-      "sha256": "85277b4d591c1e3abb237ab992ced158446ab1b2538d668ce5ffb5a9732119a4",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.edgequickpanel-1.5.0.json",
+      "sha256": "982c0bdb924e4bfeabce79a7ad96d20760ac35c0c3400c60ab900043cc75b220",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.leguan.jinsb.edgequickpanel.png"
     },
     {
@@ -4942,12 +4985,12 @@
     {
       "id": "com.tweakhay.chatheads",
       "name": "Bong bóng chat nổi\nChatHeads · 悬浮聊天",
-      "version": "1.8.7",
+      "version": "1.8.19",
       "author": "Trần Hữu Long",
       "description": "Chatheads tweak for Multitasking on iOS 27. / Твик Chatheads для многозадачности на iOS 27. / 适用于 iOS 27 多任务的 Chatheads 插件。",
       "section": "Multitasking",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.tweakhay.chatheads-1.8.7.json",
-      "sha256": "ba585659f9879ecf14f95930ee109f62d106053b0e63054fde49548b745e52ae",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.tweakhay.chatheads-1.8.19.json",
+      "sha256": "155b7217cd3d0902748f69df3f339c3df38d543ec6ef9249a2bd6e64e9a6052c",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.tweakhay.chatheads.png"
     },
     {
@@ -4960,17 +5003,6 @@
       "iconData": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAXZ0lEQVR42uVdTYwkZ3l+3vf7qn+mZ7ze8S724rWJwxrbYCkOsqU4koORIoVEWEIoWOaQO7kAB5IDF6MckCBcEBeUEwck0FqCSEaJIiIZBSk+GFAOXv5sY2MMS7K7M7ue6ZnuqvreJ4f6qruqp2q6e3dmdtb0qHZme3q6q97/93ne7yvBgg+SAsCJSF557gMh4AkSj5N4GMC9wXBSBI7EsXiw8Vqmvy1/Zvyn9j2+lgCEgIHBOWyq4E2KvtxzeJHED7tduVC+4wsv0D/5JIKILCQBWVD4TkRC/Hk9BDwN4BNmeCxJsFZeQJ4DIeBYPQ5KAeVzqoLEAz4BaECW2pbz+pIInuslOC8iG7MyuwEFUEioiISNDZ44eRKfyXN8ynucAYA0A0KAxfMXACKymFJvRQUAgBkJAUmQhKhTXVkBOg4YjXFRFF8fbeOr6+tyrVACrPCfJRUQQw5EhCQ/aoavqOKBPABZhgBABBAcM4G3KoBNz7EmaFSEP1HMXAWxVAY7HXWrq8BohF94wed6PfleVY5N56ctwtf4BxICvwTgeVE8sDNCnmagCBwESilUe5yPZb2j+jxnnmt+fxGIqKq4NDNuXLE8GB4Igue3dvmlL3wBEo1YF/KAKHy7SA7uCPhW4vDUcBcmAog0K+yWeLBBqNG8qyFmNubP84Daz/H/RhoBnF5X3dm157f7+skzIsNStq0eELVEkit3BHw3Cj9Xhd6Swp9xBRHAabS6ipkLW0yfc8y/5RCIKkQvXba819en1nbtuyRXAPDZZ+ueIDMxXwFIFvCdivD9rW71qvEQIAuAhUkKrntGW/znch5Q/X8IzE+dUr+7g+fXBvh4/Cgrc0JVGyoiIc3xxcThqZ0RsltZ+ALAOSBJAO8K4ecBCNZeehxG6+Kc+Csblg0GeGpzC1+MpanWPKCsWUcZ/zpx+LdxihyEP971zT4XrcVRfWQ5YJy10v3L0LmesIAHTN5cmK8O1Oc5/ubEqvz7edI9LRKkLJMArKYZfuIU58Yp7FaM+SKFtcuM4UwsfzYZN5ShjcKefa6hbG3uM2r51Xo9VaO9Gtb0g6eA7TIEqYhwnIXPdhKcG40tiFCPd3G591AlEr9X+GZAsOspUrFAEbr4IQLd2Q1hdaDnkq3w2ZgDVADg2jXe0evhZyI4leUGEbmlgo8q4J00drxZzsaGrKnjbfcA3rAHlE1bkjgAdtlv60MnzsoVBYB+H093OjidZma3nvBlj/BLuwtWxHhWjHES21tCzNzwU3k/LnkAIuNxsMGqng63hacBQEkKac8AoMitFfY1xny04D3BbhA0OoRKSUWQpaCZPENSZDTi+yH2EqArZsa9UfT4JtzES6uQ8kCY7ZUY28LQPhVQ2S80VUbLhKDytyIqTm0H3j3mvceHnNOVnR0zuYVcwLl2OzGbNlvTMrDBfBs6XmImRy/6fWEXEQnBbGXNrTDgQz7L7XHnFIByGQfjng87GgaGpfCF07q+QQGcNUPKVMByNOGmXQVCCDBK88e9AA8HA7gErDxtXsokx1q1cNihR1WQ5+2vSVPOyF4g4ISwKHtQVgLurNFTSo/gHkioCSldzgkgWQZQ5GEvqmfzDABN5oX/OpFBCItE6JxAnRRFbaXLPJzEK5gXKBPlHrDXjAgh9gWl+4qA1lLyLxuKltIAJUsBVTkrw52QA+IWtvqSCgKwmxt2aXAqhdtH6QsY7Q0T+zko3kZV9r1CsiEJSmEcBMBArDkHp4VPiACkTHJEtdSsdcsHloQnTgDCggfUzVNZVfhmhIC4vJvjlbdTpAYYBJLnIAhD8XaKEHOfA2us5Y2EH0LneKmRmKIrxWeWfyIqUBHc3nV4320dONWC1hOJMac9GXBByXLhcpYAxPnFQwUn1h+C4Y2tFGkAPAOSnSF2BmuQAPQ4BECkWEUCYowtOHShSMCCybyhul/azpfToGMkIJj44MT7CoIbV3Zz/NYJ7h0kCKJQYaMn1BqufTrm61FA8TmcDzcz+h+tsH4GQ1BgnBsgDg/893/grtcv4MdPfBxX7j6LR9N/gcoYL8nf4xJGeFX/FWt4N95rH7nhvECdrzzbUxpFD5Ay3BQXlbIQesgN4rW1NOV+ZesBcBUL4f1kAeVaMJDEWs/DgdjJDT4dI8lSSJqBlsNzBMUIsBy5ZDAdIzCFWWgpxhc1GCksewEFUKpM01QBKgLSMA7EWkfR7Sh2RhlUBapFRcRWD+WByn9yXcOhcV6sohHBiDzNISpYG3j85soOLmzmyHd20d++iqsnToFB0McmFIZt3gEPw65swrOPBH0Ywg3Ef1moR9/jAeWcTEzEooJTfY8/uXMF3a7H5maKJPFwXotQVfmQKo5E4aRiYqW5m62ilq3EZXs/BcQ6uCjhDGmawztBv++wu51iJwvYHBtyCDTLCgCMCkCgyIumCR6ExUR8Y4jnIg+z5uZBYlLoesV636PT9eh2PDY2UyQdD3UKFY3ylwYChvMrIC7vHX4uCh4bLBphgbAYR7NgSAQ43QFoAea01scTZWVbSsTdkAKcLnZpwaQx3xU5QKAqsJjPjEAIBmdWVFculs/Vgo117rhxvugGHgvnADLG15mSNAROnq+fkB1oY28LVk9mVpxjtcWNJayIQChwqrFrj0ZlALXIc4rpLOh+fVhT+8tDUcBkdqYsQ1H7XrMy3PyJXGkMxtMyVCi18tIsejcJR+5NwgcGwrWE1mXAn2qXyRnA4ZgMQzeH0SjtqUVz6gGxt8FMB81a/zM//PAwQ1C1H5ha07SmPnZEQYVsn9utclpmS1UJ1YbsIAC4VgXsJ0CihVtjw9nwkN2Ai8u/od3gtPmcNGRTJHfmENQ9gjw0Ddw6HCQP4G+5/1sRdQhituS83lr/HaGAZa65hlhwkRzRgOnM/LRwSFs2BHGRk8PeaRoeZ21Jc9CeQBRzJhuqFOaNjKEcaBI+cotnLaeCtng3XP6dWT3+l/1LyYaRRbsyEb5NuxdBfR6oTdi8wTEGf1wFX4qukd9dMGZZxaJLQK4E54pu2BDMEAIhanHJzxRBnVVA9TSq2BQrXMKyyvDHT/BR6GaAAM45qEaOTZa4wCj06myQRDiiOBghDoEqi7l8VPmG4vMmymPJ2UzjW8hLDyBEK+zaBP5YqAy9ziSAg0sKE84hfhcFVtd6GAy6UKcTEHvuRXH+0xNKXhXqgLMdB9UpCCeo9wGtOYYCIzAeG4ZDiw3dFHdalP9rTMJHNpnFaadahApDlgHpToKdDcP/2g6yUMQRESvnGoo/lQJWkAWEP/UumQjaeYF3iuEwh3NaKFomSNCUvGlN8lKMwbsinyQrgt7A1ZaLLpIf/LyymTi8iqcUvrEIOQzA9oZDOjYElxRwdp7GMcM+BAGqYzh4eCbIJIchLETzTDtciYs3BM4Rox2Dc4BooeQyVLXlpb1eKAXXvA3gXUBvxRWv15Jr3t+ilwpBTbUylxB2W9ihFUybd13kaQCc4M63fgzNx7h496NQpLhn7fsYZmdwdfcRbHcu49erF3D38H04kb0LJvmeq2RT1IjuQBEoI4EPK2AIi3B1jOPcp6JFibbK5BtCAMKIYL/AlhQK0RojfXhJ+EbSAEmEnOj1HQbdLt4KO+iPruGeX/wnfBjh8ur96L3rd7hv7Tu4lr0H29sP41f9l/HT2/8LuzLEBy99BLkGaDtdX8drY5zOoXAoOGG6YtxFICjphGmF0xx+pJLUoYI8AJ2uYGUguLqZo9sFjJEG3UcJvvkDFsvBN6o2WpEEQghIOj10VwQdHzDMBvjNPX8GzVPsdFYw3jqLN+QvsZXdjZ1ccNe1cxhhiLu3H0KWZwiyCN/GmQRK0Ax5bnAErBSm7JeDpVYhlaWoSFEorNwm6HYVIRjMFKICm1M8+GrD0wg4tRx7EMUlXKDWeUZSx6kgWMDpuxUblwy/7/85SMCHMWg9vD78WwgI3xthnadx+upfwSTAejlcG4bfWFVEoSmLEceAmAPqgmpWACtOEEtZEXgHnDztkHSnWT8EwqEoT+ck4WqzIe054NDqf4LFrCDMAPXA6XcLQprF0k7jnN04KtmBYkCcMRI47NkFgM2tcSlggRQcsBPsDIvqR1Tglmk0JtZfVFOigpATSDiZHiFZmRGU+SFo9kI4A1bxgBFnRl7WIudMFhQhSRiLuc0J8UOZcTeZVFETuc2d70DBiEXgXygT6y8759K1pcWpZBZbEiAHoQYw4YSqZY3fbIcsfBPOUU1ArEzEkbNrdrhUBq7Pl8ZZozjyUr43jfGE2b4UtCWkyZwmLYb/6Ur5+HcKwPmoBEgUYINDVcfbycmQMCOVWZ5zqJD+QsL2mXv21Teezfx7EEI21/EEl0YFOfMhjQvgqnTgAg3d8lgMa0pUAbwCiIs/zGbXeE1fX8AjcS6ILLyqQjhw6nNzOuE5SF+VDGoNRbxOSLYB5OKMUBb6+wZPuF6EsiqyWfS1bNAKMh9FzI/zRlKGyeoYCzG/EaPNdBuyNwnQZjzhgBL0ngFYNrN/bcmVC4SkRkVwQQ00NHJmQJ4XgGH1/WmsWycBMUzzwL5YkDUDULPTwbPC2cMmLdEWV8/VFmyheR2eRcQSU5YzDJ0xkjwu8NhTtjd9NBe3T0+2X+Gkda8l4vbwwHnrDCqvq361JhhMK4jrwjsm1Vb8ldYF2wqrEMgrc0NmzcFBWhyGS7Svntbeudc8wIr6Oc1s2jEa6guglxXSImZyvb9relgcskWBBYVApGPCe1a8ZCrSqnAF+8DGLaF7kevT1lXdVg0VEVpVwXiUFx1qZaaemFneOW8PsX0MftGq57pyT0VIzgmyrL6SfvazjwKW12poqeQPGPYmXoEgz4mrmyOs3dZFHmxmBlOWirNEy5qugxb8TFhVV3hwOg7Fz7h5QwZqhkk3OulIbboipvg9JxCtTxwuXdpFmhrW11cQYkVQt5v6wYaj/poj4n+swH+6XYedYXbDQucCPMq8Q8v4XoYcaygJq0ISCJxTvPHaVWRpwJ13rWIwSPa1pCZx1/8vdRRsvxBynboTFXR7Ht2ew9ZWijSNI+nxja5rj5L95hYXPHxtFT/b36uAXhWqBu8cghpee3UTJ27v4tTpFZwcJBNMfm41FDGfEIiQBfT7Hv2+h3eKlX4yxVPI5Rq8fWlJIs8NW28XOcw5nQB0Ikcd+WcYsf1xlmlzMFUC4b0HusDVzRRXLu3CeYUqZoTW/M7legIzgwVie3uE9z10GoOVDq5c2S0KrBIfaqix9/UQNj9tLNAz9QUSisqExM3cms3X4rfELRxltquMVVDckFG1wNBJotcThGDI84AQ6gs40ILTl0AcTYoFHkEAK7zHDNNF1ZyP/dQ+wtqQ42JlTDE6Ujkm1l9fF7ZsNOIscoCZ5pXzsKAy/O5HrBQsRmHlDnF7dA8Rg6pBnU6tv2k8nDMhiOXqlIA8M6jXuPlStE5arNnrDQ8XCj31dnXyb1wpWTRkhUJQW/wnR75Zj8fs3pkN/sh46dMQBIiPIUkFdApnFqsh7kEO98IQRXjJo/UnHYMrd4d1BcFiphG3P5gerEyyUipBZlde3pw45GlTrlSaqYfpREFUhYqAESpUEZgSNK1h+K3jhCXHEAgVIqggSQKc02moKBtt1nEILpMqOY2pgukKeK3yvrLXzJbSrMheLL8JxyfngHHV8DPLIFWulpMkEWk9VZgQjgC1Ifm2drsENc5jhqK3kBijXQwLBkLjousqn75811spdhW1qYbj8PCcY1acyTIld8yYrbWk2+IeKVMgaU4ZGoVLIZx3cY2uTEhsiRspC/ffR2NZDELk4KClpty07BSJn90/rVYRtV0K917UZC6yVZlS9y0pFWDQ2kjCTEUw744QXFoHB9hat5S/S2jA74vZL3FlIrPwYDsW02qdKAVeEOao7Fp1pII92iroMAxD9g/JE2OXCq0kt7wwr8c5fdtOEQddnS3DZrWt2zqOAq5SCE3DDJwbgubV2cRCCey6QKxyiZAtwQW8wx5LhaCDEhDZMF3xByj8qQc09fhyUDFlCSC97bnjqBy5zmudqWF9q2Uf5jwo9i66z3NDr38L3bCjupS17LI1gou2QCUZy3YlGG7Wnv8y2fsfGG5n6HR0puvlMU8MnCzSKJBhLZg2EoswNASDeu82VN3NSYGx/PRece1ahiwjVgYeFjjtK45raToD/Xiv6HQ9Ll8axYEF2fc2eaoO3rsNJfGWdx4T7PeQj8m63VpLUHS7v3ljCyfXe/CJIg8lcyy1duHYHPGLVnAYd961gt//bojRToB3kWuoXGtdDkLvPEi85Um87BP503FKHgVEJZjC2xOYWARJx+Htt8f41avXcN97b8O1a2NsvT1GyCu7N/P4WL6gmK7oryQ4dbqP//v9Ln771hArK924wXX7gCpB+kSQj/CyTxJ9kcTfmUFUj/hKyv08I1PV7SW4dGmM7a3LuOc9a7jzrtXpNmnCY6SA6RqxLDP88ueb2NxI0V/pRDhdUeH7J2h1efpmEBJIEn1R3nhj9P58LC+ZYSXegU+OInexshlsHgJCHpBlAXkeMB6lSNOAXk/RW/HFPs/kcZI/QMFoN8fuboCqor+SwHsP7x184uCcK9Yf7+WdKaKiih3f5WNCUn71SvqDbrfzxHC4a4ts5H1gSqBNdi4MFSWEEBCCIUtz5LlNNuIjb34cKpk11WI8J+l4eOfgvBbC9w7OR+GXHHQtITMMBn0dj9Mf/vH9nSe9iPD119Jve4+/IIkjvYdPRD5VBaSi2Pe7DEkGVUUSGXzjcdkoRyorJAtSyjmF81rsa+E0bn0gk0Rdr5gI7yFZLt8WkYLqeOun1+4Yae9nEDmVZfnR3caqGopYLG4LZrBgcemSTdaO8Rj1A5OlqZFCLYXutFj4p5Vd2asKKG5j5QHycs9GD519/4krPt7G8Mqrv0y/trqS/NPGZhZEjigMlelM4l1EIy8cVCBGqClA1hbP3WxFlPFc4jSdKKBahBuNqy0n64f3Wr+tDhK3vZN97eyDJ66QdJNbGV7+OVbf1vQnqu7caDw2EdUjcffYxxtYm5god+udztbwmASgaXUj5T4RUo/1k3scVDB90qzX7apZePU263zw1IPxVoYiwueeg55+SLaU/LT3AhWx2qj0od7yuvgcjV2IorgglRhbVeGdwjsH7/UYHK44F3XwTuEkVjoxN2iVD68QGypi3guU/PTph2TruecK2VfvJ+xEJLzy8/GXb1vr/MPGxk4mIsmRWlyV/MdUQccXDK3Ssc3QSdz6LFtfX0ne3kr/+f4Hu/9YynqWD7Dz5+nOXcTnX3fZg7efXHlqY3OYq6g/4qua3tIp7uevdbXc7BqoZivzmMNAy9dPDpLhTvb8uYudz58/T4fKEKVWkgsvXADxJMJ955JnRqPs++snB97M8iO/bqnG2frF3+yv2VNsHZMvho/z9ZMDPxpl37/vXPIMnkS4cAGUypYEshenK248f/F/Lg5Ggzu+1e8nT21cGVqcJr717it/M0Bq0kBi/Y6B7u5mz/eGVz555pEzw1K21ddqQ5llzz5LPfPImeE3vpl8bLxrXx6sDrTb7auRuZELLwf7QzoAwEgamXe7fR2sDnS8a1/+xjeTj5155Mzw2Wf3Cn9fYq0sT0WEb7zGj9LCVzod98D2MEOWpUGKdk1wi93+9jDMvRgKJ5Ok41YHCdI0/ELUfe6P3ivfq8pxDq3QHI2j24Qf/WjjxKnbT34mhPxTva4/k+XA7u4YZsEmmwTyD0AhxV3sykU3ouq03+8i8cBonF90zn/98tXNrz766Pq1WO3Yfu3LQsI6f57u6aeLsunNN7ke0vA0aJ8Ixse866xBgDwz5Hke75b0zn0UTJaHT4o+NQ/pllN5CaLPuY47f++9sjErswWJtbmKlx/8AO7DH5bJbTR//Qo/AB+eGI/scQAPM/DeYOFkgai+0+ZMBACDU7cpTt4E8HK3py8idz98z/1yoXzVCy/QP/kkQlvImX38P5r9j7/6SBJlAAAAAElFTkSuQmCC",
       "file": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/packages/com.alaaya.milkywaypro-1.2.json",
       "sha256": "3cb029773a593daf1f2ef9af62ab9ff9528303656f6d34bc2fc52737b0c963fd"
-    },
-    {
-      "id": "com.alaaya.switcherstyle",
-      "name": "SwitcherStyle",
-      "version": "1.3",
-      "author": "Alaaaya",
-      "description": "Restyle the App Switcher: grid, carousel or compact layout. / Стиль переключателя: сетка, карусель или компактный вид. / 自定义应用切换器样式：网格、轮播或紧凑布局。",
-      "section": "Multitasking",
-      "iconData": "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",
-      "file": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/packages/com.alaaya.switcherstyle-1.3.json",
-      "sha256": "92d3935043957bc1a146027e17ecb32109ddbd24448309d2e22c8c022077c25d"
     },
     {
       "id": "fr.yv5b0.toutfermer",
@@ -5219,12 +5251,12 @@
     {
       "id": "dev.0ruka.chroma",
       "name": "Viền màu chuyển động\nChroma · 彩色边缘流光",
-      "version": "0.1.2",
+      "version": "0.1.3-zh1",
       "author": "Jamie · 007over汉化",
       "description": "Chroma tweak for Themes / UI on iOS 27. / Твик Chroma для тем и интерфейса на iOS 27. / 适用于 iOS 27 主题与界面的 Chroma 插件。",
       "section": "Themes / UI",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.chroma-0.1.2.json",
-      "sha256": "eb6749ee64464c0262e2d972c79994074687f543feca396201fe94613569a2a8",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.chroma-0.1.3-zh1.json",
+      "sha256": "03ec89ec50f73f1f860f2c71622dad73f9732474e9ec05ebe922bb130b8f7bd3",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.chroma.png"
     },
     {
@@ -5312,12 +5344,12 @@
     {
       "id": "dev.0ruka.goose",
       "name": "Ngỗng trên màn hình\nGoose · 桌面大鹅",
-      "version": "0.1.0-zh1",
+      "version": "0.1.2-zh1",
       "author": "Jamie · 007over汉化",
       "description": "Goose tweak for Entertainment on iOS 27. / Твик Goose для развлечений на iOS 27. / 适用于 iOS 27 娱乐的 Goose 插件。",
       "section": "Entertainment",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.goose-0.1.0-zh1.json",
-      "sha256": "5a0a4bb8bfd34250af634e7492b97a42d73e17487187e005d9ca124a33b83a7e",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.goose-0.1.2-zh1.json",
+      "sha256": "1df39cf7c0d3a000494a954af3faa0c6bd15acb0f7f249d8b8d00de58a5b8a9b",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.goose.png"
     },
     {
@@ -5334,12 +5366,12 @@
     {
       "id": "com.ting.live2dpet",
       "name": "Thú cưng 2D trong suốt\nLive2D · 透明桌宠",
-      "version": "0.4.2-zh1",
+      "version": "0.5.2-zh1",
       "author": "ting · 007over汉化",
       "description": "Live2Dpet tweak for Entertainment on iOS 27. / Твик Live2Dpet для развлечений на iOS 27. / 适用于 iOS 27 娱乐的 Live2Dpet 插件。",
       "section": "Entertainment",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ting.live2dpet-0.4.2-zh1.json",
-      "sha256": "f667e298f0ce2e21ece49c50e95490bcaf55f1b8c752ba3c6adf743994c28a81",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ting.live2dpet-0.5.2-zh1.json",
+      "sha256": "bd7fb22b74f882085dbf887b583c067ad82b20176d1ab0c9cb2245e521da96b4",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ting.live2dpet.png"
     },
     {
@@ -8054,6 +8086,39 @@
       "description": "Dynamic Island shows real-time topographic contour lines. / Dynamic Island отображает топографические линии рельефа. / 灵动岛显示实时等高线效果。",
       "file": "https://raw.githubusercontent.com/rAze-ux/dynamic/main/island.json",
       "sha256": "06c6943406cf75f12b1e4d7e59419dabcbfcf8afbbc832a68c013938dcaabca4"
+    },
+    {
+      "id": "com.bs.keyboard",
+      "name": "BSKeyBoard",
+      "version": "1.0.0",
+      "author": "BS",
+      "description": "Barra de acciones sobre el teclado en todas las apps: copiar, cortar, pegar, seleccionar todo, deshacer, rehacer, mover el cursor y borrar. Necesita 'Stay without jinsb' activado. / Твик для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的插件。",
+      "section": "Keyboard",
+      "prefs": [
+        {
+          "key": "on",
+          "kind": "switch",
+          "title": "Mostrar la barra",
+          "default": true
+        },
+        {
+          "kind": "note",
+          "title": "La barra aparece justo encima del teclado cuando escribes. Los botones usan atajos de teclado, así que funcionan en casi todas las apps. Requiere 'Stay without jinsb'."
+        }
+      ],
+      "script": "// BSKeyBoard: barra de acciones sobre el teclado (copiar, cortar, pegar, seleccionar todo, deshacer, rehacer, mover el cursor,\n// borrar). Vive en SpringBoard y actúa por atajos de hardware (como ClipLog/0xClip de 34306). Necesita \"Stay without jinsb\".\n// Código propio. Licencia GPL-3.0, https://www.gnu.org/licenses/gpl-3.0.html.\nconst VERSION = \"1.0.0\";\nif (typeof newClass !== \"function\" || typeof __jinsb === \"undefined\")\n  throw new Error(\"BSKeyBoard necesita jinsb 2.4.0+ con 'Stay without jinsb' activado\");\n\nconst app = () => cls(\"UIApplication\").sharedApplication();\nconst color = n => cls(\"UIColor\")[n]();\nconst safe = (w, fn) => { try { return fn(); } catch (e) { log(\"BSKeyBoard \" + w + \": \" + e); } };\nconst buzz = () => safe(\"buzz\", () => cls(\"UISelectionFeedbackGenerator\").alloc().init().selectionChanged());\nconst C = __jinsb.tools.C;\n\n// ---- eventos de teclado por hardware ----\nlet hid = 0n;\nfunction key(usage, down) {\n  const cf = C(\"CFAllocatorGetDefault\"); if (!hid) hid = C(\"IOHIDEventSystemClientCreate\", cf); if (!hid) return;\n  const e = C(\"IOHIDEventCreateKeyboardEvent\", cf, C(\"mach_absolute_time\"), 7n, BigInt(usage), down ? 1n : 0n, 0n); if (!e) return;\n  C(\"IOHIDEventSetSenderID\", e, 0x8000000817319375n); C(\"IOHIDEventSystemClientDispatchEvent\", hid, e); C(\"CFRelease\", e);\n}\n// Mantiene las teclas en orden y las suelta en orden inverso (ej. ⌘ abajo, V abajo, V arriba, ⌘ arriba).\nfunction chord(usages) {\n  const seq = []; usages.forEach(u => seq.push([u, 1])); usages.slice().reverse().forEach(u => seq.push([u, 0]));\n  seq.forEach(([u, d], i) => after(0.02 + i * 0.03, () => safe(\"key\", () => key(u, d))));\n}\nconst GUI = 0xE3, SHIFT = 0xE1;\nconst ACT = {\n  copy: [GUI, 0x06], cut: [GUI, 0x1B], paste: [GUI, 0x19], all: [GUI, 0x04],\n  undo: [GUI, 0x1D], redo: [GUI, SHIFT, 0x1D], left: [0x50], right: [0x4F], back: [0x2A],\n};\n// Copia lo seleccionado y abre la app Traductor del iPhone, para pegar allí.\nfunction translate() {\n  buzz(); chord(ACT.copy);\n  after(0.35, () => safe(\"translate\", () => app().call(\"launchApplicationWithIdentifier:suspended:\", \"com.apple.Translate\", false)));\n}\n\n// ---- teclado: ¿está en pantalla? ¿dónde está su borde superior? ----\nconst kbOn = () => safe(\"on\", () => !!cls(\"UIKeyboard\").isOnScreen()) === true;\nconst screenWH = () => { const b = cls(\"UIScreen\").mainScreen().bounds(); return [b[2], b[3]]; };\nfunction kbTop() {\n  const kc = safe(\"kc\", () => app().systemUIScenesCoordinator().inputUISceneController()); if (!kc) return -1;\n  const sc = cls(\"UIScreen\").mainScreen(), disp = sc.displayIdentity(), wh = screenWH(), W = wh[0], H = wh[1];\n  const inside = y => safe(\"pt\", () => !!kc.pointInScreenFixedCoordinateSpace_isInsideKeyboardContentOnDisplay_([W / 2, y], disp)) === true;\n  if (!inside(H - 6)) return -1;\n  let lo = 0, hi = H - 6; while (hi - lo > 3) { const m = (lo + hi) / 2; if (inside(m)) hi = m; else lo = m; }\n  return Math.round(hi);\n}\n\n// ---- la barra ----\nconst HBAR = 46, TAG = 0x42534B42;\n// [acción, símbolo SF, texto de respaldo]\nconst BTN = [\n  [\"left\", \"chevron.left\", \"◀\"], [\"right\", \"chevron.right\", \"▶\"],\n  [\"copy\", \"doc.on.doc\", \"Copiar\"], [\"cut\", \"scissors\", \"Cortar\"], [\"paste\", \"doc.on.clipboard\", \"Pegar\"],\n  [\"all\", \"selection.pin.in.out\", \"Todo\"], [\"undo\", \"arrow.uturn.backward\", \"Deshacer\"],\n  [\"redo\", \"arrow.uturn.forward\", \"Rehacer\"], [\"back\", \"delete.left\", \"⌫\"],\n  [\"translate\", \"character.bubble\", \"🌐\"],\n];\nlet window = null, bar = null, built = 0;\n\nconst Bar = newClass(\"BSKeyBoardBar\", \"UIView\", {\n  \"bt:\": [\"v24@0:8@16\", (self, orig, sender) => safe(\"tap\", () => {\n    const name = String(sender.accessibilityIdentifier());\n    if (name === \"translate\") return translate();\n    const u = ACT[name]; if (u) { buzz(); chord(u); }\n  })],\n});\n\nfunction build(scene, W) {\n  window = cls(\"UIWindow\").alloc().initWithWindowScene_(scene);\n  window.setWindowLevel_(1099); window.setTag_(TAG); window.setBackgroundColor_(color(\"clearColor\")); window.setHidden_(true);\n  bar = Bar.alloc().initWithFrame_([0, 0, W, HBAR]); bar.setAutoresizingMask_(2); window.addSubview_(bar);\n  const blur = cls(\"UIVisualEffectView\").alloc().initWithEffect_(cls(\"UIBlurEffect\").effectWithStyle_(8));\n  blur.setFrame_([0, 0, W, HBAR]); blur.setAutoresizingMask_(18); bar.addSubview_(blur);\n  const line = cls(\"UIView\").alloc().initWithFrame_([0, 0, W, 0.5]); line.setBackgroundColor_(color(\"separatorColor\")); line.setAutoresizingMask_(2); bar.addSubview_(line);\n  const n = BTN.length, bw = W / n;\n  BTN.forEach((b, i) => {\n    const btn = cls(\"UIButton\").buttonWithType_(1);\n    btn.setFrame_([i * bw, 0, bw, HBAR]); btn.setAccessibilityIdentifier_(b[0]); btn.setTintColor_(color(\"labelColor\"));\n    const img = safe(\"sym\", () => cls(\"UIImage\").systemImageNamed_(b[1]));\n    if (img) btn.setImage_forState_(img, 0); else { btn.setTitle_forState_(b[2], 0); btn.setTitleColor_forState_(color(\"labelColor\"), 0); }\n    btn.addTarget_action_forControlEvents_(bar, \"bt:\", 64); bar.addSubview_(btn);\n  });\n  built = W;\n}\nfunction scene() {\n  try { const s = app().windowSceneManager().activeDisplayWindowScene(); if (s) return s; } catch (e) {}\n  const all = safe(\"scenes\", () => (app().connectedScenes().allObjects() || []).filter(s => s.isKindOfClass_(cls(\"UIWindowScene\")))) || [];\n  return all.find(s => s.activationState() === 0) || all[0] || null;\n}\nfunction hide() { if (window) window.setHidden_(true); }\nfunction update() {\n  if (!pref(\"on\", true)) return hide();\n  if (!kbOn()) return hide();\n  const sc = scene(); if (!sc) return hide();\n  const wh = screenWH(), W = wh[0];\n  const top = kbTop(); if (top < 0) return hide();\n  if (!window || built !== W) { hide(); build(sc, W); }\n  if (!sc.isEqual_(window.windowScene())) window.setWindowScene_(sc);\n  window.setFrame_([0, top - HBAR, W, HBAR]); window.setHidden_(false);\n}\n\nlet stop = null;\nconst run = () => { if (!stop) stop = every(0.4, () => safe(\"tick\", update)); };\nconst end = () => { if (stop) { stop(); stop = null; } hide(); };\nonSwitch(on => on ? run() : end());\nafter(1.5, run);\nlog(\"BSKeyBoard\", VERSION, \"listo\");\n",
+      "iconData": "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"
+    },
+    {
+      "id": "com.alaaya.switcherstyle",
+      "name": "SwitcherStyle\nSwitcherStyle · 切换器样式",
+      "version": "1.3",
+      "author": "Alaaaya",
+      "description": "Restyle the App Switcher: grid, carousel or compact layout. / Стиль переключателя: сетка, карусель или компактный вид. / 自定义应用切换器样式：网格、轮播或紧凑布局。",
+      "section": "Đa nhiệm",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.alaaya.switcherstyle-1.3.json",
+      "sha256": "6646c84995c06c95ffe7d4c79db53c9c0fd4e340632f6d2d8f87b9610e806b16",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.alaaya.switcherstyle.png"
     }
   ]
 }
