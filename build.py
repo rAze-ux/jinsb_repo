@@ -63,7 +63,7 @@ SOURCES = [
     ("YangJiiii",     "https://dangdi.dev/jinsb/repo.json",
                       "https://dangdi.dev/jinsb"),
     ("Tilcayo",       "https://vityaig1.github.io/VityaRepo/repo/repo.json",
-                      "https://vityaig1.github.io/VityaRepo"),
+                      "https://vityaig1.github.io/VityaRepo/repo"),
 ]
 
 # ─── Section normalisation ────────────────────────────────────────────────────
