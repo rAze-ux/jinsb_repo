@@ -89,6 +89,9 @@ SECTION_MAP = {
     "iPhone Duo": "Status Bar",
     "Browser": "Utilities",
     "Fun": "Entertainment",
+    "Cửa sổ nổi": "Multitasking",
+    "🎉 Bonne année 2027 🎉": "Entertainment",
+    " 🎉 Bonne année 2027 🎉": "Entertainment",
 }
 
 CAT_ORDER = [
@@ -115,41 +118,56 @@ RU_SECTION = {
     "Home Bar": "полоски Home Bar",
 }
 
-# ─── Manual bilingual translations for key packages ───────────────────────────
+ZH_SECTION = {
+    "Apps": "应用", "Cask 3 (Apps)": "应用",
+    "Status Bar": "状态栏", "Home Screen": "主屏幕",
+    "Lock Screen": "锁屏", "Dock": "程序坞",
+    "System": "系统", "Dynamic Island": "灵动岛",
+    "Control Center": "控制中心", "Gestures": "手势",
+    "Multitasking": "多任务", "App Switcher": "应用切换器",
+    "Themes / UI": "主题与界面", "Entertainment": "娱乐",
+    "Utilities": "工具", "Notifications": "通知",
+    "Privacy": "隐私", "Buttons": "按键",
+    "Camera Control": "相机控制", "Clock": "时钟",
+    "App Library": "App 资源库", "Island": "灵动岛",
+    "Home Bar": "主屏幕横条",
+}
+
+# ─── Manual trilingual translations for key packages (EN / RU / ZH) ───────────
 T = {
-    "com.mrp0tat00.cask3.discord":   ("120 Hz Core Animation scrolling in Discord (9 styles).", "120 Гц прокрутка Core Animation в Discord (9 стилей)."),
-    "com.mrp0tat00.cask3.facebook":  ("120 Hz Core Animation scrolling in Facebook (9 styles).", "120 Гц прокрутка Core Animation в Facebook (9 стилей)."),
-    "com.mrp0tat00.cask3.instagram": ("120 Hz Core Animation scrolling in Instagram (9 styles).", "120 Гц прокрутка Core Animation в Instagram (9 стилей)."),
-    "com.mrp0tat00.cask3.reddit":    ("120 Hz Core Animation scrolling in Reddit (9 styles).", "120 Гц прокрутка Core Animation в Reddit (9 стилей)."),
-    "com.mrp0tat00.cask3.spotify":   ("120 Hz Core Animation scrolling in Spotify (9 styles).", "120 Гц прокрутка Core Animation в Spotify (9 стилей)."),
-    "com.mrp0tat00.cask3.telegram":  ("120 Hz Core Animation scrolling in Telegram (9 styles).", "120 Гц прокрутка Core Animation в Telegram (9 стилей)."),
-    "com.mrp0tat00.cask3.tiktok":    ("120 Hz Core Animation scrolling in TikTok (9 styles).", "120 Гц прокрутка Core Animation в TikTok (9 стилей)."),
-    "com.mrp0tat00.cask3.whatsapp":  ("120 Hz Core Animation scrolling in WhatsApp (9 styles).", "120 Гц прокрутка Core Animation в WhatsApp (9 стилей)."),
-    "com.mrp0tat00.cask3.x":         ("120 Hz Core Animation scrolling in X/Twitter (9 styles).", "120 Гц прокрутка Core Animation в X/Twitter (9 стилей)."),
-    "com.mrp0tat00.cask3.youtube":   ("120 Hz Core Animation scrolling in YouTube (9 styles).", "120 Гц прокрутка Core Animation в YouTube (9 стилей)."),
-    "com.34306.duobar":              ("Two side-by-side rows in the iOS 27 status bar.", "Две строки статус-бара рядом для iOS 27."),
-    "com.mrp0tat00.gravitylite":     ("Icons fall, bounce and slide on Home Screen tilt. Port of Gravity.", "Иконки падают, подпрыгивают и скользят при наклоне. Порт Gravity."),
-    "com.mrp0tat00.iconradius":      ("Custom icon corner radius: full circles, sharp squares, or squircle.", "Настраиваемый радиус скругления иконок: круги, квадраты, скруглённые квадраты."),
-    "com.mrp0tat00.latchkey":        ("Customize Face ID padlock on Lock Screen: move, scale, tint, hide.", "Настройка замка Face ID: позиция, размер, цвет, скрытие."),
-    "com.mrp0tat00.timemover":       ("Move and scale the Lock Screen clock to any position on screen.", "Перемещайте и масштабируйте часы на экране блокировки куда угодно."),
-    "com.nightvibes33.noisland":     ("Disables Dynamic Island Live Activities on iOS 27 until next respring.", "Отключает Live Activities Dynamic Island на iOS 27 до рестарта."),
-    "com.nightvibes33.notodayview":  ("Prevents swipe past first Home Screen page into Today View.", "Блокирует переход в Today View свайпом за первую страницу."),
-    "com.local.islandbreath":        ("Dynamic Island shows real-time topographic contour lines.", "Dynamic Island отображает топографические линии рельефа."),
-    "com.alaaya.arcdock":            ("Arc-shaped floating Dock bar at the bottom of the screen.", "Дугообразная плавающая панель Dock внизу экрана."),
-    "com.alaaya.dockmotion":         ("Gentle dock animation: bob, pulse or wobble. Cleared by respring.", "Мягкая анимация Dock: покачивание, пульсация, дрожание."),
-    "com.alaaya.lockclockx":         ("Reposition and restyle Lock Screen clock: font, size, colour, position.", "Перемещение и изменение стиля часов: шрифт, размер, цвет, позиция."),
-    "com.alaaya.floatingnotifs":     ("Floating banner notifications above content instead of from top.", "Плавающие уведомления-баннеры поверх контента."),
-    "com.alaaya.switcherstyle":      ("Restyle the App Switcher: grid, carousel or compact layout.", "Стиль переключателя: сетка, карусель или компактный вид."),
-    "local.flexclock":               ("Lock screen clock made of images: Anime, Pixel, CRT and Sakura digits.", "Часы из картинок: аниме, пиксельные, CRT и сакура."),
-    "local.glassisland":             ("Dynamic Island as clear Liquid Glass, small and expanded.", "Dynamic Island в виде чистого Liquid Glass."),
-    "local.gravity":                 ("Icons fall, bounce and follow phone tilt on Home Screen.", "Иконки падают, подпрыгивают и следуют за наклоном."),
-    "local.iconshapes":              ("App icons as circles, hearts, stars and more, in Dock and App Switcher too.", "Иконки в форме кругов, сердец, звёзд — везде."),
-    "local.islandglow":              ("Coloured glow around Dynamic Island when it shows an activity.", "Цветное свечение вокруг Dynamic Island при активности."),
-    "local.lineageqs":               ("Android quick settings replace Control Center: brightness, tiles and more.", "Быстрые настройки Android вместо Пункта управления."),
-    "local.snowrain":                ("Falling snow, rain or both on Lock Screen and Home Screen.", "Снег, дождь или оба эффекта на экране блокировки и рабочем столе."),
-    "local.ipaddock":                ("SpringBoard's own floating iPad Dock with recent apps and App Library.", "Родной плавающий iPad Dock с недавними приложениями."),
-    "reynard-default":               ("BrowserRedirect: opens web links in preferred browser instead of Safari.", "BrowserRedirect: открывает ссылки в предпочтительном браузере."),
-    "com.yangjiii.island":           ("Notisland: show notifications inside Dynamic Island as compact badges.", "Notisland: уведомления внутри Dynamic Island в виде значков."),
+    "com.mrp0tat00.cask3.discord":   ("120 Hz Core Animation scrolling in Discord (9 styles).", "120 Гц прокрутка Core Animation в Discord (9 стилей).", "Discord 120Hz 滚动动画（9 种样式）。"),
+    "com.mrp0tat00.cask3.facebook":  ("120 Hz Core Animation scrolling in Facebook (9 styles).", "120 Гц прокрутка Core Animation в Facebook (9 стилей).", "Facebook 120Hz 滚动动画（9 种样式）。"),
+    "com.mrp0tat00.cask3.instagram": ("120 Hz Core Animation scrolling in Instagram (9 styles).", "120 Гц прокрутка Core Animation в Instagram (9 стилей).", "Instagram 120Hz 滚动动画（9 种样式）。"),
+    "com.mrp0tat00.cask3.reddit":    ("120 Hz Core Animation scrolling in Reddit (9 styles).", "120 Гц прокрутка Core Animation в Reddit (9 стилей).", "Reddit 120Hz 滚动动画（9 种样式）。"),
+    "com.mrp0tat00.cask3.spotify":   ("120 Hz Core Animation scrolling in Spotify (9 styles).", "120 Гц прокрутка Core Animation в Spotify (9 стилей).", "Spotify 120Hz 滚动动画（9 种样式）。"),
+    "com.mrp0tat00.cask3.telegram":  ("120 Hz Core Animation scrolling in Telegram (9 styles).", "120 Гц прокрутка Core Animation в Telegram (9 стилей).", "Telegram 120Hz 滚动动画（9 种样式）。"),
+    "com.mrp0tat00.cask3.tiktok":    ("120 Hz Core Animation scrolling in TikTok (9 styles).", "120 Гц прокрутка Core Animation в TikTok (9 стилей).", "TikTok 120Hz 滚动动画（9 种样式）。"),
+    "com.mrp0tat00.cask3.whatsapp":  ("120 Hz Core Animation scrolling in WhatsApp (9 styles).", "120 Гц прокрутка Core Animation в WhatsApp (9 стилей).", "WhatsApp 120Hz 滚动动画（9 种样式）。"),
+    "com.mrp0tat00.cask3.x":         ("120 Hz Core Animation scrolling in X/Twitter (9 styles).", "120 Гц прокрутка Core Animation в X/Twitter (9 стилей).", "X/Twitter 120Hz 滚动动画（9 种样式）。"),
+    "com.mrp0tat00.cask3.youtube":   ("120 Hz Core Animation scrolling in YouTube (9 styles).", "120 Гц прокрутка Core Animation в YouTube (9 стилей).", "YouTube 120Hz 滚动动画（9 种样式）。"),
+    "com.34306.duobar":              ("Two side-by-side rows in the iOS 27 status bar.", "Две строки статус-бара рядом для iOS 27.", "iOS 27 状态栏双行显示。"),
+    "com.mrp0tat00.gravitylite":     ("Icons fall, bounce and slide on Home Screen tilt. Port of Gravity.", "Иконки падают, подпрыгивают и скользят при наклоне. Порт Gravity.", "主屏幕图标随倾斜下落、弹跳、滑动（Gravity 移植版）。"),
+    "com.mrp0tat00.iconradius":      ("Custom icon corner radius: full circles, sharp squares, or squircle.", "Настраиваемый радиус скругления иконок: круги, квадраты, скруглённые квадраты.", "自定义图标圆角：正圆、方角或超椭圆。"),
+    "com.mrp0tat00.latchkey":        ("Customize Face ID padlock on Lock Screen: move, scale, tint, hide.", "Настройка замка Face ID: позиция, размер, цвет, скрытие.", "自定义锁屏 Face ID 锁图标：位置、大小、颜色、隐藏。"),
+    "com.mrp0tat00.timemover":       ("Move and scale the Lock Screen clock to any position on screen.", "Перемещайте и масштабируйте часы на экране блокировки куда угодно.", "任意移动并缩放锁屏时钟。"),
+    "com.nightvibes33.noisland":     ("Disables Dynamic Island Live Activities on iOS 27 until next respring.", "Отключает Live Activities Dynamic Island на iOS 27 до рестарта.", "在下次重启前禁用 iOS 27 灵动岛实时活动。"),
+    "com.nightvibes33.notodayview":  ("Prevents swipe past first Home Screen page into Today View.", "Блокирует переход в Today View свайпом за первую страницу.", "禁止从主屏幕第一页滑动进入今日视图。"),
+    "com.local.islandbreath":        ("Dynamic Island shows real-time topographic contour lines.", "Dynamic Island отображает топографические линии рельефа.", "灵动岛显示实时等高线效果。"),
+    "com.alaaya.arcdock":            ("Arc-shaped floating Dock bar at the bottom of the screen.", "Дугообразная плавающая панель Dock внизу экрана.", "屏幕底部弧形悬浮程序坞。"),
+    "com.alaaya.dockmotion":         ("Gentle dock animation: bob, pulse or wobble. Cleared by respring.", "Мягкая анимация Dock: покачивание, пульсация, дрожание.", "程序坞轻柔动画：浮动、脉动或抖动（重启后失效）。"),
+    "com.alaaya.lockclockx":         ("Reposition and restyle Lock Screen clock: font, size, colour, position.", "Перемещение и изменение стиля часов: шрифт, размер, цвет, позиция.", "重新定位并美化锁屏时钟：字体、大小、颜色、位置。"),
+    "com.alaaya.floatingnotifs":     ("Floating banner notifications above content instead of from top.", "Плавающие уведомления-баннеры поверх контента.", "悬浮通知横幅，显示在内容之上而非顶部。"),
+    "com.alaaya.switcherstyle":      ("Restyle the App Switcher: grid, carousel or compact layout.", "Стиль переключателя: сетка, карусель или компактный вид.", "自定义应用切换器样式：网格、轮播或紧凑布局。"),
+    "local.flexclock":               ("Lock screen clock made of images: Anime, Pixel, CRT and Sakura digits.", "Часы из картинок: аниме, пиксельные, CRT и сакура.", "图片锁屏时钟：动漫、像素、CRT 与樱花数字。"),
+    "local.glassisland":             ("Dynamic Island as clear Liquid Glass, small and expanded.", "Dynamic Island в виде чистого Liquid Glass.", "灵动岛变为通透液态玻璃（收起与展开）。"),
+    "local.gravity":                 ("Icons fall, bounce and follow phone tilt on Home Screen.", "Иконки падают, подпрыгивают и следуют за наклоном.", "主屏幕图标随手机倾斜下落、弹跳并跟随。"),
+    "local.iconshapes":              ("App icons as circles, hearts, stars and more, in Dock and App Switcher too.", "Иконки в форме кругов, сердец, звёзд — везде.", "图标变为圆形、爱心、星星等形状（程序坞与切换器同步生效）。"),
+    "local.islandglow":              ("Coloured glow around Dynamic Island when it shows an activity.", "Цветное свечение вокруг Dynamic Island при активности.", "灵动岛显示活动时呈现彩色光晕。"),
+    "local.lineageqs":               ("Android quick settings replace Control Center: brightness, tiles and more.", "Быстрые настройки Android вместо Пункта управления.", "Android 风格快捷设置替换控制中心：亮度、磁贴等。"),
+    "local.snowrain":                ("Falling snow, rain or both on Lock Screen and Home Screen.", "Снег, дождь или оба эффекта на экране блокировки и рабочем столе.", "锁屏与主屏幕飘雪、下雨或两者同时。"),
+    "local.ipaddock":                ("SpringBoard's own floating iPad Dock with recent apps and App Library.", "Родной плавающий iPad Dock с недавними приложениями.", "SpringBoard 原生 iPad 悬浮程序坞，含最近应用与 App 资源库。"),
+    "reynard-default":               ("BrowserRedirect: opens web links in preferred browser instead of Safari.", "BrowserRedirect: открывает ссылки в предпочтительном браузере.", "BrowserRedirect：使用首选浏览器打开链接，替代 Safari。"),
+    "com.yangjiii.island":           ("Notisland: show notifications inside Dynamic Island as compact badges.", "Notisland: уведомления внутри Dynamic Island в виде значков.", "Notisland：在灵动岛内以紧凑徽标显示通知。"),
 }
 
 
@@ -158,16 +176,22 @@ def norm_section(s):
 
 
 def make_bilingual(pkg, sec):
+    """Returns description in three languages: English / Russian / Chinese."""
     pid = pkg.get("id", "")
     orig = pkg.get("description", "")
     if pid in T:
-        en, ru = T[pid]
-        return f"{en} / {ru}"
+        en, ru, zh = T[pid]
+        return f"{en} / {ru} / {zh}"
     ru_sec = RU_SECTION.get(sec, "iOS 27")
+    zh_sec = ZH_SECTION.get(sec, "iOS 27")
+    # Original description is already English
     if orig and all(ord(c) < 0x0300 for c in orig):
-        return f"{orig} / Твик для {ru_sec} на iOS 27."
+        return f"{orig} / Твик для {ru_sec} на iOS 27. / 适用于 iOS 27 {zh_sec}的插件。"
+    # Original is non-English (Vietnamese, Chinese, etc.) - build a readable stub
     name_en = pid.split(".")[-1].replace("-", " ").replace("_", " ").title()
-    return f"{name_en} tweak for {sec} on iOS 27. / Твик {name_en} для {ru_sec} на iOS 27."
+    return (f"{name_en} tweak for {sec} on iOS 27. "
+            f"/ Твик {name_en} для {ru_sec} на iOS 27. "
+            f"/ 适用于 iOS 27 {zh_sec}的 {name_en} 插件。")
 
 
 def cat_key(p):
@@ -227,7 +251,7 @@ if __name__ == "__main__":
     secs = Counter(p["section"] for p in final)
     result = {
         "name": "Merged JINSB Repo",
-        "description": f"{len(final)} unique packages from {len(SOURCES)} repositories • bilingual EN/RU • sorted by function • updated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}",
+        "description": f"{len(final)} unique packages from {len(SOURCES)} repositories • trilingual EN/RU/ZH • sorted by function • updated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}",
         "packages": final,
     }
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "repo.json")
