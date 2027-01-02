@@ -6,6 +6,7 @@ Run on CI:     python build.py  (GitHub Actions calls this automatically)
 """
 import json, urllib.request, os
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
 # ─── All source repositories (name, repo.json URL, base URL) ──────────────────
@@ -92,7 +93,21 @@ SOURCES = [
                       "https://raw.githubusercontent.com/nguyenls3005-cell/repo/main"),
     ("elixss-CameraClick", "https://raw.githubusercontent.com/elixss/CameraClick/main/repo.json",
                       "https://raw.githubusercontent.com/elixss/CameraClick/main"),
+    ("aaboba979",     "https://raw.githubusercontent.com/aaboba979/jinsb-mod-repo/main/repo.json",
+                      "https://raw.githubusercontent.com/aaboba979/jinsb-mod-repo/main"),
+    ("johnherry-en",  "https://steep-resonance-72c7.johnherry.workers.dev/repo-en.json",
+                      "https://steep-resonance-72c7.johnherry.workers.dev"),
 ]
+
+# ─── English descriptions mirror ──────────────────────────────────────────────
+# The aggregate repo-en.json carries Vietnamese descriptions, but the
+# per-package files it links to (packages/<id>-<version>-en.json) carry real
+# English ones. We fetch those once, cache them in en_desc.json and only
+# re-fetch a package when its version changes.
+EN_MIRROR = "https://steep-resonance-72c7.johnherry.workers.dev"
+EN_MIRROR_REPO = f"{EN_MIRROR}/repo-en.json"
+DESC_CACHE_FILE = "en_desc.json"
+DESC_FETCH_WORKERS = 16
 
 # ─── Section normalisation ────────────────────────────────────────────────────
 SECTION_MAP = {
@@ -233,6 +248,102 @@ def cat_key(p):
     return (idx, p.get("name", "").lower())
 
 
+# ─── English descriptions from the EN mirror ──────────────────────────────────
+
+def _http_get(url, timeout=15):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8")
+
+
+def _script_dir():
+    return os.path.dirname(os.path.abspath(__file__))
+
+
+def clean_en_desc(desc):
+    """Strip the 'By <author> — ' credit and keep the English body."""
+    if not desc:
+        return None
+    d = desc.strip()
+    body = d.split("—", 1)[1].strip() if d.lower().startswith("by ") and "—" in d else d
+    for ch, rep in (("\u2014", "-"), ("\u2013", "-"), ("\u201c", '"'), ("\u201d", '"'),
+                    ("\u2018", "'"), ("\u2019", "'"), ("\u2026", "...")):
+        body = body.replace(ch, rep)
+    return body if body and all(ord(c) < 0x0300 for c in body) else None
+
+
+def clean_en_name(name):
+    """Extract the English name from the mirror's 'VN\nEN · ZH' format."""
+    if not name:
+        return None
+    n = name.strip()
+    if "\n" in n:
+        rest = n.split("\n", 1)[1].strip()
+        if not rest:
+            return None
+        part = rest.split("·", 1)[0].strip()
+        return part if part and all(ord(c) < 0x0300 for c in part) else None
+    # No newline: keep it only if it is already plain English
+    return n if n and all(ord(c) < 0x0300 for c in n) else None
+
+
+def refresh_en_descriptions():
+    """Return ({id: English description}, {id: English name}) from the EN mirror.
+    Cached in en_desc.json next to build.py; a package is re-fetched when its
+    version changes, when it is new, or when the cache entry predates name storage."""
+    path = os.path.join(_script_dir(), DESC_CACHE_FILE)
+    cache = {}
+    if os.path.exists(path):
+        try:
+            with open(path, encoding="utf-8") as f:
+                cache = json.load(f)
+        except Exception:
+            cache = {}
+    try:
+        mirror = json.loads(_http_get(EN_MIRROR_REPO))
+        entries = {p["id"]: p for p in mirror.get("packages", []) if p.get("id")}
+    except Exception as e:
+        print(f"ERR  EN mirror: {str(e)[:60]}")
+        return ({k: v["en"] for k, v in cache.items() if v.get("en")},
+                {k: v["name"] for k, v in cache.items() if v.get("name")})
+
+    todo = [(pid, cur) for pid, cur in entries.items()
+            if not (pid in cache and cache[pid].get("v") == cur.get("version")
+                    and "name" in cache[pid])]
+
+    def job(item):
+        pid, cur = item
+        f = cur.get("file", "")
+        if not f:
+            return None
+        url = f if f.startswith("http") else f"{EN_MIRROR}/{f}"
+        try:
+            d = json.loads(_http_get(url))
+            return (pid, cur.get("version"),
+                    clean_en_desc(d.get("description", "")),
+                    clean_en_name(d.get("name", "")))
+        except Exception:
+            return None
+
+    fetched = 0
+    if todo:
+        with ThreadPoolExecutor(max_workers=DESC_FETCH_WORKERS) as ex:
+            for res in ex.map(job, todo):
+                if res is None:
+                    continue
+                pid, ver, en, name = res
+                cache[pid] = {"v": ver, "en": en, "name": name}
+                if en:
+                    fetched += 1
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=2)
+    print(f"EN descriptions: {sum(1 for v in cache.values() if v.get('en'))} available, "
+          f"EN names: {sum(1 for v in cache.values() if v.get('name'))} "
+          f"(fetched {fetched} this run, {len(todo)} checked)")
+    return ({k: v["en"] for k, v in cache.items() if v.get("en")},
+            {k: v["name"] for k, v in cache.items() if v.get("name")})
+
+
 def fetch_all():
     all_packages = []
     seen_ids = set()
@@ -261,10 +372,15 @@ def fetch_all():
     return all_packages
 
 
-def build(raw_packages):
+def build(raw_packages, en_desc=None, en_name=None):
     final = []
     for pkg in raw_packages:
         p = dict(pkg)
+        pid = p.get("id", "")
+        if en_desc and pid in en_desc:
+            p["description"] = en_desc[pid]
+        if en_name and pid in en_name:
+            p["name"] = en_name[pid]
         p["section"] = norm_section(p.get("section", ""))
         p["description"] = make_bilingual(p, p["section"])
         final.append(p)
@@ -277,7 +393,8 @@ if __name__ == "__main__":
     print(f"Fetching {len(SOURCES)} repositories...")
     raw = fetch_all()
     print(f"\n{len(raw)} unique packages collected.")
-    final = build(raw)
+    en_desc, en_name = refresh_en_descriptions()
+    final = build(raw, en_desc, en_name)
     secs = Counter(p["section"] for p in final)
     result = {
         "name": "Merged JINSB Repo",
