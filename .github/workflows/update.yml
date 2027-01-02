@@ -1,5 +1,5 @@
-# Auto-update JINSB merged repo from 26 sources
-# Runs every 15 minutes and commits updated repo.json
+# Auto-update JINSB merged repo from all sources
+# Runs every 15 minutes, translates names/descriptions/settings and commits the result
 
 name: Update Merged JINSB Repo
 
@@ -8,9 +8,15 @@ on:
     - cron: "*/15 * * * *"  # every 15 minutes
   workflow_dispatch:  # manual trigger
 
+# never run two builds at once (the first translation run is long)
+concurrency:
+  group: build-merged-repo
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 170
     permissions:
       contents: write
 
@@ -26,12 +32,19 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Download and build merged repo.json
+      - name: Install translator
+        run: pip install deep-translator
+
+      - name: Download, translate and build merged repo.json
+        timeout-minutes: 150
+        env:
+          BUILD_MINUTES: "120"   # stop translating after 2 hours, the next run continues
         run: python build.py
 
       - name: Commit and push if updated
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add repo.json
-          git diff --cached --exit-code repo.json || (git commit -m "chore: update merged repo" && git push)
+          git add -A
+          git diff --cached --quiet || (git commit -m "chore: update merged repo" && git push)
