@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "507 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 03:30 UTC",
+  "description": "507 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 03:45 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -1664,13 +1664,13 @@
     {
       "id": "pink.rin.batterygif",
       "name": "BatteryGIF",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "SimplyRin",
       "description": "An animated GIF on the battery icon, moves with it beside the Dynamic Island. Choose one of the list, a web address or a picture of your own. AGPL-3.0, based on Terminus (GPL-3.0). Source: https://github.com/SimplyRin/BatteryGIF / Твик для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的插件。",
       "section": "Status Bar",
       "only": "bar",
-      "file": "https://repo.rin.pink/jinsb/packages/pink.rin.batterygif-1.0.2.json",
-      "sha256": "b81c9f38eb78e0ead8f073b274e10ae6bd8b675fb7aac61ee073ae02baf0c19c"
+      "file": "https://repo.rin.pink/jinsb/packages/pink.rin.batterygif-1.0.3.json",
+      "sha256": "6d70a9d6b35d1cff72f71910e059c532e73423a7cb64f7f8f01000f9e12435cc"
     },
     {
       "id": "com.lsnguyen.ios26battery",
