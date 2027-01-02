@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "511 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 07:30 UTC",
+  "description": "511 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 07:45 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -3759,12 +3759,12 @@
     {
       "id": "com.skylo.lunajin",
       "name": "Lunajin",
-      "version": "0.5.1",
+      "version": "0.5.3",
       "author": "Skylo",
       "description": "A compact Lock Screen clock: the date, the time, the battery and a line of your own, in Liquid Glass, gradients and moving rainbow colors. It makes room for large album art. / Твик для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的插件。",
       "section": "Lock Screen",
-      "file": "https://jinsb.mommy.wiki/packages/com.skylo.lunajin-0.5.1.json",
-      "sha256": "3adf57b9939d53e3811104a6c9fb6678364ee4c95c415ee6dfeccc3aa9eae3f5",
+      "file": "https://jinsb.mommy.wiki/packages/com.skylo.lunajin-0.5.3.json",
+      "sha256": "d82df271cb0d73d8c57d884a40c30f51a2230a9f90558e1a5a9b926da3f8be58",
       "icon": "https://jinsb.mommy.wiki/icons/com.skylo.lunajin.png"
     },
     {
