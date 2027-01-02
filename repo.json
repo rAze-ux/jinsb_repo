@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "515 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 08:51 UTC",
+  "description": "515 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 09:00 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -23,7 +23,7 @@
       "section": "Apps",
       "app": "com.baidu.netdisk",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiaom.baidunetdisk.adloc-1.13.json",
-      "sha256": "467208bdda9161f68f45c602684dd3e699c857eab7639dd0bdcd4a2d9d508168",
+      "sha256": "191fde0ab45ec90755d80a70ebaef1fade60ec2c578234cbc0bbe80757440028",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.xiaom.baidunetdisk.adloc.png"
     },
     {
@@ -35,7 +35,7 @@
       "section": "Apps",
       "app": "com.danlan.xiaolan",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiaom.bluedx.adloc-3.10.json",
-      "sha256": "2d0a9c902f6025059b9713302f15277aade9cdb37ee75266f6fff5f5102f40d2",
+      "sha256": "165b5ca32abfd4effe21542d2e9a82cdd83c6d9cac2d9275241139405f4053df",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.xiaom.bluedx.adloc.png"
     },
     {
@@ -155,7 +155,7 @@
       "section": "Apps",
       "app": "CtClient",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiaom.chinatelecom.adloc-1.13.json",
-      "sha256": "05e4553806f7d5b33fbb08efa26488221cff495dd9ba4fe1e5ab8d4ad39c5b7f",
+      "sha256": "4fe979e2e6222dcddc6a74a4172a4794220344843f958a0ca318c3f3f425319f",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.xiaom.chinatelecom.adloc.png"
     },
     {
@@ -215,7 +215,7 @@
       "section": "Apps",
       "app": "com.hammerandchisel.discord",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/lite.sunbird.discord-1.2-zh1.json",
-      "sha256": "fe927e2838ea5b7ea313034c4b3112370849f8271741c12282ae3636c35ae994",
+      "sha256": "27d93ae897fe9475f5be4be4d0c8ef7b7a16c7039b12427c254af2ca78f6266b",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/lite.sunbird.discord.png"
     },
     {
@@ -274,7 +274,7 @@
       "section": "Apps",
       "app": "com.jiccos.aloha",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiaom.fankanew.adloc-1.13.json",
-      "sha256": "cdfc5dd36eec1427f9fac80071496526609383176c69422922b3216a5d68082b",
+      "sha256": "41202744bf39308c667344c2c5267809305260a2a40b0add03d5e023bf37ef43",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.xiaom.fankanew.adloc.png"
     },
     {
@@ -286,7 +286,7 @@
       "section": "Apps",
       "app": "com.wealoha.aloha",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiaom.fanka.adloc-2.13.json",
-      "sha256": "0a96c5fa9ead3d7bce3516c4f371d13e1867c05b1a84df73079ff6c2fbcddb33",
+      "sha256": "098b6435b35edfb4cf121db476ebcbcc355e18608dc9fb141e09a479449a5f3e",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.xiaom.fanka.adloc.png"
     },
     {
@@ -345,7 +345,7 @@
       "section": "Apps",
       "app": "com.yueyou.cyreader",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.qimaolite-1.5.11-zh1.json",
-      "sha256": "6f549c185b87008fdb7f4ff0d96c45a121b4b2504dd3432339205a967ffb967c",
+      "sha256": "206e6c23d72dcbe95c86a55acb5f4ac1111c53b05e72d2aaad197ae8b9b93caf",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.jq.qimaolite.png"
     },
     {
@@ -357,7 +357,7 @@
       "section": "Apps",
       "app": "com.spotify.client",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.spotifylite-1.1-zh1.json",
-      "sha256": "09f2e62603470de1402bf1ada5160e75b99f13f1fb6650b0be85d653875fe716",
+      "sha256": "4089795b03ecb33cd171017ca3a46337cf0e1b315e4474c892250ff463d48632",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.jq.spotifylite.png"
     },
     {
@@ -369,7 +369,7 @@
       "section": "Apps",
       "app": "com.dragon.read",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.fanqielite-1.6-zh1.json",
-      "sha256": "be1c50dc9ba88695e00c223540b5047a127f92e82187ddaab1651ad66030fa94",
+      "sha256": "ede9120aa5f9596550bdea8e3f360881a2909746ff7cecb0e67347bc840e14c6",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.jq.fanqielite.png"
     },
     {
@@ -417,7 +417,7 @@
       "section": "Apps",
       "app": "com.spotify.client",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.bytevalley.spotify.lyrics-0.0.7-js.9.json",
-      "sha256": "9cc9dea1d608857fbbaa6977c3161ced830a4bc3d48093b011bdc948ba85646f",
+      "sha256": "54490ace50de18480955265b8989a49e4686ea2bac5355b1cd97ebc8c00ab9e0",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.bytevalley.spotify.lyrics.png"
     },
     {
@@ -429,7 +429,7 @@
       "section": "Apps",
       "app": "com.meitu.mtxx",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiaom.meitu.adloc-1.13.json",
-      "sha256": "0b1abe65f83c6cc58944d9b619ac3e894c5ed08e64fbf48f0250a7de8d22799c",
+      "sha256": "b0ad6e984cb9903921775fc897b27dda100526b1762ae0cd9678e7f25771add9",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.xiaom.meitu.adloc.png"
     },
     {
@@ -465,7 +465,7 @@
       "section": "Apps",
       "app": "com.tencent.xin",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.wechatantirevoke-1.1.1.json",
-      "sha256": "fc920f734290b67fe5da0a0577e287e9d436505473f3e8316db44fa4fbc888c9",
+      "sha256": "7b6683c8f80ce2fdde211bfca98f9234157c58a3364c51ee128e24441b455c72",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/my.source.wechatantirevoke.png"
     },
     {
@@ -513,7 +513,7 @@
       "section": "Apps",
       "app": "com.quark.clouddrive",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiaom.quarkdrive.adloc-1.13.json",
-      "sha256": "9a9f700553cfcd06589fa788286bfdd11c8695ef598395ac79dbc475ea2dbf32",
+      "sha256": "7d577f2c31332f36b0ced8c0d55cbd21753f1d3ff27010571f68e1d3015e5ecb",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.xiaom.quarkdrive.adloc.png"
     },
     {
@@ -549,7 +549,7 @@
       "section": "Apps",
       "app": "com.tencent.xin",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.wechatmsgtime-1.2.2.json",
-      "sha256": "83f8cfa63fbc479fb0b7b7ca3e8659e68bc425e4f32e8737026e9457a9f8afb9",
+      "sha256": "bde0f65e364f1d54b5b74cc4f821112cc143d4d87f6a10cb0ec178de8a806ebc",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/my.source.wechatmsgtime.png"
     },
     {
@@ -573,7 +573,7 @@
       "section": "Apps",
       "app": "com.apple.Preferences",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.houdini27.aboutcustomizer-1.2-zh1.json",
-      "sha256": "1137ff6fa95e3db128189f9992ab40668a09e7202c6b659e15f2cb73b473edff",
+      "sha256": "8753d182b0eea1eae453598cf110c70e4ccf01b4f110012a67b19a35412d7683",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.houdini27.aboutcustomizer.png"
     },
     {
@@ -848,7 +848,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.alipay.iphoneclient",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.alipay-1.0.6.json",
-      "sha256": "f1a563aaf573fd3272eb58866fb41721920193bdc0202c903ff9e0f74736460f",
+      "sha256": "4c94e826be9198be87e85740e841e1f37d41887ae4acd77f96037258cdb655b4",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.alipay.png"
     },
     {
@@ -860,7 +860,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.autonavi.amap",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.amap-1.0.6.json",
-      "sha256": "eed7edae590f65c526983b1b0f5ffd3aa6a5a4a82aab626d90177a03bc48bac4",
+      "sha256": "e41eecb762c83de68fa041a302b03d17ccef27d733b56dd764f769d10c6832d6",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.amap.png"
     },
     {
@@ -872,7 +872,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.baidu.BaiduMobile",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.baidu-1.0.6.json",
-      "sha256": "0d54bdc665f92c9f78d82f9afa4e3f7b759736cb2010b7498601e807e747a329",
+      "sha256": "f210b1d2c844bae64cc0a59c222b243d2f669baaa15408ad351289503a929609",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.baidu.png"
     },
     {
@@ -884,7 +884,7 @@
       "section": "Cask 3 (Apps)",
       "app": "tv.danmaku.bilianime",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.bilibili-1.0.6.json",
-      "sha256": "6837e51dcf9f957b5f8170b984c970ca47cd5e5df56c6134a8f2e7b15261c1b9",
+      "sha256": "eab5d0005acac1b7d6ce8cc34c16f5237a7315084d27e48f13b9600e98657123",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.bilibili.png"
     },
     {
@@ -1006,7 +1006,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.ss.iphone.ugc.Aweme",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.douyin-1.0.6.json",
-      "sha256": "c2029d8bd80612b2ba9eb72a4bc9c3b40feeab3fad23f58b1cf639cbba2889b2",
+      "sha256": "6e124cb93379c4849d82ae01dc99f252c55f38ddf6d51ff0fb65b147bcdcee4f",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.douyin.png"
     },
     {
@@ -1018,7 +1018,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.mobilenotes",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.notes-1.0.6.json",
-      "sha256": "841c05f38a36cfea37294b8d8a259d5a9e6d29799f1a2bbd8f3a0e46496c8091",
+      "sha256": "774033809e8f1078fd28b4bb149e80a112694c4f9a9644bb6a23d9a54a0e7b2f",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.notes.png"
     },
     {
@@ -1030,7 +1030,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.AppStore",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.appstore-1.0-zh1.json",
-      "sha256": "81ebd6400b539590dc528ded90d1c6ce57b89a275928618f938d1cbfef0b5ab7",
+      "sha256": "940a377eb31749310bb7859edaec4adc3a52587e33813b69840217753b45654c",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.appstore.png"
     },
     {
@@ -1042,7 +1042,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.AppStore",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.appstore-1.0.6-zh1.json",
-      "sha256": "f1b9926754382cda65f1282fa7246ad4fc7baa6f47532cbd6fe962acfc6d25d1",
+      "sha256": "00854c14489f8046dbaa2108b949d883a9e548ef360384845d6a9f87dcbe9f00",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.appstore.png"
     },
     {
@@ -1054,7 +1054,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.tencent.mqq",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.qq-1.0.6-zh1.json",
-      "sha256": "453aed6899fd85f470505816a86eb2b9f058775fce7ddb6f6684a32432381319",
+      "sha256": "2183dcb8fa2b82bc2097f118fda4d55286b7ed8741c2ce10f0cf491abbd4e507",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.qq.png"
     },
     {
@@ -1066,7 +1066,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.mobilesafari",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.safari-1.0.6-zh1.json",
-      "sha256": "5a6c14a9ac148ddd8b843ad1f3cc3b95d5ba50d379b4a225c9c2647633ee3dc2",
+      "sha256": "e184aa3e7b08552c26188c6dc7228004cd5e0e0133ccd214c85ec11364e6ecbb",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.safari.png"
     },
     {
@@ -1078,7 +1078,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.tencent.xin",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mrp0tat00.cask3.wechat-1.3-zh1.json",
-      "sha256": "2adda10f2cb6765094adca8b18c85caed5b0a6b1d028e5b55ce04173dcef1abe",
+      "sha256": "0d00802cb8bccd310158b4bcd1b932d9b98cdf361c5c80d98a690baab573d567",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.mrp0tat00.cask3.wechat.png"
     },
     {
@@ -1090,7 +1090,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.Preferences",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.settings-1.0-zh1.json",
-      "sha256": "ad88c67a9be7507f2b271f816ed4b98891254b7a822836ec9f6f506d2d4705b0",
+      "sha256": "1efbbcf424e88b0a0e3c510111f0ee3a74d16051e635427dc61e7321a6949e0c",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.settings.png"
     },
     {
@@ -1102,7 +1102,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.DocumentsApp",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.files-1.0-zh1.json",
-      "sha256": "40c34deb58785c0c79334c43df79715830415264b3988f94ad92fe00a567a248",
+      "sha256": "d1e9a5aad8201e76bcadcd4ac92b131f5acacb864042cfb34c827108aef8f13a",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.files.png"
     },
     {
@@ -1114,7 +1114,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.mobilemail",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.mail-1.0-zh1.json",
-      "sha256": "d2825a710dd42e1546628b96f5b8a3b2a90b75e0617de0ad2a07683d7ba142be",
+      "sha256": "970ceb26552fa491ac28006110af6627d7eb3b597c437f078ed14ba4e0b07c56",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.mail.png"
     },
     {
@@ -1126,7 +1126,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.MobileSMS",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.messages-1.0-zh1.json",
-      "sha256": "b81a63af6d8db22612bdfa455e862a4bfe3ced1ff3c8415cfebf6ba5c9cb9a15",
+      "sha256": "3bc2fc001913aae9346b788b605922969d459a039db456a54473f0b918cd04ea",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.messages.png"
     },
     {
@@ -1138,7 +1138,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.Music",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.music-1.0-zh1.json",
-      "sha256": "a7464763526659067c9ba041f654cddf092c7de57436727b12544d4d8dbcfe1f",
+      "sha256": "77c7adf72a2177eaa49188bb0f38081178978539cf4b6dd9a92ad7fb536bcb93",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.music.png"
     },
     {
@@ -1150,7 +1150,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.mobilenotes",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.notes-1.0-zh1.json",
-      "sha256": "3b304452b0ca6b5d345271326863e3e5872be09e369c18db488928d6b13edd41",
+      "sha256": "02186df36cd78a4849924413448247748507c94649ebdf3061292fd835ba0474",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.notes.png"
     },
     {
@@ -1162,7 +1162,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.mobileslideshow",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.photos-1.0-zh1.json",
-      "sha256": "7c4ef0df31739ceed8b35ff5a89bf6cfbf828b259853059c19cc38ea9a02e04a",
+      "sha256": "311841735d99fd9d9b885b1f6d82ba753f4bd9e71e333080f87bf91baa6f7de6",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.photos.png"
     },
     {
@@ -1174,7 +1174,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.tencent.mqq",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.qq-1.0-zh1.json",
-      "sha256": "c1d8be3d1274d6fe92b9478b3b1abdeed77fe781aff3d8c8ca1acfab97e8b456",
+      "sha256": "790c181338fa05466796b014eac28df39d43e0a445774c8f19fc38200a326bcd",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.qq.png"
     },
     {
@@ -1186,7 +1186,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.mobilesafari",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.safari-1.0-zh1.json",
-      "sha256": "3ccdba37e25570c02a2d9beee628386c4cd6c49811d408431deee6747478ebd9",
+      "sha256": "9992274de9147cd79c863b0437c547e562f8e3646fe4669fc36328eabb5183dd",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.safari.png"
     },
     {
@@ -1198,7 +1198,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.tencent.xin",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.wechat-1.0-zh1.json",
-      "sha256": "dccc8fcfd83a4b465a3bc47aaa7780518a56d16e60c66f2902ac8b288a70865c",
+      "sha256": "4679acc0d90e01912706ba097a7a113b781c3f5fbc96baaa4c0440df4cdc4d64",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.wechat.png"
     },
     {
@@ -1210,7 +1210,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.360buy.jdmobile",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.jd-1.0.6.json",
-      "sha256": "64fd8aef873d7f8c22f42f819cfa7736c3d3557e401e88d57758c9158e9a7a1f",
+      "sha256": "1331d95d853518a249490d838307621e44ce339a876a087822d745beedcd7471",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.jd.png"
     },
     {
@@ -1222,7 +1222,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.mobilemail",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.mail-1.0.6.json",
-      "sha256": "d351ae5526ab176fcc7dcbe0105ad2a45081be812294d388751ae16036eefa29",
+      "sha256": "5087e2cf61cb1b7d8616100634c698fa386e52dd7212cd19b80a7377ae4a8ca6",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.mail.png"
     },
     {
@@ -1234,7 +1234,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.meituan.imeituan",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.meituan-1.0.6.json",
-      "sha256": "491f2e5637fd72f228cdf3655d59a935aaca4ba778dfe3ca3723036576e11f84",
+      "sha256": "b0293e1fffc347fabfb8f7bca32cd2e34a067f35e688586cf086d222840bf6ed",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.meituan.png"
     },
     {
@@ -1246,7 +1246,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.netease.cloudmusic",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.netease-1.0.6.json",
-      "sha256": "edded5969734481d85613efb48de90365ed9e235d2740736fe5be1b715cb08f2",
+      "sha256": "955359dce916ec3195d9ed932db4e243892db0e0ce811b9185d5771369152f23",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.netease.png"
     },
     {
@@ -1258,7 +1258,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.Music",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.music-1.0.6.json",
-      "sha256": "60f916d4df8eba6b0f2d521f4b02e80f2221d7eab2959c5ce3f2b2c8244f2271",
+      "sha256": "77a11ba34625499a3e9e65e6e5a7c1a89b9a0ac286fc0da4862538080e9a2d01",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.music.png"
     },
     {
@@ -1270,7 +1270,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.tencent.QQMusic",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.qqmusic-1.0.6.json",
-      "sha256": "ecebb943da8c91654412cf14c3b3b6bd47b2a9f1a99c6e1724f7a6d5b083d11b",
+      "sha256": "ac751a60ef900eade5f0d629b8a7d6e45d32e1de1263790e0b0e6eec7881c11c",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.qqmusic.png"
     },
     {
@@ -1282,7 +1282,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.shortcuts",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.shortcuts-1.0.6.json",
-      "sha256": "2d65b7160509f188f442e9ee8ddbbd8aa912aff5749148e77466a51fefcc4c23",
+      "sha256": "bf1a239c9a731ab18685a9b5231d731a7ebeb554f948bf0e6267b7a3343138d2",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.shortcuts.png"
     },
     {
@@ -1294,7 +1294,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.xunmeng.pinduoduo",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.pinduoduo-1.0.6.json",
-      "sha256": "b856c7855246f9a89038c29c5fd417f75fce51a6012f5edf01b999644e42ad81",
+      "sha256": "c4563bbdf2eb43d1034042293b19ce29dd7cbb59e06855ce4bfb664c30d60aeb",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.pinduoduo.png"
     },
     {
@@ -1306,7 +1306,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.taobao.taobao4iphone",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.taobao-1.0.6.json",
-      "sha256": "e8fde2518fae65c475c7a535cd10f7f081ff7d2dadd28053a739f6120a6b223b",
+      "sha256": "01462b8a567b19be88cb05d71f2d4f3fe94463d32a509d12e50f204ddba21612",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.taobao.png"
     },
     {
@@ -1318,7 +1318,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.MobileSMS",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.messages-1.0.6.json",
-      "sha256": "ddd365bb5b3955de64cc11f8c96cf52c96a90620f01ba7e0fcaf4748ad2c2cd8",
+      "sha256": "2fe136c36e6ba7b089ac5cac58d8cb181aaf3b4816310467ea778e0233121100",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.messages.png"
     },
     {
@@ -1330,7 +1330,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.tencent.xin",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.wechat-1.0.6.json",
-      "sha256": "2c1366d3bb761506ed37140ef3dc7946cb6ac289346798f890a6d15fa9cd6534",
+      "sha256": "fb2a0eee71c451cc0747b3a91f279e9954eb3c9fcdf70ac6f69cfef1fe3ceb13",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.wechat.png"
     },
     {
@@ -1342,7 +1342,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.sina.weibo",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.weibo-1.0.6.json",
-      "sha256": "50905ef88ce5bdd8cab7485e15d7f89cfaff0b66a94eb65a33783c78c2f7ce78",
+      "sha256": "e8439bbf861fa4fa0bfaf8299b9d1b4ab02aae6e1457761e2d4ff2a4aabc3ba6",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.weibo.png"
     },
     {
@@ -1354,7 +1354,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.taobao.fleamarket",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.xianyu-1.0.6.json",
-      "sha256": "1f0e38c3e75a4fa8218eb6b47882b38500894b93e1bfd1a80b0b97115a2666ed",
+      "sha256": "a0a021e29fbd76ae9f2ba60c3f011ba9930d30b197d1cca0457c357b36a4b763",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.xianyu.png"
     },
     {
@@ -1366,7 +1366,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.xingin.discover",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.xiaohongshu-1.0.6.json",
-      "sha256": "1bd57d0a250c6c662dfbe68f72a37eeb1a18faa627aaa30b27bd6b5ad7d74195",
+      "sha256": "825bf54b58399708bad5ecf919a804fe3799897dcc139a322539b385941b743e",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.xiaohongshu.png"
     },
     {
@@ -1378,7 +1378,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.zhihu.ios",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.zhihu-1.0.6.json",
-      "sha256": "b0203f56058b642c67d649dbfd265d58d889f3d8c85ea370b555473a33957e7d",
+      "sha256": "823a494e650217a2b57004f26dada5cf4c73f826ec903ca8aa6d7ae71410ac46",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.zhihu.png"
     },
     {
@@ -1433,7 +1433,7 @@
       "description": "Islandlyrics tweak for Dynamic Island on iOS 27. / Твик Islandlyrics для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Islandlyrics 插件。",
       "section": "Dynamic Island",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.islandlyrics-0.74.0.json",
-      "sha256": "2ffb9767a8be5e4860a3f68de3b3688c10a0c65368f6f81ae8d5c7ded30cd6bb",
+      "sha256": "d1650c87279e48b422d4749780717fefd140052b174d1abe26751b05f578fb72",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/my.source.islandlyrics.png"
     },
     {
@@ -1680,7 +1680,7 @@
       "description": "Ios26Battery tweak for Status Bar on iOS 27. / Твик Ios26Battery для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Ios26Battery 插件。",
       "section": "Status Bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.lsnguyen.ios26battery-1.0.1-zh1.json",
-      "sha256": "68066a346f684c056f16fd94f133cba65eb8ab14a7f548584104d6efa58f05ba",
+      "sha256": "2fa484e44a3aad9210a90dbd2dd5d7d5e7401b9e031bb2b68860657e14d84195",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.lsnguyen.ios26battery.png"
     },
     {
@@ -1889,7 +1889,7 @@
       "description": "Sbsize tweak for Status Bar on iOS 27. / Твик Sbsize для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Sbsize 插件。",
       "section": "Status Bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.custom.sbsize-2.2-zh1.json",
-      "sha256": "70149b4234fd38c5d439c5edc52a62d738005c129b4a5ba5b017dd98347939e9",
+      "sha256": "8c1183ac5ac766493ea2d219d713c4e4f183fccc86930bead7685d6814eddc50",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.custom.sbsize.png"
     },
     {
@@ -2138,7 +2138,7 @@
       "description": "Bar tweak for Status Bar on iOS 27. / Твик Bar для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Bar 插件。",
       "section": "Status Bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.seconds.bar-0.4.0-zh1.json",
-      "sha256": "3a8a223c832dda51afb1e476acb758676f51abb76a4d509fe5b01a0c08fbb51e",
+      "sha256": "570767fdba51ccd6df1f3a8f24633c17cc109a2149d8ed6e852f39d732728d61",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.mattisklein.seconds.bar.png"
     },
     {
@@ -2218,7 +2218,7 @@
       "section": "Status Bar",
       "only": "bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leslie.nethudplus-1.2.json",
-      "sha256": "f02fee5ef1477daf5cf4b681a84fe9f653cf305fff94fe70f05fc026cfaa49ce",
+      "sha256": "7d0b7f35b086a609fd677938e51129f34ffe27dbe641ba5f9caf33559973f5fb",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.leslie.nethudplus.png"
     },
     {
@@ -2240,7 +2240,7 @@
       "description": "Glassisland tweak for Status Bar on iOS 27. / Твик Glassisland для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Glassisland 插件。",
       "section": "Status Bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.glassisland-1.0-zh1.json",
-      "sha256": "d54c887985b04a0c6ad49fe12ca1efd25dbc7a1a493ff9438682370701cb96a6",
+      "sha256": "4925b04a14a1ddf8d29c3cd1cd46d9955128cf7b4b3a0eb0e5bb044b53e71770",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.glassisland.png"
     },
     {
@@ -2283,7 +2283,7 @@
       "section": "Status Bar",
       "only": "bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.charlesqin7.nethudadaptive-1.0.3-zh1.json",
-      "sha256": "f675c5ee1c449aae0c316ccc2f4c0c980b787d26295586996791a9d1ec98615d",
+      "sha256": "7f0ef280db3dddb8724cad909fd014990479f88286fe5cf55fb529063d46a0bb",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.charlesqin7.nethudadaptive.png"
     },
     {
@@ -2327,7 +2327,7 @@
       "description": "Netfont tweak for Status Bar on iOS 27. / Твик Netfont для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Netfont 插件。",
       "section": "Status Bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.tian.netfont-1.1.1.json",
-      "sha256": "3434e015c9025f9adc28dabc79584ea298b2249cf17928949c1b963f0e0dc677",
+      "sha256": "ce4130de3ef5389d122c05362c9c1b34db0b043b68cb907878e6e99aceec9298",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.tian.netfont.png"
     },
     {
@@ -2413,7 +2413,7 @@
       "description": "Contrast tweak for Status Bar on iOS 27. / Твик Contrast для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Contrast 插件。",
       "section": "Status Bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.nethud.contrast-1.3.2-zh1.json",
-      "sha256": "614e975b1de67ad5c9ebe98479c70f127e3688213943d1bbba1b88ab0890ca97",
+      "sha256": "e533d6f1b8e4141c2f64c82339bd0b007980b66f9f2c5ad6496b074b5cbda7f0",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/local.nethud.contrast.png"
     },
     {
@@ -2435,7 +2435,7 @@
       "description": "Dualsim tweak for Status Bar on iOS 27. / Твик Dualsim для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Dualsim 插件。",
       "section": "Status Bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.duobar.capsule.dualsim-1.2.4-zh4.json",
-      "sha256": "cb1153978fad6b0bd116fd898e3ef2faef7a6cdc5c2e3c95e6db3228ac9e78eb",
+      "sha256": "18f3944e5beb84d640e8bd805afb76e85fcc81d811166a18baa6f74ff02ca9db",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/local.duobar.capsule.dualsim.png"
     },
     {
@@ -2446,7 +2446,7 @@
       "description": "Batterypill tweak for Status Bar on iOS 27. / Твик Batterypill для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Batterypill 插件。",
       "section": "Status Bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.houdini27.batterypill-1.0-zh1.json",
-      "sha256": "eaff655f1f618b678e48ff04d36d04aeed3ff02378c8a022513fd5e583eb89e9",
+      "sha256": "3fd10709bf3763e114aa4edc7d510f8761c063f2fae64e4e51b499ff806e3557",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.houdini27.batterypill.png"
     },
     {
@@ -2457,7 +2457,7 @@
       "description": "Secondplus tweak for Status Bar on iOS 27. / Твик Secondplus для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Secondplus 插件。",
       "section": "Status Bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.charlesqin7.secondplus-1.3.0-zh1.json",
-      "sha256": "d1e010ed26593a6ab7c3a3c642398f6e57e5d04816010c0b82d7419e65e52387",
+      "sha256": "be58f7136799447e58068a8e9c89e813ee0c783273b261de7e6e09838bfe2458",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.charlesqin7.secondplus.png"
     },
     {
@@ -2949,7 +2949,7 @@
       "description": "Springboard tweak for Home Screen on iOS 27. / Твик Springboard для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的 Springboard 插件。",
       "section": "Home Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.springboard-1.0-zh1.json",
-      "sha256": "3807c30f3e3f1efe0640b93b21d06eb839717673b24d8ed0846fc66c69e916dd",
+      "sha256": "b2ebce9a488d08ee2e7b880720b6138069e76528a699852cb4f846ebf9cbe110",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.springboard.png"
     },
     {
@@ -3423,7 +3423,7 @@
       "description": "Badgewords tweak for Home Screen on iOS 27. / Твик Badgewords для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的 Badgewords 插件。",
       "section": "Home Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jzmxl.badgewords-1.0-zh1.json",
-      "sha256": "c9d5f07c1cbcbcf383f799a65a2e01b4f37bcb5fb7bf61939d97f54837ba0b1a",
+      "sha256": "7b709c66ac0ea7ee3cf1d69b3e4061d52b6ac1d8c3d0d3ccccbfc5e2c0052272",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.jzmxl.badgewords.png"
     },
     {
@@ -3434,7 +3434,7 @@
       "description": "Floatingclock tweak for Home Screen on iOS 27. / Твик Floatingclock для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的 Floatingclock 插件。",
       "section": "Home Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.houdini27.floatingclock-1.0-zh1.json",
-      "sha256": "7435e4e0d78d1545a357db8759a0aa722fe875998979371d61644bdbeafae3d2",
+      "sha256": "9c6d6329155883238eb324d6dc4176261e0e5fb7ca4c998d8c30d9e4d085e973",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.houdini27.floatingclock.png"
     },
     {
@@ -3633,7 +3633,7 @@
       "description": "Notifshield tweak for Lock Screen on iOS 27. / Твик Notifshield для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Notifshield 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.notifshield-1.1.0.json",
-      "sha256": "31d6483810211c0f7f8bec35a78cefdce2cb92b26a096d28d1942ffd8cd62d04",
+      "sha256": "08302730a0ee6c129b6419bdd2d842120ea1570c5203104dcade9d4170b73ab2",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.leguan.jinsb.notifshield.png"
     },
     {
@@ -3699,7 +3699,7 @@
       "description": "Exacttime tweak for Lock Screen on iOS 27. / Твик Exacttime для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Exacttime 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jbjfnb666.exacttime-1.0-zh1.json",
-      "sha256": "8f72c74c58ee393768d78ac1af60f65e8a402365247147932b66917e7adbd75c",
+      "sha256": "1adcf4e3e8c04d785cfd5af422769d62420d8ce8364c46464891bff8e7acd410",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.jbjfnb666.exacttime.png"
     },
     {
@@ -3721,7 +3721,7 @@
       "description": "Crt tweak for Lock Screen on iOS 27. / Твик Crt для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Crt 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.crt-0.1.0-zh1.json",
-      "sha256": "83a3f918bc920c7e1bbae30c63780a17c945ea2aa341316d6714a37cae506098",
+      "sha256": "9615031f95f4cb5a4b06ccc2f375564e3057bac9f94ecd29b79557cbf363b334",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.crt.png"
     },
     {
@@ -3732,7 +3732,7 @@
       "description": "Bloom tweak for Lock Screen on iOS 27. / Твик Bloom для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Bloom 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.bloom-2.2.0-zh1.json",
-      "sha256": "a85fd265ef2798c5385965aa32aee872204d592780833b83825759ecffc15c41",
+      "sha256": "0e08732738a26b874c7a929089044eb9ed306a6a46b77ad4af7a95528502123b",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.justaiden9.bloom.png"
     },
     {
@@ -3743,7 +3743,7 @@
       "description": "Videowallpaper tweak for Lock Screen on iOS 27. / Твик Videowallpaper для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Videowallpaper 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.butterflycrusader.videowallpaper-1.12-zh1.json",
-      "sha256": "f79fa6eb553da4c9647d72bfab629a5c236db3b797a3990d18f411f82c39b3a3",
+      "sha256": "9bb90cc48ddbbcf4c468921a69b29dfabee46b1760c24290a17d77841268c814",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.butterflycrusader.videowallpaper.png"
     },
     {
@@ -4034,7 +4034,7 @@
       "description": "Time tweak for Lock Screen on iOS 27. / Твик Time для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Time 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.clockline.time-0.3.2-zh1.json",
-      "sha256": "e07ba048c863178fa92eb1c4451eb0b6a808b0efaaf25f7900103da4c931e02e",
+      "sha256": "3eb09c43c8654fbd1179b44aed45c9510cd4469acb9957df6d7c62868c226d4d",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/local.clockline.time.png"
     },
     {
@@ -4078,7 +4078,7 @@
       "description": "Waves tweak for Lock Screen on iOS 27. / Твик Waves для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Waves 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.waves-0.1.0-zh1.json",
-      "sha256": "384aa46c4c45d4325e44f0dc5e496cd4c31340ebee740686625ae5713e9f0156",
+      "sha256": "ca19092621208805f02dd2c1c285028b6bdddb0c26ac0bd56d81a0390bf57204",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.waves.png"
     },
     {
@@ -4100,7 +4100,7 @@
       "description": "Acies tweak for Lock Screen on iOS 27. / Твик Acies для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Acies 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ginsu.acies-1.0-zh1.json",
-      "sha256": "77e146c2592af3757ae34f7c6c456e02f7a6a7595f6de38354e7019fbdbb384f",
+      "sha256": "3e0ad90b945e9730ecca55c043202400491b174e2f6c743275a508f470a8d3e8",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ginsu.acies.png"
     },
     {
@@ -4143,7 +4143,7 @@
       "description": "Jinsb tweak for Lock Screen on iOS 27. / Твик Jinsb для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Jinsb 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.belubruh123.velvet3.jinsb-0.1.1-zh1.json",
-      "sha256": "7482079c234ec24ac94648161f3b8010b969e7fd32d52576d1ee85be603539a0",
+      "sha256": "15b65edab27336343d07ab4054f985122ad4b70266523ca3e12be64437f67cef",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.belubruh123.velvet3.jinsb.png"
     },
     {
@@ -4220,7 +4220,7 @@
       "description": "Edgy tweak for Lock Screen on iOS 27. / Твик Edgy для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Edgy 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.edgy-0.1.0-zh1.json",
-      "sha256": "ea1feccb4655d34af58f34131ef5a03c6e5a4e92d882b4fc31062ba65d8834b3",
+      "sha256": "cb7c41da746226608fed7b5be66033f508c6c803f823a9854216517eaaa1a37c",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.edgy.png"
     },
     {
@@ -4362,7 +4362,7 @@
       "description": "Lockscreen tweak for Lock Screen on iOS 27. / Твик Lockscreen для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Lockscreen 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.anitime.lockscreen-1.0.10-zh1.json",
-      "sha256": "73e2bb56b46dd2dc0ff60e0703c2faf008ad3e27eda5521e07361abd44a8931c",
+      "sha256": "27fd589edc52f339c01d06cb51b4e9c07d7e3f73a2762ed987aeaa891a2f09c7",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.anitime.lockscreen.png"
     },
     {
@@ -4373,7 +4373,7 @@
       "description": "Analog tweak for Lock Screen on iOS 27. / Твик Analog для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Analog 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ginsu.analog-1.0-zh1.json",
-      "sha256": "11207da38b05e24751c4f8f06901a700612ad06f80009f0c75e9f929a2e48f9b",
+      "sha256": "cc8669359f9f690a47d5e4d4b533ca5aea4434216087d29c84e105a02b9d476f",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ginsu.analog.png"
     },
     {
@@ -4385,7 +4385,7 @@
       "section": "Lock Screen",
       "only": "bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.dawn.display-0.2.3-zh1.json",
-      "sha256": "35cca45206cc7b8aa64aa77e1c16b81b9c892624cf36a58d29812b4ed0af4334",
+      "sha256": "d4e95b80d8c34bab0e7a6b00a75d2cb6e0ae09260578b574f1ef17bff09451cd",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.mattisklein.dawn.display.png"
     },
     {
@@ -4396,7 +4396,7 @@
       "description": "Jinsb tweak for Lock Screen on iOS 27. / Твик Jinsb для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Jinsb 插件。",
       "section": "Lock Screen",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.tr3tol.flexclock.jinsb-0.1.0-zh1.json",
-      "sha256": "323f09410de05aa891348d11b5f83fb78767af6ad99db0953ade1aa3805e77af",
+      "sha256": "895e14f173fcf83a6dff257f4cfb2a405dd88c4ff9681f94b6e442b376e7df00",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.tr3tol.flexclock.jinsb.png"
     },
     {
@@ -4484,7 +4484,7 @@
       "description": "Sidedock tweak for Dock on iOS 27. / Твик Sidedock для Dock на iOS 27. / 适用于 iOS 27 程序坞的 Sidedock 插件。",
       "section": "Dock",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.custom.sidedock-2.5-zh1.json",
-      "sha256": "060647750d51222538fb427ec581a1ae80d055cc58278474c759f39dc45b0099",
+      "sha256": "5ca1497a6c52db5f3dfd4edba541f0545bf6612891f5f98e24a2bcb888c504c5",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.custom.sidedock.png"
     },
     {
@@ -4562,7 +4562,7 @@
       "section": "Dock",
       "only": "bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.orbitdock-0.1.1-zh1.json",
-      "sha256": "5d9dba7d63122fc337150efd4c269bb0c1c2b8eb9dea3b3e1e718a69e83e7c7f",
+      "sha256": "0ea3cf01564080e7ed4d445de019e6bd447d4704247517424b11041e6bd9912a",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.mattisklein.orbitdock.png"
     },
     {
@@ -4574,7 +4574,7 @@
       "section": "Dock",
       "only": "bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jzmxl.endlessdock-1.0-zh2.json",
-      "sha256": "d96a01407623164cb403ed14c2c7ab8e35b426b73c5d8485f081cd5ac7e2b92d",
+      "sha256": "eb570bfe50065cd6efe8416315fead544017e6db60c97e5d8b4487604f35e665",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.jzmxl.endlessdock.png"
     },
     {
@@ -4654,7 +4654,7 @@
       "description": "Jinsb tweak for Dock on iOS 27. / Твик Jinsb для Dock на iOS 27. / 适用于 iOS 27 程序坞的 Jinsb 插件。",
       "section": "Dock",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.atar13.vaon.jinsb-0.1.1-zh1.json",
-      "sha256": "9905e36dea04db31016c187f5916ea0033297604666cc4d1f621488bbab3fc11",
+      "sha256": "48e573c20b5f484deda782384ad203cae7874bf5ee077af4aefd7347d7b60bef",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.atar13.vaon.jinsb.png"
     },
     {
@@ -4676,7 +4676,7 @@
       "description": "Drift tweak for Dock on iOS 27. / Твик Drift для Dock на iOS 27. / 适用于 iOS 27 程序坞的 Drift 插件。",
       "section": "Dock",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.houdini27.drift-0.1-zh1.json",
-      "sha256": "f449a18c6ca68ce603da777281376070b4fb96edc25631c36cb178f5af007103",
+      "sha256": "37376dd8b7c67cfa13ce3e92c6f8195b98c3e6679f4bff6ce6e104098c6bcf3b",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.houdini27.drift.png"
     },
     {
@@ -4752,7 +4752,7 @@
       "description": "Docksearch tweak for Dock on iOS 27. / Твик Docksearch для Dock на iOS 27. / 适用于 iOS 27 程序坞的 Docksearch 插件。",
       "section": "Dock",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ginsu.docksearch-1.0-zh1.json",
-      "sha256": "18f770f3b7eeaf625fa56d20f02b7ae8b18a8d0c1f2b9c772adb6a63e748575e",
+      "sha256": "812bac7974ecb1725a3a9fd563a01c632fb225c26fb94a65b25a6b9e422c65ab",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ginsu.docksearch.png"
     },
     {
@@ -4796,7 +4796,7 @@
       "description": "Killcontrol tweak for Dock on iOS 27. / Твик Killcontrol для Dock на iOS 27. / 适用于 iOS 27 程序坞的 Killcontrol 插件。",
       "section": "Dock",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ginsu.killcontrol-2.1.0-zh1.json",
-      "sha256": "0480dc4478a589695ecf1298b57965a9da43e856c681e63210f2edffc3147514",
+      "sha256": "7dd1af5a4a2177af75d070eb902cd8b0298bec43d8989174cccafb8101ecbe5b",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ginsu.killcontrol.png"
     },
     {
@@ -4884,7 +4884,7 @@
       "description": "Controlcenter27 tweak for Control Center on iOS 27. / Твик Controlcenter27 для Пункта управления на iOS 27. / 适用于 iOS 27 控制中心的 Controlcenter27 插件。",
       "section": "Control Center",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.lober26.controlcenter27-1.0.0-zh1.json",
-      "sha256": "faf3c8b49342d3149a88a39b442ef312f2dc59801d48bc536236914b73060422",
+      "sha256": "30e1473050973ae1046fbe7a20750cf1832c14eebebe1b824407c777223d2224",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.lober26.controlcenter27.png"
     },
     {
@@ -4895,7 +4895,7 @@
       "description": "Controlcenter18 tweak for Control Center on iOS 27. / Твик Controlcenter18 для Пункта управления на iOS 27. / 适用于 iOS 27 控制中心的 Controlcenter18 插件。",
       "section": "Control Center",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.urzex.controlcenter18-2.0.0-zh1.json",
-      "sha256": "ce7f2acfa00257f9096e7f964344be3ae873950336bc1d2b5270284aa1aeaefa",
+      "sha256": "1b525bc7bb414caa0a6197060012434b2f3436591fc56d14d993af8e9026b1d2",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.urzex.controlcenter18.png"
     },
     {
@@ -4927,7 +4927,7 @@
       "description": "Jinsb tweak for Control Center on iOS 27. / Твик Jinsb для Пункта управления на iOS 27. / 适用于 iOS 27 控制中心的 Jinsb 插件。",
       "section": "Control Center",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.noisyflake.magmaevo.jinsb-0.1.0-zh1.json",
-      "sha256": "7a44d1521c1c7083be8ec5f22d716dfa802062075992325faa33f78b4375bc09",
+      "sha256": "66360caadf7e5a438163742d3baa91d9c5f723701603b195f598b745436a7f56",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.noisyflake.magmaevo.jinsb.png"
     },
     {
@@ -5005,7 +5005,7 @@
       "section": "Gestures",
       "only": "bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.edgequickpanel-1.8.0.json",
-      "sha256": "de27e3a3524e6e9533f0997e4e101c526cacc71c0f59c26d188d3d0347a9d4f2",
+      "sha256": "466afa0e3164fd685d871fc17027db823f5970ba18e88cdbab8fa32017ed6cea",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.leguan.jinsb.edgequickpanel.png"
     },
     {
@@ -5016,7 +5016,7 @@
       "description": "Cameraclick tweak for Gestures on iOS 27. / Твик Cameraclick для жестов на iOS 27. / 适用于 iOS 27 手势的 Cameraclick 插件。",
       "section": "Gestures",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.martinn000.cameraclick-1.0.0-zh1.json",
-      "sha256": "00976f1f3893c0d366208652fb8a8650e8bcad2e32476c442d6a053781f76462",
+      "sha256": "053db95d4dabf12b23e660dd4a04515b99e10ccb0ba43ee04514a6ebd68d8646",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.martinn000.cameraclick.png"
     },
     {
@@ -5038,7 +5038,7 @@
       "description": "Splitscreen tweak for Gestures on iOS 27. / Твик Splitscreen для жестов на iOS 27. / 适用于 iOS 27 手势的 Splitscreen 插件。",
       "section": "Gestures",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.urzex.splitscreen-2.0.3-zh1.json",
-      "sha256": "fe61ce2ceefce5aff0e2b3cc357eb6db33a0bc4a589368d46fc9c7d070108734",
+      "sha256": "74e41ad2538bbd2d5ad7c6c3b2a656500bd03e34dce1b461604ab9d14f3098e1",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.urzex.splitscreen.png"
     },
     {
@@ -5116,7 +5116,7 @@
       "section": "Gestures",
       "only": "bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.edgemusic-1.4.1.json",
-      "sha256": "da41c0ebf94dd7c059240f40330837872ea46b5f0258a6952cde99e5d483fd5f",
+      "sha256": "f530457e4d3bce99d9f67361307c6c970e337e622bd891527a597a749eb28678",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.leguan.jinsb.edgemusic.png"
     },
     {
@@ -5127,7 +5127,7 @@
       "description": "Skipbuttons tweak for Gestures on iOS 27. / Твик Skipbuttons для жестов на iOS 27. / 适用于 iOS 27 手势的 Skipbuttons 插件。",
       "section": "Gestures",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.skipbuttons-0.1.0-zh1.json",
-      "sha256": "abc1c7c42c384e49cc6bdafdfdb49d458addd191bc22131194e89e0bf1741e04",
+      "sha256": "7cd6ea85fa13e96be8ba02bb011cde4716ef694b8d35d98e1ed33bdc16dc1238",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.skipbuttons.png"
     },
     {
@@ -5138,7 +5138,7 @@
       "description": "Cameraclick tweak for Gestures on iOS 27. / Твик Cameraclick для жестов на iOS 27. / 适用于 iOS 27 手势的 Cameraclick 插件。",
       "section": "Gestures",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.johnherry.cameraclick-1.3-zh1.json",
-      "sha256": "1f4e21caf6222632e0b661a424b3742f7fcf4d9466b9175c1c8af84242f9a7bb",
+      "sha256": "fe1e5123bb261d8b0dd879b46e1df564ce64979c1c58658ec75c3b360d2e5f6c",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.johnherry.cameraclick.png"
     },
     {
@@ -5306,7 +5306,7 @@
       "description": "Fluidity tweak for Themes / UI on iOS 27. / Твик Fluidity для тем и интерфейса на iOS 27. / 适用于 iOS 27 主题与界面的 Fluidity 插件。",
       "section": "Themes / UI",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.langshiyunyi.fluidity-1.3-zh1.json",
-      "sha256": "188b801fb3f101f3d33255b8ca1d523ad0b111309bdad203d20b79d0b66351ee",
+      "sha256": "efdbb4443cb46c73a9ec92d4e9574da3456640ea928aa77f4bbf4a52ff7b6bfb",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.langshiyunyi.fluidity.png"
     },
     {
@@ -5328,7 +5328,7 @@
       "description": "Jinsb tweak for Themes / UI on iOS 27. / Твик Jinsb для тем и интерфейса на iOS 27. / 适用于 iOS 27 主题与界面的 Jinsb 插件。",
       "section": "Themes / UI",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.artikus.neonboard.jinsb-0.1.1-zh1.json",
-      "sha256": "6b062643a3d9d0812dc9f631a8e7ea9774597d0b4de9dde9d7ba09a770c37d08",
+      "sha256": "802ab8206b1429e4a7384ca4c630125e3c809393651f0f33f33a690ca67420dd",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.artikus.neonboard.jinsb.png"
     },
     {
@@ -5372,7 +5372,7 @@
       "description": "Charge tweak for Themes / UI on iOS 27. / Твик Charge для тем и интерфейса на iOS 27. / 适用于 iOS 27 主题与界面的 Charge 插件。",
       "section": "Themes / UI",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.charge-0.1.0-zh1.json",
-      "sha256": "130dae6337020c4cd72b513ec3ba57b9684399aec6bf7a7ef4d3563421a2afa4",
+      "sha256": "4cb2987ab923376e8a99c4a856495309387232284f5f7747f2cd9c862ae049a7",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.charge.png"
     },
     {
@@ -5394,7 +5394,7 @@
       "description": "Pulse tweak for Themes / UI on iOS 27. / Твик Pulse для тем и интерфейса на iOS 27. / 适用于 iOS 27 主题与界面的 Pulse 插件。",
       "section": "Themes / UI",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.pulse-0.1.23-zh1.json",
-      "sha256": "2d22a7ce9a864c1c90e744fa86f9df485510409636e9e3a0db7d0a2928e8c4bd",
+      "sha256": "b01019f111f93e2abc6c6375bdcea6343ae28a421f73bb6ee7ccde4af405a1ef",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.strezzy.pulse.png"
     },
     {
@@ -5405,7 +5405,7 @@
       "description": "Flurry tweak for Themes / UI on iOS 27. / Твик Flurry для тем и интерфейса на iOS 27. / 适用于 iOS 27 主题与界面的 Flurry 插件。",
       "section": "Themes / UI",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.flurry-0.1.0-zh1.json",
-      "sha256": "2deee01b6223d6f602e5cbe2e9e4ad6801465ec03b9e32ad743f125a59023b98",
+      "sha256": "00de339d65aed981d5356bd86533c07cc22d6f9625f01c7f9ecfda2c7085e05d",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.flurry.png"
     },
     {
@@ -5460,7 +5460,7 @@
       "description": "Chroma tweak for Themes / UI on iOS 27. / Твик Chroma для тем и интерфейса на iOS 27. / 适用于 iOS 27 主题与界面的 Chroma 插件。",
       "section": "Themes / UI",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.chroma-0.1.3-zh1.json",
-      "sha256": "b9e7fa5a95131d0e102063576adb08434641e9bb1c71c59f04da113aa918c919",
+      "sha256": "c8e4ced536a8f0e21932d93296d0cc305123bbcfb2b776a21e97bfaa97640efe",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.chroma.png"
     },
     {
@@ -5542,7 +5542,7 @@
       "description": "Screen Cat tweak for Entertainment on iOS 27. / Твик Screen Cat для развлечений на iOS 27. / 适用于 iOS 27 娱乐的 Screen Cat 插件。",
       "section": "Entertainment",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/screen-cat-1.5.0-zh1.json",
-      "sha256": "fbcbd8520e194e4d85d7ed08557f1bfe0c0f71dd7e024ed5df44be5f4d81f644",
+      "sha256": "c452f5100fb125dc7ac46ad36abb0a76efe851580ffaad548c0023276726dd89",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/screen-cat.png"
     },
     {
@@ -5553,7 +5553,7 @@
       "description": "Goose tweak for Entertainment on iOS 27. / Твик Goose для развлечений на iOS 27. / 适用于 iOS 27 娱乐的 Goose 插件。",
       "section": "Entertainment",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.goose-0.1.2-zh1.json",
-      "sha256": "010c535ce3e054bcd4a93780da407c7fd8185c1e0732e52a6ff6f2faa5947fa3",
+      "sha256": "08f96fee02976ad8927fbe14553ea95002ecbe6133f768428fcac5951bc97ad2",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.goose.png"
     },
     {
@@ -5575,7 +5575,7 @@
       "description": "Live2Dpet tweak for Entertainment on iOS 27. / Твик Live2Dpet для развлечений на iOS 27. / 适用于 iOS 27 娱乐的 Live2Dpet 插件。",
       "section": "Entertainment",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ting.live2dpet-0.5.2-zh1.json",
-      "sha256": "fc9f4f0525d3e2f019a050c46a1495332a78435bbef16b7e31670a3d7430ea99",
+      "sha256": "052d12e24796c0926a809c147b17c6a23299076bcde77bdea13e1e5899cab2fe",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ting.live2dpet.png"
     },
     {
@@ -5809,7 +5809,7 @@
       "description": "Appdata Zh tweak for System on iOS 27. / Твик Appdata Zh для системы на iOS 27. / 适用于 iOS 27 系统的 Appdata Zh 插件。",
       "section": "System",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ting.appdata-zh-1.2.7-zh1.json",
-      "sha256": "53440188ee690d52cef87b41298e14bc8d8642acddedd3f9af7ba38a2fc02892",
+      "sha256": "446516cfec8e877704cefd4a170ec612a2d58d1479c6fa2f3e07fc4a487aabfe",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ting.appdata-zh.png"
     },
     {
@@ -7731,7 +7731,7 @@
       "description": "Nobetabanner tweak for System on iOS 27. / Твик Nobetabanner для системы на iOS 27. / 适用于 iOS 27 系统的 Nobetabanner 插件。",
       "section": "System",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/br.tweak.nobetabanner-1.5-zh1.json",
-      "sha256": "05ea73a4c911d4e7dbffaa77ddaeafc3c25914d4194df4a1fd96b58612e82f00",
+      "sha256": "85bebd5bd70530b86ce406e521d88ff5348a06848bccdda7d63835f5d3dc14ad",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/br.tweak.nobetabanner.png"
     },
     {
@@ -7742,7 +7742,7 @@
       "description": "Jinsb tweak for System on iOS 27. / Твик Jinsb для системы на iOS 27. / 适用于 iOS 27 系统的 Jinsb 插件。",
       "section": "System",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/eu.midkin.smartvolumecontrol3.jinsb-0.1.0-zh1.json",
-      "sha256": "534f2774e4ff3e939802c4a9608076c0efcaa6daf17de929d036c7bec4c53a03",
+      "sha256": "d8b5c5d0adca7ad6f03c0c41972e52b778ddde6ece97eaf6eae4676b181a4b7c",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/eu.midkin.smartvolumecontrol3.jinsb.png"
     },
     {
@@ -7764,7 +7764,7 @@
       "description": "Bannerflux tweak for System on iOS 27. / Твик Bannerflux для системы на iOS 27. / 适用于 iOS 27 系统的 Bannerflux 插件。",
       "section": "System",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.bannerflux-0.1.11.json",
-      "sha256": "ef6aa57325148279de937457773d399e91877c2362327675283e10636d84b335",
+      "sha256": "6d62965247fd320945018a2e4ec582f682ff54ba4125a87f62772bbc44150b3a",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.strezzy.bannerflux.png"
     },
     {
@@ -7831,7 +7831,7 @@
       "description": "Jinsb tweak for System on iOS 27. / Твик Jinsb для системы на iOS 27. / 适用于 iOS 27 系统的 Jinsb 插件。",
       "section": "System",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/cn.metalhud.jinsb-1.0.json",
-      "sha256": "ffe74c10d7c3c265cef8863695a9bd57136ff81524e72bb05894a80a10c6c22d",
+      "sha256": "7f5d5956f29a3b4e006464decd1d7c3ca7775e23d2a0ab7ffb8a2929a24e6a09",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/cn.metalhud.jinsb.png"
     },
     {
@@ -8022,7 +8022,7 @@
       "description": "Hapticalert tweak for System on iOS 27. / Твик Hapticalert для системы на iOS 27. / 适用于 iOS 27 系统的 Hapticalert 插件。",
       "section": "System",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jbjfnb666.hapticalert-1.0-zh1.json",
-      "sha256": "553c02d0361f443262aaa42784f4e8b266f77ffd422d385667c5a86035c7c01e",
+      "sha256": "4b52cfa9155cd9ac3abf5375ad3c2abc05e23c6c8137df3f48bb4634d44928c4",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.jbjfnb666.hapticalert.png"
     },
     {
@@ -8146,7 +8146,7 @@
       "description": "Homebar tweak for System on iOS 27. / Твик Homebar для системы на iOS 27. / 适用于 iOS 27 系统的 Homebar 插件。",
       "section": "System",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiemu.homebar-1.1.8.json",
-      "sha256": "3658f80c9def318a027315fa9986cbf7bc51c34c2b8cdb1c445db8b25af09fad",
+      "sha256": "aeea5c1e153fbe1ae6ca24fc13ac0fdd8fb43a35cae8b2e672659b0d72fc067b",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.xiemu.homebar.png"
     },
     {
@@ -8212,7 +8212,7 @@
       "description": "Appinfo tweak for System on iOS 27. / Твик Appinfo для системы на iOS 27. / 适用于 iOS 27 系统的 Appinfo 插件。",
       "section": "System",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.appinfo-0.2.1-zh1.json",
-      "sha256": "792e4581402b6524c57a69d0c470497ca8bd447da98f427375e1b2b5df762a56",
+      "sha256": "cfb07b36e945459ea73fe2f301bd3f808beada4643389655ed87627eac88f0c3",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.mattisklein.appinfo.png"
     },
     {
@@ -8257,7 +8257,7 @@
       "description": "Inspector tweak for System on iOS 27. / Твик Inspector для системы на iOS 27. / 适用于 iOS 27 系统的 Inspector 插件。",
       "section": "System",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.flexing.inspector-2.1.0-zh1.json",
-      "sha256": "9a41c75678a868f7887d2890657893c2e05b5a09aaf0d50d77e9645a9eea57c4",
+      "sha256": "66a27df08b1fff63008dc886368cff66c68c1d2dae90efe74de08e214bd2d897",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/local.flexing.inspector.png"
     },
     {
@@ -8324,7 +8324,7 @@
       "section": "System",
       "only": "bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.voltcapsule-0.1.13-zh1.json",
-      "sha256": "1fb0d6f66a5b53c6170c64b03578311602496b42c7f96e59b35018edae5c5c03",
+      "sha256": "2f1ffb45c20b1ffdf2d18f2a203c387b7df57f17fefbb8f5241dd80ef62f4eb6",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.strezzy.voltcapsule.png"
     },
     {
@@ -8414,7 +8414,7 @@
       "description": "Iconisland tweak for System on iOS 27. / Твик Iconisland для системы на iOS 27. / 适用于 iOS 27 系统的 Iconisland 插件。",
       "section": "System",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.abs571.iconisland-2.0.2.json",
-      "sha256": "371d5f11c9900b3cda09a7da70dbc48d461d352c219b20f0c87e483f8288441c",
+      "sha256": "29417b3d3309872cc763a32348989538630067e3fa6d6a34d2fdb8c341156a59",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.abs571.iconisland.png"
     },
     {
@@ -8425,7 +8425,7 @@
       "description": "Fanhuadate tweak for System on iOS 27. / Твик Fanhuadate для системы на iOS 27. / 适用于 iOS 27 系统的 Fanhuadate 插件。",
       "section": "System",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.abs571.fanhuadate-2.0.1.json",
-      "sha256": "c4759e4d0dc4ea0b0141888416065501ceadf17e5f3a5d3dfd0434a958f278e2",
+      "sha256": "a4cb65da7a8869df110fbfefba9e00f5bc392a9512296200ebf449bd50c1c9f4",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.abs571.fanhuadate.png"
     },
     {
@@ -8640,7 +8640,7 @@
       "description": "Cameracontrol tweak for Camera Control on iOS 27. / Твик Cameracontrol для управления камерой на iOS 27. / 适用于 iOS 27 相机控制的 Cameracontrol 插件。",
       "section": "Camera Control",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.johnherry.cameracontrol-1.5.json",
-      "sha256": "e09a68177e57d6d3e3956df981b67b72fc2d5acb2485f16d01a1508f39ca4b5c",
+      "sha256": "80dfc121c124a10984dcde41cd76fb5755a5c4dcaee28f8cc9861f0128987a78",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.johnherry.cameracontrol.png"
     },
     {
