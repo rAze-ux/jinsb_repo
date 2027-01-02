@@ -66,7 +66,6 @@ SOURCES = [
                       "https://vityaig1.github.io/VityaRepo/repo"),
     ("meowfox",       "https://jinsb.meowfox.net/repo.json",
                       "https://jinsb.meowfox.net"),
-    # ─── Added sources ────────────────────────────────────────────────────────
     ("007over",       "https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json",
                       "https://raw.githubusercontent.com/007over/jinsb-zh/main"),
     ("Cyanide-terminus", "https://raw.githubusercontent.com/kolbicz/Cyanide-terminus/main/repo.json",
