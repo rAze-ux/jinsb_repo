@@ -50,12 +50,3 @@ jinsb_repo/
 Merged from 26 sources: Mr-P0tat00, jond-ie, NightVibes33, xnucade, mommy, nexiumdevv, rAze-ux, xandergreer, rin.pink, jayybg, DamiienL, cla33ic, ezvxxx, loberjailed, Alaaaya, bernardojsm89, Samae, adnan120hz, daokethinh, Afnas-shan, elixss, minhdepzai, LumiRepo, killed, YangJiiii.
 
 ```
-
-**Что добавлено:**
-- Строка `![Visitors](...)` — счётчик посетителей через `visitor-badge.laobi.icu`
-- Счётчик привязан к `page_id=rAze-ux.jinsb_repo` — уникальный для твоего репозитория
-
-**Примечание:** `visitor-badge.laobi.icu` — сторонний сервис, иногда может быть недоступен. Если счётчик не отображается, можно заменить на альтернативу:
-```markdown
-![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FrAze-ux%2Fjinsb_repo&label=Visitors&countColor=%23263759)
-```
