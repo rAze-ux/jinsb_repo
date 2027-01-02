@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "1126 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 11:51 UTC",
+  "description": "1126 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 12:00 UTC",
   "packages": [
     {
       "id": "com.alaaya.autoarabic",
@@ -4434,12 +4434,12 @@
     {
       "id": "com.skylo.dynamicnotch",
       "name": "Dynamic Notch",
-      "version": "0.1",
+      "version": "0.2",
       "author": "Skylo",
       "description": "A Dynamic Island for iPhones with a notch. The notch grows to show your music, the volume, charging, the silent switch, Face ID, the flashlight, timers and connected headphones, in every app. / Твик для системы на iOS 27. / 适用于 iOS 27 系统的插件。",
       "section": "System",
-      "file": "https://jinsb.mommy.wiki/packages/com.skylo.dynamicnotch-0.1.json",
-      "sha256": "e8574ba163a17304d0d06f27a26d4042a13b209d8711e1dba4ca098aa09f2291",
+      "file": "https://jinsb.mommy.wiki/packages/com.skylo.dynamicnotch-0.2.json",
+      "sha256": "5b02dcc2230151ac61ddb1cdc13f328ff97ea0f2d9150aa9d22abb80288d148b",
       "icon": "https://jinsb.mommy.wiki/icons/com.skylo.dynamicnotch.png"
     },
     {
