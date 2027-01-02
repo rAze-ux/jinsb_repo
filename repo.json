@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "507 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 04:45 UTC",
+  "description": "507 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 05:00 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -8369,12 +8369,12 @@
     {
       "id": "com.afnas.badgehider",
       "name": "GlassBadge",
-      "version": "2.0",
+      "version": "2.1",
       "author": "Afnas",
-      "description": "Glass badge with numbers, or hide badges. / Твик для утилит на iOS 27. / 适用于 iOS 27 工具的插件。",
+      "description": "Liquid Glass or colored badges, pop animation, or hide them. If several colors are on: Purple, Blue, Black, then Glass. / Твик для утилит на iOS 27. / 适用于 iOS 27 工具的插件。",
       "section": "Utilities",
-      "file": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/packages/com.afnas.badgehider-2.0.json",
-      "sha256": "98229004216d33f01a88fe7ca99cce07e0f1165c7cca6f723f47c99a1be6da14",
+      "file": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/packages/com.afnas.badgehider-2.1.json",
+      "sha256": "554635da51e160fe85c18264a2681385e0ef3f89bbb2edf45b78c909c6c9c78c",
       "icon": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/icons/com.afnas.badgehider.png"
     },
     {
