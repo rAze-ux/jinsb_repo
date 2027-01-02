@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "1219 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 12:15 UTC",
+  "description": "1220 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 12:30 UTC",
   "packages": [
     {
       "id": "com.alaaya.autoarabic",
@@ -14216,6 +14216,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.petalfall-1.0-zh1.json?v=1f3808b6",
       "sha256": "1f3808b65aa5b0ee3861e336a57e9d8fdf2294b2650aa5ae3d4379cf5ca7fedd",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.petalfall.png"
+    },
+    {
+      "id": "com.leoyu.icondance",
+      "name": "蔡徐坤跳舞 · IconDance",
+      "version": "2.0.1-zh1",
+      "author": "Leo 大王 · 007over汉化",
+      "description": "Icondance tweak for 11 趣味娱乐 on iOS 27. / Твик Icondance для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Icondance 插件。",
+      "section": "11 趣味娱乐",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.leoyu.icondance-2.0.1-zh1.json?v=a341dfd4",
+      "sha256": "a341dfd465264f885e861897f896c7c06789e9ca71903d920abe6dbafc09bbf3",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.leoyu.icondance.png"
     },
     {
       "id": "com.pornsawas.fakelocation",
