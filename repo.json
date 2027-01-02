@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "1337 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 13:01 UTC",
+  "description": "1341 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 13:15 UTC",
   "packages": [
     {
       "id": "com.alaaya.autoarabic",
@@ -149,6 +149,18 @@
       "sha256": "8faba7a0e44a82412ce6c81b4b08b1154e6d52fe1896ede63c97246189b25838",
       "app": "com.tencent.xin",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.boshao.wechatlite.png"
+    },
+    {
+      "id": "com.humanbugs.wechatlite",
+      "name": "微信增强 Lite",
+      "version": "0.3",
+      "author": "humanbugs",
+      "description": "Wechatlite tweak for Apps on iOS 27. / Твик Wechatlite для приложений на iOS 27. / 适用于 iOS 27 应用的 Wechatlite 插件。",
+      "section": "Apps",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.humanbugs.wechatlite-0.3.json?v=4e69062c",
+      "sha256": "4e69062cf58977890b146342f4decf4fbc5c203cdebf2945d0cc6721c796c645",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.humanbugs.wechatlite.png",
+      "app": "com.tencent.xin"
     },
     {
       "id": "com.34306.wechat-lite",
@@ -2244,7 +2256,7 @@
       "description": "Android-style back gesture for iOS. Swipe in from either screen edge and the Material 3 Expressive cookie follows your finger; let go to go back. Long-press any app on the Home Screen and tap Inject Backdrop to add the gesture to that app through JinSB. / Твик для жестов на iOS 27. / 适用于 iOS 27 手势的插件。",
       "section": "Gestures",
       "file": "https://vityaig1.github.io/VityaRepo/repo/packages/com.vityaig1.backdrop-1.0.json",
-      "sha256": "6db5862dab642207505305a9281d478ab2b76dd1eb68edd9a96a47e8d2d3f95f",
+      "sha256": "43f40731b8a5ca0a27af941272d32d7cd3f23c1d7f740247842a9fe1bd05a305",
       "icon": "https://vityaig1.github.io/VityaRepo/repo/icons/com.vityaig1.backdrop.png"
     },
     {
@@ -4434,12 +4446,12 @@
     {
       "id": "com.skylo.dynamicnotch",
       "name": "Dynamic Notch",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "author": "Skylo",
       "description": "A Dynamic Island for iPhones with a notch. The notch grows to show your music, the volume, charging, the silent switch, Face ID, the flashlight, timers and connected headphones, in every app. / Твик для системы на iOS 27. / 适用于 iOS 27 系统的插件。",
       "section": "System",
-      "file": "https://jinsb.mommy.wiki/packages/com.skylo.dynamicnotch-0.4.1.json",
-      "sha256": "f35b7f9cedbcc9901775d977773d184daec99aaab7f55aa1bdd16347ff0ffc49",
+      "file": "https://jinsb.mommy.wiki/packages/com.skylo.dynamicnotch-0.4.2.json",
+      "sha256": "2f62d06af080e13fed3511ac428322c42f717447a17fe6573bcf247fd9ff82f4",
       "icon": "https://jinsb.mommy.wiki/icons/com.skylo.dynamicnotch.png"
     },
     {
@@ -4958,14 +4970,15 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.port.force120.png"
     },
     {
-      "id": "com.8dcool.lumacharge",
-      "name": "AirPower充电动画(AirPower Animation)",
-      "version": "0.1.26",
-      "author": "8DCool",
-      "section": "Tweaks",
-      "description": "Lumacharge tweak for Tweaks on iOS 27. / Твик Lumacharge для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Lumacharge 插件。",
-      "file": "https://8dcool.github.io/jinsb/packages/com.8dcool.lumacharge-0.1.26.json",
-      "sha256": "2e7385a29c395263f40e3c6c418f721c56829a81f6f56bec0c981b72b8a36fa6"
+      "id": "com.manboy.jinsb.autoratswitch",
+      "name": "5G/4G 自动切换 · AutoRatSwitch",
+      "version": "1.0.0",
+      "author": "manboy",
+      "description": "Autoratswitch tweak for 09 系统工具 on iOS 27. / Твик Autoratswitch для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Autoratswitch 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.manboy.jinsb.autoratswitch-1.0.0.json?v=32a1fed5",
+      "sha256": "32a1fed52f17663f6446e966bef18fdaa36c280a7e9d3e62d2d733424c52dbb9",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.manboy.jinsb.autoratswitch.png"
     },
     {
       "id": "local.alpine.springboard.prototype",
@@ -5563,6 +5576,18 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.mingzi.jinsb.powerappzh.png"
     },
     {
+      "id": "com.humanbugs.qqlite",
+      "name": "QQ 增强 Lite",
+      "version": "0.1",
+      "author": "humanbugs",
+      "description": "Qqlite tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Qqlite для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Qqlite 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.humanbugs.qqlite-0.1.json?v=3b5b51fb",
+      "sha256": "3b5b51fb327fa3e244570ad77114fc40735f641300a54c1f543491f5d6ec567a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.humanbugs.qqlite.png",
+      "app": "com.tencent.mqq"
+    },
+    {
       "id": "com.rovelab.antirecall",
       "name": "QQ 防撤回 · QQ Anti-Recall",
       "version": "0.4-zh1",
@@ -5773,12 +5798,12 @@
     {
       "id": "com.long.tiktoktai27",
       "name": "TikTok 无水印下载 · TikTokTai 27",
-      "version": "0.1.0-zh1",
+      "version": "0.2.0-zh1",
       "author": "Long · 007over汉化",
       "description": "Tiktoktai27 tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Tiktoktai27 для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Tiktoktai27 插件。",
       "section": "06 应用增强 · 其他应用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.long.tiktoktai27-0.1.0-zh1.json?v=5641a78f",
-      "sha256": "5641a78f477b2abde6b45de7f75e98a7e5b490a9c068f187e54d114139966511",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.long.tiktoktai27-0.2.0-zh1.json?v=6b09caf1",
+      "sha256": "6b09caf1d03252081fe889ddd8004720beb04caa764afb5d79e736a88aabce36",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.long.tiktoktai27.png",
       "app": "com.ss.iphone.ugc.Ame"
     },
@@ -5843,24 +5868,24 @@
     {
       "id": "com.waplus.whatsapp",
       "name": "WhatsApp 增强 · WAPlus",
-      "version": "1.1.13-zh1",
+      "version": "1.1.14-zh1",
       "author": "mo-mo3ty · 007over汉化",
       "description": "Whatsapp tweak for 99 特殊 · 实验/损坏/慎用 on iOS 27. / Твик Whatsapp для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Whatsapp 插件。",
       "section": "99 特殊 · 实验/损坏/慎用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp-1.1.13-zh1.json?v=bfb9d9fe",
-      "sha256": "bfb9d9fe132facb8ef532c5302c4eee2a3b57b5fa0f3739a0505f7dc9a9ca860",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp-1.1.14-zh1.json?v=88d8f4f5",
+      "sha256": "88d8f4f5f5ac794b6f4fc2dc47ccd85a135c7e19bce7c6d14e602522a063bfe7",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.waplus.whatsapp.png",
       "app": "net.whatsapp.WhatsApp"
     },
     {
       "id": "com.waplus.whatsapp.business",
       "name": "WhatsApp 增强 · WAPlus Business",
-      "version": "1.1.13-zh1",
+      "version": "1.1.14-zh1",
       "author": "mo-mo3ty · 007over汉化",
       "description": "Business tweak for 99 特殊 · 实验/损坏/慎用 on iOS 27. / Твик Business для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Business 插件。",
       "section": "99 特殊 · 实验/损坏/慎用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp.business-1.1.13-zh1.json?v=f752e4bb",
-      "sha256": "f752e4bbb278a17ac28c9b909be53212c0122ee3a4e06a0895112ed603299e7c",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp.business-1.1.14-zh1.json?v=619b1f12",
+      "sha256": "619b1f12a959114cbdf3ab86291ad7e903d9609946de5d7a7caebf98f7ee7bc6",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.waplus.whatsapp.business.png",
       "app": "net.whatsapp.WhatsAppSMB"
     },
@@ -6710,6 +6735,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.jinsb.chargewatt-1.0.json?v=a4d3deec",
       "sha256": "a4d3deec9b7bf30b6edc56b5b5377806201a5d328ee688546fab26508d83b0f0",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.jinsb.chargewatt.png"
+    },
+    {
+      "id": "com.8dcool.lumacharge",
+      "name": "充电动画 · AirPower Animation",
+      "version": "0.1.26-zh1",
+      "author": "8DCool · 007over汉化",
+      "description": "Lumacharge tweak for 10 外观动画 on iOS 27. / Твик Lumacharge для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Lumacharge 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.8dcool.lumacharge-0.1.26-zh1.json?v=201e08c7",
+      "sha256": "201e08c7f519865f7cc6edc668d64f94534f4ab585f285fcbd55fa59b4e48933",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.8dcool.lumacharge.png"
     },
     {
       "id": "dev.0ruka.charge",
@@ -9202,17 +9238,6 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.i0czf.themesplus.orig.png"
     },
     {
-      "id": "com.i0czf.themesplus",
-      "name": "图标玻璃遮罩 · ThemesPlus（精简版）",
-      "version": "1.0.3-zh1",
-      "author": "i0czf · 007over汉化",
-      "description": "Themesplus tweak for 03 主屏幕 on iOS 27. / Твик Themesplus для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Themesplus 插件。",
-      "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.i0czf.themesplus-1.0.3-zh1.json?v=6be581a6",
-      "sha256": "6be581a6338f16e17d184db6bcf6533d094e90e9dfa52bf93d859c0c037c452b",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.i0czf.themesplus.png"
-    },
-    {
       "id": "com.chiinl.liquidflow",
       "name": "图标缩小与灵动岛玻璃 · LiquidFlow",
       "version": "1.0.0-zh1",
@@ -9495,14 +9520,25 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.shef.extdisplay.png"
     },
     {
+      "id": "com.user.ios16",
+      "name": "外观 · iOS 16 经典外观 · iOS 16",
+      "version": "1.0.0-zh1",
+      "author": "@weepek · 007over汉化",
+      "description": "Ios16 tweak for 10 外观动画 on iOS 27. / Твик Ios16 для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Ios16 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.user.ios16-1.0.0-zh1.json?v=77eab108",
+      "sha256": "77eab1088d04279d7b15ce72d886e05fc76fece528e6454fd6db4026b9db45ee",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.user.ios16.png"
+    },
+    {
       "id": "com.fluxxis.noliquidglass",
       "name": "外观 · 去液态玻璃 · NoLiquidGlass",
-      "version": "1.2-zh1",
-      "author": "Fluxxis · 007over汉化",
+      "version": "1.3-zh1",
+      "author": "Fluxxis, after meowfox · 007over汉化",
       "description": "Noliquidglass tweak for 10 外观动画 on iOS 27. / Твик Noliquidglass для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Noliquidglass 插件。",
       "section": "10 外观动画",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.noliquidglass-1.2-zh1.json?v=a2e95303",
-      "sha256": "a2e95303b29b6a82ce507fbf0178fd09f11a2280e2efd5393307bf16beacc2a6",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.noliquidglass-1.3-zh1.json?v=abc9fa9b",
+      "sha256": "abc9fa9b7ad4a1d6b53d9d65c4fe2c834c9d9177f9ac07c82cc541d7a6ba86e5",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.fluxxis.noliquidglass.png"
     },
     {
@@ -9515,17 +9551,6 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.radesau8.killxpro-3.0.2-zh1.json?v=9e16a8b6",
       "sha256": "9e16a8b660a0ddffc35159b3f833f72975cbc204cf3e01911f23c902f477e2cb",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.radesau8.killxpro.png"
-    },
-    {
-      "id": "com.hjl.swipetowindow",
-      "name": "多任务上滑小窗 · Swipe to Window",
-      "version": "1.1",
-      "author": "HJL",
-      "description": "Swipetowindow tweak for 04 程序坞与多任务 on iOS 27. / Твик Swipetowindow для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Swipetowindow 插件。",
-      "section": "04 程序坞与多任务",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.hjl.swipetowindow-1.1.json?v=37458104",
-      "sha256": "37458104a9eb59a2288a37f654bc3e80dfc73ac4ae2d66c57ec5f136410b9a12",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.hjl.swipetowindow.png"
     },
     {
       "id": "com.alaaya.switcherstyle",
@@ -9647,6 +9672,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.qennntwindows-1.11-zh1.json?v=40cf9c33",
       "sha256": "40cf9c332d80089c40797b941efe3aad7f9b5be8a987e976b54e156bde29117a",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.fluxxis.qennntwindows.png"
+    },
+    {
+      "id": "com.hjl.swipetowindow",
+      "name": "多任务小窗 · Swipe to Window",
+      "version": "2.2",
+      "author": "HJL",
+      "description": "Swipetowindow tweak for 04 程序坞与多任务 on iOS 27. / Твик Swipetowindow для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Swipetowindow 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.hjl.swipetowindow-2.2.json?v=5e02620f",
+      "sha256": "5e02620f6ff7a819ff260ab50611eb686e0d1276d7054774885691b157a7f7f2",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.hjl.swipetowindow.png"
     },
     {
       "id": "com.xiaochen.flymewindow",
@@ -9891,17 +9927,6 @@
       "section": "02 锁屏与通知",
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiendz2k.passcodetheme.orig-1.4-zh1.json?v=9696aa1f",
       "sha256": "9696aa1f45c3d54e7d40078008529df2ffdf134c6dacdb4f94cf6e7c4afaa254",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiendz2k.passcodetheme.png"
-    },
-    {
-      "id": "com.tiendz2k.passcodetheme",
-      "name": "密码键盘主题 · 精简版 · Theme phím passcode",
-      "version": "1.4-zh1",
-      "author": "Tiến · 007over汉化",
-      "description": "Passcodetheme tweak for 02 锁屏与通知 on iOS 27. / Твик Passcodetheme для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Passcodetheme 插件。",
-      "section": "02 锁屏与通知",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiendz2k.passcodetheme-1.4-zh1.json?v=961a99df",
-      "sha256": "961a99df72358a56fd266f3885853a75bc7f04515d40f73b22894721476b0bc8",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiendz2k.passcodetheme.png"
     },
     {
@@ -10296,12 +10321,12 @@
     {
       "id": "com.bsxhb.hbappdata",
       "name": "应用数据 · HBAppData",
-      "version": "1.13",
+      "version": "1.14",
       "author": "bsxhb",
       "description": "Hbappdata tweak for 09 系统工具 on iOS 27. / Твик Hbappdata для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Hbappdata 插件。",
       "section": "09 系统工具",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.bsxhb.hbappdata-1.13.json?v=7866f2a5",
-      "sha256": "7866f2a58bc4e0b1163b3f758f7853905d4c0a4f464f2a5929994c2cee2b9575",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.bsxhb.hbappdata-1.14.json?v=8d46a006",
+      "sha256": "8d46a006f45426988493ed0bcdb51a8b7c260f1d8409d4c6e163f55b05f2c55e",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.bsxhb.hbappdata.png"
     },
     {
@@ -10870,6 +10895,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.floatwindow.fan.png"
     },
     {
+      "id": "com.example.milkywaylandscape",
+      "name": "悬浮窗口 · MilkyWay 横屏跟随",
+      "version": "3.9",
+      "author": "湿趴",
+      "description": "Milkywaylandscape tweak for 04 程序坞与多任务 on iOS 27. / Твик Milkywaylandscape для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Milkywaylandscape 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.example.milkywaylandscape-3.9.json?v=b434370c",
+      "sha256": "b434370cf69bec8547049d489014dfd6183136878482c47e642f84e823418aa8",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.example.milkywaylandscape.png"
+    },
+    {
       "id": "com.y03110619.mwplus",
       "name": "悬浮窗口增强 · MilkyWay Plus",
       "version": "1.8",
@@ -11131,12 +11167,12 @@
     {
       "id": "com.potato.sparkkeeper",
       "name": "抖音续火花 · 抖音一键续火花 · SparkKeeper",
-      "version": "2.0",
+      "version": "2.1",
       "author": "potato",
       "description": "Sparkkeeper tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Sparkkeeper для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sparkkeeper 插件。",
       "section": "06 应用增强 · 其他应用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.sparkkeeper-2.0.json?v=e9eb873c",
-      "sha256": "e9eb873c56980692e79f5ed9d88e5daa4e98d1aeec370c1a18836d96f2691866",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.sparkkeeper-2.1.json?v=a49fd03c",
+      "sha256": "a49fd03ce09908ef855bd70a1cd4dd6819f8aec78a8b221918bf1f0954311ce6",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.potato.sparkkeeper.png",
       "app": "com.ss.iphone.ugc.Aweme"
     },
@@ -12003,6 +12039,18 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.lxr.fliptime.png"
     },
     {
+      "id": "com.humanbugs.arknights.skinunlock",
+      "name": "明日方舟皮肤解锁 · Skin Unlock",
+      "version": "0.1-zh1",
+      "author": "humanbugs · 007over汉化",
+      "description": "Skinunlock tweak for 99 特殊 · 实验/损坏/慎用 on iOS 27. / Твик Skinunlock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Skinunlock 插件。",
+      "section": "99 特殊 · 实验/损坏/慎用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.humanbugs.arknights.skinunlock-0.1-zh1.json?v=fad508e7",
+      "sha256": "fad508e70e21c26c3e9c8cb761f82516df71e44e3884863e242539aa7e5c52ff",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.humanbugs.arknights.skinunlock.png",
+      "app": "com.hypergryph.arknights"
+    },
+    {
       "id": "com.mingzi.jinsb.escanu-noad",
       "name": "易视看去广告",
       "version": "1.0",
@@ -12084,12 +12132,12 @@
     {
       "id": "com.newbie.sbshot",
       "name": "框选截图 · newbieShot",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "author": "newbie",
       "description": "Sbshot tweak for 08 效率与手势 on iOS 27. / Твик Sbshot для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sbshot 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.newbie.sbshot-2.0.3.json?v=c81308d4",
-      "sha256": "c81308d4d71aecf8f81ef9f68cd9254ef33849761255b18e1cdc508b8254f6dd",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.newbie.sbshot-2.0.4.json?v=15855f6b",
+      "sha256": "15855f6bf242f3173451b43526fa4baacc5b4e99a978c0d6e46b65942ee12ad5",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.newbie.sbshot.png"
     },
     {
@@ -12192,17 +12240,6 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tomergamertv.shimeji.orig.png"
     },
     {
-      "id": "com.tomergamertv.shimeji",
-      "name": "桌面宠物 · Shimeji（精简版）",
-      "version": "1.2-zh1",
-      "author": "Skylo, TomerGamerTV · 007over汉化",
-      "description": "Shimeji tweak for 11 趣味娱乐 on iOS 27. / Твик Shimeji для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Shimeji 插件。",
-      "section": "11 趣味娱乐",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tomergamertv.shimeji-1.2-zh1.json?v=efc56c3d",
-      "sha256": "efc56c3df3de677d7ff5f7b030b1f7fef63cf310807adadb0d3c49a9ec14d7b0",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tomergamertv.shimeji.png"
-    },
-    {
       "id": "com.yu.desktoppet",
       "name": "桌面小宠物",
       "version": "1.2",
@@ -12267,17 +12304,6 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.confettitap-1.0.0-zh1.json?v=6b61ce8e",
       "sha256": "6b61ce8e5734478b49aade1e0aef5ed2a11ca3eb1008d7206c20e523f9eda3a8",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.confettitap.png"
-    },
-    {
-      "id": "com.tiendz2k.snow",
-      "name": "桌面粒子特效 · 精简版 · Hiệu ứng màn hình chính",
-      "version": "2.7-zh1",
-      "author": "Tiến · 007over汉化",
-      "description": "Snow tweak for 03 主屏幕 on iOS 27. / Твик Snow для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Snow 插件。",
-      "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiendz2k.snow-2.7-zh1.json?v=76f33cfb",
-      "sha256": "76f33cfb8425e52ec41d952bc5ad3eb81d685ba53d61ba7df8a80315ec3a6181",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiendz2k.snow.png"
     },
     {
       "id": "com.skylo.gridsize",
@@ -13224,12 +13250,12 @@
     {
       "id": "my.source.islandlyrics",
       "name": "灵动岛歌词 · Island Lyrics",
-      "version": "0.119.0",
+      "version": "0.121.0",
       "author": "QQ127",
       "description": "Islandlyrics tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Islandlyrics для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Islandlyrics 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/my.source.islandlyrics-0.119.0.json?v=8db55f02",
-      "sha256": "8db55f020545da50f89c46be4824f74a93ca4e9a66f9e895b374c33f06e139e6",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/my.source.islandlyrics-0.121.0.json?v=78a4adc9",
+      "sha256": "78a4adc950018a64c8b0c21959ba8892222d47122e101fc147e7120343f30494",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/my.source.islandlyrics.png"
     },
     {
@@ -13561,12 +13587,12 @@
     {
       "id": "com.mrmohsen.airpodsbar",
       "name": "状态栏 AirPods 电量 · AirPodsBar",
-      "version": "0.1.3-zh1",
+      "version": "0.1.4-zh1",
       "author": "Mr Mohsen · 007over汉化",
       "description": "Airpodsbar tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Airpodsbar для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Airpodsbar 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.mrmohsen.airpodsbar-0.1.3-zh1.json?v=73e80362",
-      "sha256": "73e8036224ff652ddf8726bdea6c5b5a705efed56725a9b31c9b879ccd418cbb",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.mrmohsen.airpodsbar-0.1.4-zh1.json?v=b1f76b70",
+      "sha256": "b1f76b700072266efc8c2e8f9a2fe843639752f4d416549d857564aa7f1c8f42",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.mrmohsen.airpodsbar.png",
       "only": "bar"
     },
@@ -13606,12 +13632,12 @@
     {
       "id": "com.manboy.jinsb.duosignalhud",
       "name": "状态栏双卡信号 · 右上角双卡信号 · DuoSignalHUD",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "author": "manboy",
       "description": "Duosignalhud tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Duosignalhud для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Duosignalhud 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.manboy.jinsb.duosignalhud-1.3.2.json?v=d48242e2",
-      "sha256": "d48242e262431a6b180706b72b3a4c3cc934660f208d82fce871c1d97c7aecf3",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.manboy.jinsb.duosignalhud-1.4.0.json?v=41cf4e67",
+      "sha256": "41cf4e677efc91ddef23b3dc6763ebee6dc08877b4281af0af8882f4c831837d",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.manboy.jinsb.duosignalhud.png",
       "only": "bar"
     },
@@ -13640,12 +13666,12 @@
     {
       "id": "com.custom.sbsize",
       "name": "状态栏尺寸 · SBSize",
-      "version": "2.6-zh1",
+      "version": "2.7-zh1",
       "author": "H250604 · 007over汉化",
       "description": "Sbsize tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Sbsize для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sbsize 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.custom.sbsize-2.6-zh1.json?v=7fdb3344",
-      "sha256": "7fdb3344d6683f5ccdc22eaf77a24cd32a9bed7a63fe01ca222fe511197ae56b",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.custom.sbsize-2.7-zh1.json?v=a832d52e",
+      "sha256": "a832d52e1975d2568851482341cccfaa3736c252b182cae6e36fe9db61538fa8",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.custom.sbsize.png"
     },
     {
@@ -13669,6 +13695,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.statusbardate-1.0-zh1.json?v=850a6897",
       "sha256": "850a68973322f4d7cf748a061ab81eb0a3454a55f95c7b2aa8dd49a5454eb08f",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.statusbardate.png"
+    },
+    {
+      "id": "com.muxi.jinsb.secondplus",
+      "name": "状态栏时钟 · MUXI 日期农历网速",
+      "version": "1.0",
+      "author": "MUXI（基于 charlesqin7 的 2nd Plus / 007over 汉化修改）",
+      "description": "Secondplus tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Secondplus для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Secondplus 插件。",
+      "section": "01 状态栏与灵动岛",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.muxi.jinsb.secondplus-1.0.json?v=61f00e11",
+      "sha256": "61f00e112726f328f5634950e81048a20d892e6e6b6e8952d98e310bcd145005",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.muxi.jinsb.secondplus.png"
     },
     {
       "id": "io.github.mattisklein.seconds.bar",
@@ -13771,6 +13808,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.you.statustint.png"
     },
     {
+      "id": "com.simplestatusbar.pixel",
+      "name": "状态栏样式 · Pixel 极简 · SimpleStatusBar",
+      "version": "1.0.0-zh1",
+      "author": "SimpleStatusBar · 007over汉化",
+      "description": "Pixel tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Pixel для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pixel 插件。",
+      "section": "01 状态栏与灵动岛",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.simplestatusbar.pixel-1.0.0-zh1.json?v=a5778d39",
+      "sha256": "a5778d392374e1384fee292b8762ee43a228543245d94887c63535391f8d215c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.simplestatusbar.pixel.png"
+    },
+    {
       "id": "com.diditweaks.batterypercent",
       "name": "状态栏电量百分比 · BatteryPercent",
       "version": "1.0-zh1",
@@ -13816,6 +13864,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.secondsclock.png"
     },
     {
+      "id": "com.netzen.nethud",
+      "name": "状态栏网速 · Net Zen",
+      "version": "1.1.2-zh1",
+      "author": "Arsh Nijjar · 007over汉化",
+      "description": "Nethud tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Nethud для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Nethud 插件。",
+      "section": "01 状态栏与灵动岛",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.netzen.nethud-1.1.2-zh1.json?v=eba4794c",
+      "sha256": "eba4794c89554f641a7c09d0145482a0b9a8c39384992389aa70271eb5b495dc",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.netzen.nethud.png"
+    },
+    {
       "id": "ch.xxtou.trollspeed.jinsb",
       "name": "状态栏网速 · TrollSpeed",
       "version": "1.0.1-zh1",
@@ -13848,17 +13907,6 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lengleng.duostatus.orig-1.0.4-zh1.json?v=beba3b02",
       "sha256": "beba3b02a8d13c4479a34761e170bb968743d1123c6b4fd2c6d00e03e73f6ffc",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.lengleng.duostatus.orig.png"
-    },
-    {
-      "id": "com.lengleng.duostatus",
-      "name": "状态栏胶囊 · Duo状态栏（冷冷版·精简版）",
-      "version": "1.0.4-zh1",
-      "author": "冷冷",
-      "description": "Duostatus tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Duostatus для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Duostatus 插件。",
-      "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lengleng.duostatus-1.0.4-zh1.json?v=45c526d9",
-      "sha256": "45c526d98eafc010b27925e55ad7d828b842a1d970723bd59ba903af31c95f6c",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.lengleng.duostatus.png"
     },
     {
       "id": "local.duobar.capsule.dualsim",
@@ -13931,12 +13979,12 @@
     {
       "id": "local.statusnotifier",
       "name": "状态栏通知图标 · StatusNotifier",
-      "version": "1.0-zh1",
+      "version": "1.1-zh1",
       "author": "liquid-me · 007over汉化",
       "description": "Statusnotifier tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Statusnotifier для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Statusnotifier 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.statusnotifier-1.0-zh1.json?v=80f2f94c",
-      "sha256": "80f2f94c301ef46148f9010d6f620d27b6867d9a12603223ad97fe61f4e38fb5",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.statusnotifier-1.1-zh1.json?v=a2848611",
+      "sha256": "a2848611fb455989b5729b75d7b8286200a0a2a7ecd9d26467d5e61e0163f623",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.statusnotifier.png"
     },
     {
@@ -14063,12 +14111,12 @@
     {
       "id": "io.github.strezzy.voltcapsule.duo",
       "name": "状态栏鱼缸胶囊 · Volt Capsule Duo",
-      "version": "0.1.13-duo2",
+      "version": "0.1.13-duo3",
       "author": "Strezzy (Duo 适配版)",
       "description": "Duo tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Duo для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Duo 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/io.github.strezzy.voltcapsule.duo-0.1.13-duo2.json?v=80e4f987",
-      "sha256": "80e4f98740362ed5f22a5172dcb1a59d1aec9a1ba140024d1fc66c1f29a4978e",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/io.github.strezzy.voltcapsule.duo-0.1.13-duo3.json?v=030804fc",
+      "sha256": "030804fc40e692f8d8cfb5c439aa628d372caea5118ab15dd15c6874bc4e19f1",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/io.github.strezzy.voltcapsule.duo.png"
     },
     {
@@ -14993,12 +15041,12 @@
     {
       "id": "com.mazen.pointerlab",
       "name": "系统指针 · PointerLab Cursor",
-      "version": "3.3-zh1",
+      "version": "4.1-zh1",
       "author": "MAZEN · 007over汉化",
       "description": "Pointerlab tweak for 10 外观动画 on iOS 27. / Твик Pointerlab для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pointerlab 插件。",
       "section": "10 外观动画",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.mazen.pointerlab-3.3-zh1.json?v=50ece396",
-      "sha256": "50ece396f9f9650f28bdb16f7f8abef25fafbce2a9e78b2e47374687a0a6c021",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.mazen.pointerlab-4.1-zh1.json?v=cf36dbec",
+      "sha256": "cf36dbecb065bd45d776803d592a0d0b60c170570263964842cc792f6f2d7cad",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.mazen.pointerlab.png"
     },
     {
@@ -15044,6 +15092,18 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.ajie.cask3.netease-1.0.6.json?v=ae1c87ae",
       "sha256": "ae1c87aeeba80b637217c5d32c5ca5591e297bf818c8f00f8ecaa9b9a9f7be08",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.ajie.cask3.netease.png"
+    },
+    {
+      "id": "com.potato.neteasemusic",
+      "name": "网易云音乐下载 · NetEase Music Download",
+      "version": "1.2",
+      "author": "potato",
+      "description": "Neteasemusic tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Neteasemusic для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Neteasemusic 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.neteasemusic-1.2.json?v=a0dbda0a",
+      "sha256": "a0dbda0a1c1b305943ecc378b90be6fa77bbb1387a5f77185529dca2e741e010",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.potato.neteasemusic.png",
+      "app": "com.netease.cloudmusic"
     },
     {
       "id": "com.mingzi.jinsb.wbnetlog",
@@ -15670,12 +15730,12 @@
     {
       "id": "com.evan.cornermenu",
       "name": "边角弧形菜单 · CornerMenu",
-      "version": "0.15",
+      "version": "0.16",
       "author": "Evan",
       "description": "Cornermenu tweak for 08 效率与手势 on iOS 27. / Твик Cornermenu для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Cornermenu 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.evan.cornermenu-0.15.json?v=b7517f36",
-      "sha256": "b7517f36b0937619396a2b11de52cdb3030f85b1be3f758baa76766eab9e020d",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.evan.cornermenu-0.16.json?v=adbeeda4",
+      "sha256": "adbeeda417b4726f03528a27b4ae81897b7f7746b8ce6f945e88765e59660b0e",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.evan.cornermenu.png"
     },
     {
@@ -16091,12 +16151,12 @@
     {
       "id": "com.yves.nextup3.jinsb",
       "name": "锁屏下一首 · NextUp 3",
-      "version": "0.2.0-zh1",
+      "version": "0.4.0-zh1",
       "author": "Yves (Yves000), adapted for jinsb · 007over汉化",
       "description": "Jinsb tweak for 02 锁屏与通知 on iOS 27. / Твик Jinsb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Jinsb 插件。",
       "section": "02 锁屏与通知",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.yves.nextup3.jinsb-0.2.0-zh1.json?v=46575f02",
-      "sha256": "46575f02b3fe24077be89099819243080a2ff5dd62748e494aa2c574a65fd0bd",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.yves.nextup3.jinsb-0.4.0-zh1.json?v=c052c289",
+      "sha256": "c052c2890391f3ad18fbae6b59b190863e7bbb585d502e850c52eb8416d49afb",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.yves.nextup3.jinsb.png"
     },
     {
@@ -16593,17 +16653,6 @@
       "section": "02 锁屏与通知",
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiendz2k.passcode.orig-3.7-zh1.json?v=e1ac4d87",
       "sha256": "e1ac4d87493157b02f88bef8666a535ca4ddf8e9352e2a3f54ca4b7b694c9d61",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiendz2k.passcode.png"
-    },
-    {
-      "id": "com.tiendz2k.passcode",
-      "name": "锁屏粒子特效 · 精简版 · Hiệu ứng màn hình khoá",
-      "version": "3.7-zh1",
-      "author": "Tiến · 007over汉化",
-      "description": "Passcode tweak for 02 锁屏与通知 on iOS 27. / Твик Passcode для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Passcode 插件。",
-      "section": "02 锁屏与通知",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiendz2k.passcode-3.7-zh1.json?v=289b9d05",
-      "sha256": "289b9d05dba59593447f3a2895ff2d1496e5bc5de31612d37ff314649707db88",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiendz2k.passcode.png"
     },
     {
@@ -17242,12 +17291,12 @@
     {
       "id": "com.afnas.badgehider.settings",
       "name": "隐藏/玻璃角标 · 仅隐藏设置角标版 · GlassBadge",
-      "version": "2.2-zh1",
+      "version": "2.8-zh1",
       "author": "Afnas · 007over汉化 · 木斯修改",
       "description": "Settings tweak for 03 主屏幕 on iOS 27. / Твик Settings для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Settings 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.afnas.badgehider.settings-2.2-zh1.json?v=723bead0",
-      "sha256": "723bead079075395d53e75b02e9abf9c1f9d4d7fa6de211f8e78d0563234cb37",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.afnas.badgehider.settings-2.8-zh1.json?v=011bd398",
+      "sha256": "011bd3988b1f1c85600483cad8b46da29be821f2ef03ab35af3a979acdaa88b7",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.afnas.badgehider.settings.png"
     },
     {
