@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "1398 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 14:15 UTC",
+  "description": "1554 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 14:30 UTC",
   "packages": [
     {
       "id": "com.alaaya.autoarabic",
@@ -127,6 +127,18 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.abox.wechatadblocker.png"
     },
     {
+      "id": "local.edgeback.wechat",
+      "name": "微信右边缘返回 · EdgeBack",
+      "version": "0.2.1-plove1",
+      "author": "silentcloud · plove 汉化整合",
+      "description": "Wechat tweak for Apps on iOS 27. / Твик Wechat для приложений на iOS 27. / 适用于 iOS 27 应用的 Wechat 插件。",
+      "section": "Apps",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.edgeback.wechat-0.2.1-plove1.json?v=71e215d4",
+      "sha256": "71e215d455d5db2a8a095624ed18a36b8e1fc076c79936047ce5d56b73ce8274",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.edgeback.wechat.png",
+      "app": "com.tencent.xin"
+    },
+    {
       "id": "com.jq.wechatstep",
       "name": "微信增强",
       "version": "3.4.36-zh1",
@@ -196,6 +208,18 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.laoda.wechathelper.png"
     },
     {
+      "id": "com.potato.wechatnativecamera",
+      "name": "微信拍照用系统相机",
+      "version": "1.1",
+      "author": "potato",
+      "description": "Wechatnativecamera tweak for Apps on iOS 27. / Твик Wechatnativecamera для приложений на iOS 27. / 适用于 iOS 27 应用的 Wechatnativecamera 插件。",
+      "section": "Apps",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.wechatnativecamera-1.1.json?v=89f59cd7",
+      "sha256": "89f59cd7fa9aab8d1427274c297b32d78a12fd43987fae1d1c18345e8edf71a1",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.potato.wechatnativecamera.png",
+      "app": "com.tencent.xin"
+    },
+    {
       "id": "cn.cat.wxtts",
       "name": "微信文字转语音 · WeChat TTS",
       "version": "0.36",
@@ -258,12 +282,12 @@
     {
       "id": "cn.yy.antirevoke",
       "name": "微信防撤回 · ★ 微信消息防撤回（带提示）",
-      "version": "3.3",
+      "version": "3.4-fix",
       "author": "YY",
       "description": "Antirevoke tweak for Apps on iOS 27. / Твик Antirevoke для приложений на iOS 27. / 适用于 iOS 27 应用的 Antirevoke 插件。",
       "section": "Apps",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/cn.yy.antirevoke-3.3.json?v=0d58ac26",
-      "sha256": "0d58ac2674c57299d67b742d91ce826d21298078c03abe22ac4075ed9741084b",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/cn.yy.antirevoke-3.4-fix.json?v=02df967f",
+      "sha256": "02df967f80192955bed333a327cbb584cc065d17bedef75f25fa5b2d32ac32d9",
       "app": "com.tencent.xin",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/cn.yy.antirevoke.png"
     },
@@ -294,12 +318,12 @@
     {
       "id": "com.jaxson.wx.antirecall",
       "name": "微信防撤回 · 微信防撤回",
-      "version": "1.1.0",
+      "version": "1.2.0-fix",
       "author": "Jaxson",
       "description": "Antirecall tweak for Apps on iOS 27. / Твик Antirecall для приложений на iOS 27. / 适用于 iOS 27 应用的 Antirecall 插件。",
       "section": "Apps",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.jaxson.wx.antirecall-1.1.0.json?v=c1bb2d71",
-      "sha256": "c1bb2d71e4c08b072d8bbe89d652113351d315c82b16c645d5ed38cb3a65b38f",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.jaxson.wx.antirecall-1.2.0-fix.json?v=e9cabb9a",
+      "sha256": "e9cabb9ad6d59a3216cd26cccedcd2dc8142a55d0d5839ca4ab8b56ed00e3001",
       "app": "com.tencent.xin",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.jaxson.wx.antirecall.png"
     },
@@ -2182,13 +2206,13 @@
     {
       "id": "com.cla33ic.dockplus",
       "name": "DockPlus",
-      "version": "1.2",
+      "version": "1.2.1",
       "author": "cla33ic",
       "description": "Gives you a dock with no background and room for up to eight icons, which get smaller once you have more than four. Can also hide the Search button and page dots above the dock, the App Library, and the names of apps, folders, and widgets on the home screen. Not for iPad or iPhone Duo. / Твик для Dock на iOS 27. / 适用于 iOS 27 程序坞的插件。",
       "section": "Dock",
       "only": "bar",
-      "file": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/packages/com.cla33ic.dockplus-1.2.json",
-      "sha256": "7112ddfa61e5deba6a94e3ad156fe8267060db7fbe8ffbe8f13a82060babc660",
+      "file": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/packages/com.cla33ic.dockplus-1.2.1.json",
+      "sha256": "2eea3bf1000982ed34803120d3f9682d9c22ae4886b04c5a23a752910af92ed1",
       "icon": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/icons/com.cla33ic.dockplus.png"
     },
     {
@@ -5631,12 +5655,12 @@
     {
       "id": "com.potato.qqmusicdownload",
       "name": "QQ音乐下载 · QQ Music Download",
-      "version": "1.0",
+      "version": "1.1",
       "author": "potato",
       "description": "Qqmusicdownload tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Qqmusicdownload для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Qqmusicdownload 插件。",
       "section": "06 应用增强 · 其他应用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.qqmusicdownload-1.0.json?v=58629cd5",
-      "sha256": "58629cd536d49b293779d98ca30bba07341d56c7309c2eb786803f9a2682bb2d",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.qqmusicdownload-1.1.json?v=f7438a4b",
+      "sha256": "f7438a4b867faa2eacc681aca06ed34802edfcc1c74541e1cd83abd526399c0f",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.potato.qqmusicdownload.png",
       "app": "com.tencent.freemusic"
     },
@@ -5688,6 +5712,30 @@
       "app": "com.apple.mobilesafari"
     },
     {
+      "id": "com.exlon360.safariimagedimmer",
+      "name": "Safari 增强 · 图片调暗 · SafariImageDimmer",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Safariimagedimmer tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Safariimagedimmer для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Safariimagedimmer 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.safariimagedimmer-1.0.0-zh1.json?v=ddee5f0c",
+      "sha256": "ddee5f0c9cbe32c0991a8daadb07e6ab1a5101708722aa2439836bb06b5d7a0f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.safariimagedimmer.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.safariprintclean",
+      "name": "Safari 增强 · 干净打印排版 · SafariPrintClean",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Safariprintclean tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Safariprintclean для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Safariprintclean 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.safariprintclean-1.0.0-zh1.json?v=0a5e67f8",
+      "sha256": "0a5e67f8afba9cda0998d5df8b0ebdc7c71372f6c76a949c13deeaf88b649840",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.safariprintclean.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
       "id": "com.exlon360.safariadblocklite",
       "name": "Safari 增强 · 广告拦截精简版 · SafariAdBlockLite",
       "version": "1.0.0-zh1",
@@ -5708,6 +5756,54 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.safaripluslite-1.0.0-zh1.json?v=e7bbd115",
       "sha256": "e7bbd11593907f94826e33a0b92ab8f86208cf336cd29eff26af5a2d5dca9347",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.safaripluslite.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.safariheadingjump",
+      "name": "Safari 增强 · 标题大纲跳转 · SafariHeadingJump",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Safariheadingjump tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Safariheadingjump для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Safariheadingjump 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.safariheadingjump-1.0.0-zh1.json?v=16c0716f",
+      "sha256": "16c0716f08afe1e190b257108a367633b2efbc25f45da99a64ed2911497ea32a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.safariheadingjump.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.safariparagraphfocus",
+      "name": "Safari 增强 · 段落聚焦 · SafariParagraphFocus",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Safariparagraphfocus tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Safariparagraphfocus для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Safariparagraphfocus 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.safariparagraphfocus-1.0.0-zh1.json?v=cbecc8f1",
+      "sha256": "cbecc8f196cf65f42cb86c8a14ef26638a4c49021bdcba27a779c3745c4e96f0",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.safariparagraphfocus.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.scrolldirectioncue",
+      "name": "Safari 增强 · 滚动方向指示 · ScrollDirectionCue",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Scrolldirectioncue tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Scrolldirectioncue для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Scrolldirectioncue 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.scrolldirectioncue-1.0.0-zh1.json?v=77151afa",
+      "sha256": "77151afa436949064fbc057b3797de2266dac99f3589a66b83f8eec16f53cb7b",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.scrolldirectioncue.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.scrollspeedhud",
+      "name": "Safari 增强 · 滚动速度 HUD · ScrollSpeedHUD",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Scrollspeedhud tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Scrollspeedhud для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Scrollspeedhud 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.scrollspeedhud-1.0.0-zh1.json?v=47ab8a66",
+      "sha256": "47ab8a66b41c86243bc2e4cf1c52511e6b479fbc314bb15d9f6803f746711352",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.scrollspeedhud.png",
       "app": "com.apple.mobilesafari"
     },
     {
@@ -5756,6 +5852,66 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.linkcleaner-1.0.0-zh1.json?v=746b0108",
       "sha256": "746b0108cb0b6f9c32cd4b72c3d0d3e747bc113f8c2f192b914fdf5ade5b5347",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.linkcleaner.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.safarilinkinspector",
+      "name": "Safari 增强 · 链接来源检查 · SafariLinkInspector",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Safarilinkinspector tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Safarilinkinspector для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Safarilinkinspector 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.safarilinkinspector-1.0.0-zh1.json?v=b02246be",
+      "sha256": "b02246bee1027fe00e9ca902fdcb814d0d99d78106b059fd2e4c80f64c98e7ed",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.safarilinkinspector.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.longpagelandmarks",
+      "name": "Safari 增强 · 长页分段索引 · LongPageLandmarks",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Longpagelandmarks tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Longpagelandmarks для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Longpagelandmarks 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.longpagelandmarks-1.0.0-zh1.json?v=a6dc77bb",
+      "sha256": "a6dc77bb5d13473b635b060244ad07af54845d9754a3c75c0e2bb6bcd3c90a16",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.longpagelandmarks.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.scrollbookmark",
+      "name": "Safari 增强 · 阅读位置书签 · ScrollBookmark",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Scrollbookmark tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Scrollbookmark для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Scrollbookmark 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.scrollbookmark-1.0.0-zh1.json?v=556c25ce",
+      "sha256": "556c25ce33126b746d4ab84f5eaf72427ba56135a76f0447749e0d3830b6c37b",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.scrollbookmark.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.safarireadingtime",
+      "name": "Safari 增强 · 阅读时长估算 · SafariReadingTime",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Safarireadingtime tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Safarireadingtime для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Safarireadingtime 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.safarireadingtime-1.0.0-zh1.json?v=aa877139",
+      "sha256": "aa8771399f0c6ab26791e95419d35415b6b9c250c2ee36ba72fecd2f8e494c75",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.safarireadingtime.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.readingprogressrail",
+      "name": "Safari 增强 · 阅读进度条 · ReadingProgressRail",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Readingprogressrail tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Readingprogressrail для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Readingprogressrail 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.readingprogressrail-1.0.0-zh1.json?v=2af25879",
+      "sha256": "2af2587955a1d9b00a64391611abdf5d217bcf21aedf6df00cf159abad1aafdf",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.readingprogressrail.png",
       "app": "com.apple.mobilesafari"
     },
     {
@@ -5908,12 +6064,12 @@
     {
       "id": "local.whatsapp.accent",
       "name": "WhatsApp 主题色 · WhatsAccent",
-      "version": "0.2-zh1",
+      "version": "0.3-zh1",
       "author": "rodrialo1302 · 007over汉化",
       "description": "Accent tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Accent для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Accent 插件。",
       "section": "06 应用增强 · 其他应用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.whatsapp.accent-0.2-zh1.json?v=acc79d9e",
-      "sha256": "acc79d9e30bd95fe99268a0dcf8fed37aa0bf2d36767bc95f233ea16540dca4d",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.whatsapp.accent-0.3-zh1.json?v=3388ad25",
+      "sha256": "3388ad252abf01919ecc95a91bd5db549f6060784da2d59dfb3b3ccb150bba34",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.whatsapp.accent.png",
       "app": "net.whatsapp.WhatsApp"
     },
@@ -6007,6 +6163,18 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.34306.xlite-1.0-zh1.json?v=e19fd382",
       "sha256": "e19fd38239e286450fe5d48b4b090d116b27c48b589e7c6547177154904234c5",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.34306.xlite.png"
+    },
+    {
+      "id": "local.edgeback.x",
+      "name": "X 右边缘返回 · EdgeBack",
+      "version": "0.3.4-plove1",
+      "author": "silentcloud · plove 汉化整合",
+      "description": "X tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик X для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 X 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.edgeback.x-0.3.4-plove1.json?v=fc749d5e",
+      "sha256": "fc749d5eb5d22362c7de14c6dbb8e636cb324b1760b18e3e3a9ecce04f02b4f5",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.edgeback.x.png",
+      "app": "com.atebits.Tweetie2"
     },
     {
       "id": "com.mingzi.jinsb.xxt-longpress",
@@ -6265,6 +6433,105 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.fluxxis.phoshhome.png"
     },
     {
+      "id": "com.exlon360.ribbonpageturn",
+      "name": "主屏幕 · 丝带翻页 · RibbonPageTurn",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Ribbonpageturn tweak for 03 主屏幕 on iOS 27. / Твик Ribbonpageturn для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Ribbonpageturn 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.ribbonpageturn-1.0.0-zh1.json?v=a3ddf1af",
+      "sha256": "a3ddf1af094dd33dc4320751dcebeb72601526518a57cda27a24e48ca0921296",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.ribbonpageturn.png"
+    },
+    {
+      "id": "com.exlon360.lowpowerwallpaper",
+      "name": "主屏幕 · 低电量纯色壁纸 · LowPowerWallpaper",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Lowpowerwallpaper tweak for 03 主屏幕 on iOS 27. / Твик Lowpowerwallpaper для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Lowpowerwallpaper 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.lowpowerwallpaper-1.0.0-zh1.json?v=42ec12d7",
+      "sha256": "42ec12d7d202d3161e082902139d58f96513fd4f50a318b81aed094fe21c757c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.lowpowerwallpaper.png"
+    },
+    {
+      "id": "com.exlon360.homeiconcaptions",
+      "name": "主屏幕 · 图标自定义名称 · HomeIconCaptions",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Homeiconcaptions tweak for 03 主屏幕 on iOS 27. / Твик Homeiconcaptions для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Homeiconcaptions 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.homeiconcaptions-1.0.0-zh1.json?v=7e2c5173",
+      "sha256": "7e2c51733e544282a1f22bd0ad7310a90cae9ea9a5cb242b7ed0c9b04608cb8c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.homeiconcaptions.png"
+    },
+    {
+      "id": "com.exlon360.iconwindchimes",
+      "name": "主屏幕 · 图标风铃 · IconWindChimes",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Iconwindchimes tweak for 03 主屏幕 on iOS 27. / Твик Iconwindchimes для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Iconwindchimes 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.iconwindchimes-1.0.0-zh1.json?v=82f7098d",
+      "sha256": "82f7098d3f293221376bba3feabefa326d76afbeb895e909e509cdab4fde4b20",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.iconwindchimes.png"
+    },
+    {
+      "id": "com.exlon360.widgetsizeguides",
+      "name": "主屏幕 · 小组件尺寸标尺 · WidgetSizeGuides",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Widgetsizeguides tweak for 03 主屏幕 on iOS 27. / Твик Widgetsizeguides для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Widgetsizeguides 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.widgetsizeguides-1.0.0-zh1.json?v=09307928",
+      "sha256": "09307928c72f35c7d0f18fb0a6223dfa069984df955100896cd83b4bb3c9c774",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.widgetsizeguides.png"
+    },
+    {
+      "id": "com.exlon360.batteryhistorychart",
+      "name": "主屏幕 · 电量历史图 · BatteryHistoryChart",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Batteryhistorychart tweak for 03 主屏幕 on iOS 27. / Твик Batteryhistorychart для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Batteryhistorychart 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.batteryhistorychart-1.0.0-zh1.json?v=a70bbab4",
+      "sha256": "a70bbab403007193cbf7bfde515bdfaa1fef8e09cd669992878e9cb931544b20",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.batteryhistorychart.png"
+    },
+    {
+      "id": "com.exlon360.badgeledger",
+      "name": "主屏幕 · 角标总览账本 · BadgeLedger",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Badgeledger tweak for 03 主屏幕 on iOS 27. / Твик Badgeledger для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Badgeledger 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.badgeledger-1.0.0-zh1.json?v=5f8cea4d",
+      "sha256": "5f8cea4d7274aa490cb2ae49c418fac33363e04233e51b70509e55cf5a1a8aee",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.badgeledger.png"
+    },
+    {
+      "id": "com.exlon360.pagenametabs",
+      "name": "主屏幕 · 页面名称标签 · PageNameTabs",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Pagenametabs tweak for 03 主屏幕 on iOS 27. / Твик Pagenametabs для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pagenametabs 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pagenametabs-1.0.0-zh1.json?v=71e23c7d",
+      "sha256": "71e23c7d240bf07dc7ce32859b766b83651e231597652bbbb4b9363092e613f5",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pagenametabs.png"
+    },
+    {
+      "id": "com.exlon360.ripplepagedots",
+      "name": "主屏幕 · 页面圆点涟漪 · RipplePageDots",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Ripplepagedots tweak for 03 主屏幕 on iOS 27. / Твик Ripplepagedots для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Ripplepagedots 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.ripplepagedots-1.0.0-zh1.json?v=1309905d",
+      "sha256": "1309905d3da2ab809f64e39df8739a62e6465868ccf02bedb3909fbeaa1e3cff",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.ripplepagedots.png"
+    },
+    {
       "id": "com.fuping.ezswipe27",
       "name": "主屏幕下拉手势 · EZSwipe 27",
       "version": "1.0.11",
@@ -6352,6 +6619,39 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.atlas-0.3.0-zh1.json?v=21b487ea",
       "sha256": "21b487eada991355b5dfa00cd1c64d2331f8fc9d0fb7d901ddd0fa7dbbca8377",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.atlas.png"
+    },
+    {
+      "id": "com.exlon360.foldercapacitylabels",
+      "name": "主屏幕文件夹 · 应用计数标签 · FolderCapacityLabels",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Foldercapacitylabels tweak for 03 主屏幕 on iOS 27. / Твик Foldercapacitylabels для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Foldercapacitylabels 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.foldercapacitylabels-1.0.0-zh1.json?v=9f822c84",
+      "sha256": "9f822c84b32776817820a8b86c0b0320002e5347dcfe68157f7e94efb62f08aa",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.foldercapacitylabels.png"
+    },
+    {
+      "id": "com.exlon360.orbitfolderpreview",
+      "name": "主屏幕文件夹 · 轨道预览 · OrbitFolderPreview",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Orbitfolderpreview tweak for 03 主屏幕 on iOS 27. / Твик Orbitfolderpreview для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Orbitfolderpreview 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.orbitfolderpreview-1.0.0-zh1.json?v=f291caa9",
+      "sha256": "f291caa9b9c23dcbfa778f04c5c9ee3a3ef2e9c4398d6bd8a9fb6488c3a36c62",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.orbitfolderpreview.png"
+    },
+    {
+      "id": "com.exlon360.folderpageindex",
+      "name": "主屏幕文件夹 · 页码进度 · FolderPageIndex",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Folderpageindex tweak for 03 主屏幕 on iOS 27. / Твик Folderpageindex для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Folderpageindex 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.folderpageindex-1.0.0-zh1.json?v=60bae59a",
+      "sha256": "60bae59a5a392bb800351ac4d5700ed8d870d5ad7d433c352dec7d742fcaa86f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.folderpageindex.png"
     },
     {
       "id": "com.custom.nightsky",
@@ -6475,6 +6775,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.portalpageflip.png"
     },
     {
+      "id": "com.exlon360.pixelraindrops",
+      "name": "主屏特效 · 像素雨滴 · PixelRainDrops",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Pixelraindrops tweak for 03 主屏幕 on iOS 27. / Твик Pixelraindrops для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pixelraindrops 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pixelraindrops-1.0.0-zh1.json?v=e194833e",
+      "sha256": "e194833e653922efe6a40a9ee96414251579b624df9ae678fe8af8ae5ac5c9a8",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pixelraindrops.png"
+    },
+    {
       "id": "com.exlon360.breathingwallpaper",
       "name": "主屏特效 · 呼吸壁纸 · BreathingWallpaper",
       "version": "1.0.0-zh1",
@@ -6495,6 +6806,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.polaroidwidgets-1.0.0-zh1.json?v=17d14e57",
       "sha256": "17d14e5716a27da43da340d012337187a631c1d580897dd15d9327e9925c2799",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.polaroidwidgets.png"
+    },
+    {
+      "id": "com.exlon360.eclipsewallpaper",
+      "name": "主屏特效 · 日食壁纸 · EclipseWallpaper",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Eclipsewallpaper tweak for 03 主屏幕 on iOS 27. / Твик Eclipsewallpaper для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Eclipsewallpaper 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.eclipsewallpaper-1.0.0-zh1.json?v=6f86c6b2",
+      "sha256": "6f86c6b279b99061772dd9145e4dbd2ecc58a2de1c56906871188e975fabc5dc",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.eclipsewallpaper.png"
     },
     {
       "id": "com.exlon360.starfieldwarp",
@@ -6552,6 +6874,39 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.inksplashtap.png"
     },
     {
+      "id": "com.exlon360.lavalampwallpaper",
+      "name": "主屏特效 · 熔岩灯壁纸 · LavaLampWallpaper",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Lavalampwallpaper tweak for 03 主屏幕 on iOS 27. / Твик Lavalampwallpaper для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Lavalampwallpaper 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.lavalampwallpaper-1.0.0-zh1.json?v=66009ad8",
+      "sha256": "66009ad8c5a415d559b2713c46f4b5c66ba645924a446b5f3cd289fb602e4bf3",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.lavalampwallpaper.png"
+    },
+    {
+      "id": "com.exlon360.dandeliondrift",
+      "name": "主屏特效 · 蒲公英飘散 · DandelionDrift",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Dandeliondrift tweak for 03 主屏幕 on iOS 27. / Твик Dandeliondrift для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Dandeliondrift 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.dandeliondrift-1.0.0-zh1.json?v=2a77003e",
+      "sha256": "2a77003ea1b7dc38254ae949800ec6f7f185d4aaf226adfda99e9e2fe6bc4af9",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.dandeliondrift.png"
+    },
+    {
+      "id": "com.exlon360.koipondhome",
+      "name": "主屏特效 · 锦鲤池 · KoiPondHome",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Koipondhome tweak for 03 主屏幕 on iOS 27. / Твик Koipondhome для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Koipondhome 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.koipondhome-1.0.0-zh1.json?v=5a85f0ec",
+      "sha256": "5a85f0ec364c55b4651f98dc7e6f974bacab9fde03c8a7f8430d6d6df0c6b855",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.koipondhome.png"
+    },
+    {
       "id": "com.spark.snowboard",
       "name": "主题引擎 · SnowBoard",
       "version": "2.0.6-zh1",
@@ -6561,17 +6916,6 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.spark.snowboard-2.0.6-zh1.json?v=9bb35321",
       "sha256": "9bb35321fc7dc518a4b4aa064250ebbedaa45d04a1cc4dd13786b8562bc50caf",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.spark.snowboard.png"
-    },
-    {
-      "id": "com.exlon360.quickqr",
-      "name": "二维码生成 · QuickQR",
-      "version": "1.0.0-zh1",
-      "author": "exlon360 · 007over汉化",
-      "description": "Quickqr tweak for 08 效率与手势 on iOS 27. / Твик Quickqr для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Quickqr 插件。",
-      "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quickqr-1.0.0-zh1.json?v=c84a5c38",
-      "sha256": "c84a5c38da769aa7d79fe8d0a9ce4c551651bfebea2a6224c9006e46bb1d713d",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.quickqr.png"
     },
     {
       "id": "com.ajie.cask3.jd",
@@ -6639,6 +6983,18 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.lowbatterydimmer-1.0.0-zh1.json?v=f0a0ed54",
       "sha256": "f0a0ed54d18a0681fcbf52f94ac037781ffca70d410d166d43777d3495668f09",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.lowbatterydimmer.png"
+    },
+    {
+      "id": "com.w.sidelaunch",
+      "name": "侧拉抽屉 · SideLaunch",
+      "version": "1.8.1",
+      "author": "W",
+      "description": "Sidelaunch tweak for 04 程序坞与多任务 on iOS 27. / Твик Sidelaunch для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sidelaunch 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.w.sidelaunch-1.8.1.json?v=0cec01cc",
+      "sha256": "0cec01ccfd944248cfec35bb7cedb581ca3af5e8982d3ccf37f82a4bb66300b6",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.w.sidelaunch.png",
+      "only": "bar"
     },
     {
       "id": "com.leguan.jinsb.edgequickpanel",
@@ -7042,6 +7398,18 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.nocharginganimation-1.0-zh1.json?v=01277969",
       "sha256": "01277969ad5ab33645cf639fb4e0036558af00e92025b430435da70b614cd358",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.nocharginganimation.png"
+    },
+    {
+      "id": "io.github.silentcloud.sweep",
+      "name": "关后台白名单 · Sweep",
+      "version": "0.1.5-plove1",
+      "author": "silentcloud · plove 汉化整合",
+      "description": "Sweep tweak for 04 程序坞与多任务 on iOS 27. / Твик Sweep для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sweep 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/io.github.silentcloud.sweep-0.1.5-plove1.json?v=facd3be1",
+      "sha256": "facd3be1a984be794c270794a122b4309c82cb7911fa5081259443a73ca12a47",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/io.github.silentcloud.sweep.png",
+      "only": "bar"
     },
     {
       "id": "com.diditweaks.noiconparallax",
@@ -9358,12 +9726,12 @@
     {
       "id": "com.custom.floaticons",
       "name": "图标漂浮 · FloatIcons",
-      "version": "1.0-zh1",
+      "version": "2.0-zh1",
       "author": "Custom (emiralpturkyilmaz-dot) · 007over汉化",
       "description": "Floaticons tweak for 03 主屏幕 on iOS 27. / Твик Floaticons для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Floaticons 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.custom.floaticons-1.0-zh1.json?v=26d51e89",
-      "sha256": "26d51e890c01437783ec7ba582db72b9241d7d23be5c0b8a30e3f865ccc26eab",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.custom.floaticons-2.0-zh1.json?v=cd856998",
+      "sha256": "cd85699871adb4d903b7ba7ad84d84fb04e9c181bc833c4e53fb6c919f225491",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.custom.floaticons.png"
     },
     {
@@ -9555,6 +9923,42 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.me.circleicons.png"
     },
     {
+      "id": "com.exlon360.mapscoordinatecopy",
+      "name": "地图增强 · 复制中心坐标 · MapsCoordinateCopy",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Mapscoordinatecopy tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Mapscoordinatecopy для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Mapscoordinatecopy 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.mapscoordinatecopy-1.0.0-zh1.json?v=52c009b7",
+      "sha256": "52c009b7cf79a654db755d333f0985eee2f3d0c19b3917a0eea26387f24a7686",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.mapscoordinatecopy.png",
+      "app": "com.apple.Maps"
+    },
+    {
+      "id": "com.exlon360.mapstripprogress",
+      "name": "地图增强 · 导航进度条 · MapsTripProgress",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Mapstripprogress tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Mapstripprogress для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Mapstripprogress 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.mapstripprogress-1.0.0-zh1.json?v=bc50ac88",
+      "sha256": "bc50ac88bf05b3aef8fd9981650478556b5b69b0cb1bdce4f9c9aef3d5cdd6a5",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.mapstripprogress.png",
+      "app": "com.apple.Maps"
+    },
+    {
+      "id": "com.exlon360.mapsscalecompass",
+      "name": "地图增强 · 比例尺与北向标 · MapsScaleCompass",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Mapsscalecompass tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Mapsscalecompass для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Mapsscalecompass 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.mapsscalecompass-1.0.0-zh1.json?v=8ba3e785",
+      "sha256": "8ba3e785a3bdddf6292185fce4ff61b6b9fc6bde1dccb995078c0f1919b1de17",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.mapsscalecompass.png",
+      "app": "com.apple.Maps"
+    },
+    {
       "id": "com.exlon360.mapsspeedometer",
       "name": "地图增强 · 速度表 · MapsSpeedometer",
       "version": "1.0.0-zh1",
@@ -9611,6 +10015,90 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.undoshakeoff-1.0.0-zh1.json?v=abacc143",
       "sha256": "abacc143e147b868a4a093616b9b34a9508190f333da61e4403376719f52c893",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.undoshakeoff.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.notescharactergoal",
+      "name": "备忘录增强 · 字符目标进度 · NotesCharacterGoal",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Notescharactergoal tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Notescharactergoal для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Notescharactergoal 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.notescharactergoal-1.0.0-zh1.json?v=4ea27a0f",
+      "sha256": "4ea27a0f3c9af05bce6790f9b1be84fc96816169fdde4e68e4535480a533a1a2",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.notescharactergoal.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.notesheadingmap",
+      "name": "备忘录增强 · 标题大纲跳转 · NotesHeadingMap",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Notesheadingmap tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Notesheadingmap для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Notesheadingmap 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.notesheadingmap-1.0.0-zh1.json?v=e513cece",
+      "sha256": "e513cecedaaa9f3469ff6fed66a28982609ad10693b2c466ab6deade7a4e5947",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.notesheadingmap.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.notespaperlines",
+      "name": "备忘录增强 · 横线纸纹 · NotesPaperLines",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Notespaperlines tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Notespaperlines для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Notespaperlines 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.notespaperlines-1.0.0-zh1.json?v=024aa9a8",
+      "sha256": "024aa9a8e856cbc71d953296618b7044706ba94d608fed5119e4988c1ed20102",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.notespaperlines.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.notesparagraphspacing",
+      "name": "备忘录增强 · 段距读数 · NotesParagraphSpacing",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Notesparagraphspacing tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Notesparagraphspacing для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Notesparagraphspacing 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.notesparagraphspacing-1.0.0-zh1.json?v=ced2b4d9",
+      "sha256": "ced2b4d97b8dd542886b81023ac92c6ce9566e9e4074834ec3578bc41db7246f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.notesparagraphspacing.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.noteschecklistprogress",
+      "name": "备忘录增强 · 清单完成进度 · NotesChecklistProgress",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Noteschecklistprogress tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Noteschecklistprogress для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Noteschecklistprogress 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.noteschecklistprogress-1.0.0-zh1.json?v=19e8396f",
+      "sha256": "19e8396f270305ee950dd888bca314e56698f9dff77624ccbdc6df8491b2f700",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.noteschecklistprogress.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.notesindentguide",
+      "name": "备忘录增强 · 缩进参考线 · NotesIndentGuide",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Notesindentguide tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Notesindentguide для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Notesindentguide 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.notesindentguide-1.0.0-zh1.json?v=5e26d9e8",
+      "sha256": "5e26d9e8e232176c32e639d2c288f7e15dd9cbd8eaad192d182df4149e203063",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.notesindentguide.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.linenumbergutter",
+      "name": "备忘录增强 · 行号栏 · LineNumberGutter",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Linenumbergutter tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Linenumbergutter для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Linenumbergutter 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.linenumbergutter-1.0.0-zh1.json?v=e8b2ce15",
+      "sha256": "e8b2ce15f8557fc2952987af15e6526027734e314c81192dc2bd5d5629ebc6bc",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.linenumbergutter.png",
       "app": "com.apple.mobilenotes"
     },
     {
@@ -9673,13 +10161,79 @@
     {
       "id": "com.fluxxis.noliquidglass",
       "name": "外观 · 去液态玻璃 · NoLiquidGlass",
-      "version": "1.5-zh1",
+      "version": "1.9-zh1",
       "author": "Fluxxis, after meowfox · 007over汉化",
       "description": "Noliquidglass tweak for 10 外观动画 on iOS 27. / Твик Noliquidglass для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Noliquidglass 插件。",
       "section": "10 外观动画",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.noliquidglass-1.5-zh1.json?v=60376247",
-      "sha256": "6037624772577b8c506094bf15c4144e3868e407eed7a9f5e992aeb35b92bddc",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.noliquidglass-1.9-zh1.json?v=7c808040",
+      "sha256": "7c80804092dce9d47f09a5eeea64770d64225ea18a10c885768fb98911a9bdaf",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.fluxxis.noliquidglass.png"
+    },
+    {
+      "id": "com.exlon360.switchergridguides",
+      "name": "多任务 · 卡片对齐网格 · SwitcherGridGuides",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Switchergridguides tweak for 04 程序坞与多任务 on iOS 27. / Твик Switchergridguides для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Switchergridguides 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.switchergridguides-1.0.0-zh1.json?v=4011b449",
+      "sha256": "4011b44994758ae0def6c36925d271a5bfdd1b47b8db36a9cbeaa68f3b4bdff4",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.switchergridguides.png"
+    },
+    {
+      "id": "com.exlon360.switcherappnames",
+      "name": "多任务 · 卡片应用名 · SwitcherAppNames",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Switcherappnames tweak for 04 程序坞与多任务 on iOS 27. / Твик Switcherappnames для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Switcherappnames 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.switcherappnames-1.0.0-zh1.json?v=3c3e9add",
+      "sha256": "3c3e9addca6a0fb136cb8cb54ce20c3d0cbe09d98ba276905e9f09b7e8dadf10",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.switcherappnames.png"
+    },
+    {
+      "id": "com.exlon360.switcherappsearch",
+      "name": "多任务 · 应用名搜索 · SwitcherAppSearch",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Switcherappsearch tweak for 04 程序坞与多任务 on iOS 27. / Твик Switcherappsearch для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Switcherappsearch 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.switcherappsearch-1.0.0-zh1.json?v=76b14ddc",
+      "sha256": "76b14ddcdf8cce22e6491c7dd8cb894eb7e03e8a84872ac6c922920373502a3d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.switcherappsearch.png"
+    },
+    {
+      "id": "com.exlon360.stackfanswitcher",
+      "name": "多任务 · 扇形卡片堆 · StackFanSwitcher",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Stackfanswitcher tweak for 04 程序坞与多任务 on iOS 27. / Твик Stackfanswitcher для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Stackfanswitcher 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.stackfanswitcher-1.0.0-zh1.json?v=ffc4983a",
+      "sha256": "ffc4983afd27ec1d167fe339415e5dbac397771fb2fa87c6c66dbfd706c0a5c8",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.stackfanswitcher.png"
+    },
+    {
+      "id": "com.exlon360.landscapeswitcherrail",
+      "name": "多任务 · 横屏快捷栏 · LandscapeSwitcherRail",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Landscapeswitcherrail tweak for 04 程序坞与多任务 on iOS 27. / Твик Landscapeswitcherrail для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Landscapeswitcherrail 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.landscapeswitcherrail-1.0.0-zh1.json?v=68f12da7",
+      "sha256": "68f12da766e4cf64635cf46afc6de8f315b4599cf785a3c2e5e3a0bf6c184539",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.landscapeswitcherrail.png"
+    },
+    {
+      "id": "com.exlon360.switchertimeaway",
+      "name": "多任务 · 离开时长片 · SwitcherTimeAway",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Switchertimeaway tweak for 04 程序坞与多任务 on iOS 27. / Твик Switchertimeaway для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Switchertimeaway 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.switchertimeaway-1.0.0-zh1.json?v=6fea1061",
+      "sha256": "6fea1061b951fda73b80ffb08b616c9d3fac779a070dc17712420af47321d981",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.switchertimeaway.png"
     },
     {
       "id": "com.radesau8.killxpro",
@@ -9816,12 +10370,12 @@
     {
       "id": "com.hjl.swipetowindow",
       "name": "多任务小窗 · Swipe to Window",
-      "version": "3.0",
+      "version": "3.1",
       "author": "HJL",
       "description": "Swipetowindow tweak for 04 程序坞与多任务 on iOS 27. / Твик Swipetowindow для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Swipetowindow 插件。",
       "section": "04 程序坞与多任务",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.hjl.swipetowindow-3.0.json?v=94314d97",
-      "sha256": "94314d977aa77ab45904cbca3e2a40868675f27934bc03978f8dabf614ffb465",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.hjl.swipetowindow-3.1.json?v=54f6c71a",
+      "sha256": "54f6c71ab2d592cfcf47c38a48e08551ce8e6f4c3eca884586b0e7947f95cd82",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.hjl.swipetowindow.png"
     },
     {
@@ -10244,28 +10798,6 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.orientlock.awake.safari-1.1-zh1.json?v=fbef35af",
       "sha256": "fbef35affb2ff04b7127e7a2111c4192ec581b2650d56ee3284915c17883f011",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.orientlock.awake.safari.png"
-    },
-    {
-      "id": "com.exlon360.screenawaketoggle",
-      "name": "屏幕常亮 · ScreenAwakeToggle",
-      "version": "1.0.0-zh1",
-      "author": "exlon360 · 007over汉化",
-      "description": "Screenawaketoggle tweak for 09 系统工具 on iOS 27. / Твик Screenawaketoggle для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Screenawaketoggle 插件。",
-      "section": "09 系统工具",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.screenawaketoggle-1.0.0-zh1.json?v=18bfc377",
-      "sha256": "18bfc377b07d97d14f7503e5cba2118cb68b7dc451abc0e9ad97c2b2c64d2493",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.screenawaketoggle.png"
-    },
-    {
-      "id": "com.exlon360.screenruler",
-      "name": "屏幕标尺 · ScreenRuler",
-      "version": "1.0.0-zh1",
-      "author": "exlon360 · 007over汉化",
-      "description": "Screenruler tweak for 09 系统工具 on iOS 27. / Твик Screenruler для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Screenruler 插件。",
-      "section": "09 系统工具",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.screenruler-1.0.0-zh1.json?v=32985abc",
-      "sha256": "32985abcc9a1be885de04352b34828569631819f9f75bb86a8e7303fb89e7165",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.screenruler.png"
     },
     {
       "id": "com.exlon360.crtscanlines",
@@ -10990,278 +11522,828 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.main.kiyu4776.neuro.clock.png"
     },
     {
+      "id": "com.exlon360.base64hexorb",
+      "name": "悬浮球 · Base64/十六进制编解码 · Base64HexOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Base64Hexorb tweak for 09 系统工具 on iOS 27. / Твик Base64Hexorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Base64Hexorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.base64hexorb-1.0.0-zh1.json?v=6659c4de",
+      "sha256": "6659c4dec33c0e2590525fb6ee13cef54fe435b683d40a3ad9eb4365401b42be",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.base64hexorb.png"
+    },
+    {
+      "id": "com.exlon360.speedometergpsorb",
+      "name": "悬浮球 · GPS 速度海拔计 · SpeedometerGPSOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Speedometergpsorb tweak for 09 系统工具 on iOS 27. / Твик Speedometergpsorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Speedometergpsorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.speedometergpsorb-1.0.0-zh1.json?v=3d3efb04",
+      "sha256": "3d3efb048ade8193aaee0dc4cdc9b1db9e7a420d9c5bdc70703a499f1107d4c7",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.speedometergpsorb.png"
+    },
+    {
       "id": "com.exlon360.wifibluetoothorb",
       "name": "悬浮球 · WiFi 蓝牙 · WiFiBluetoothOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Wifibluetoothorb tweak for 08 效率与手势 on iOS 27. / Твик Wifibluetoothorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Wifibluetoothorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.wifibluetoothorb-1.0.0-zh1.json?v=97cdc79e",
-      "sha256": "97cdc79efe1aa81886310209cd74e2c4f3faa564ec87586f5f4268729a5ab7db",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.wifibluetoothorb-1.1.0-zh1.json?v=40d15e98",
+      "sha256": "40d15e980ab5865cadf0f0758645b208d9ed12cee079a7fea50649902002ad9f",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.wifibluetoothorb.png"
+    },
+    {
+      "id": "com.exlon360.worldclockorb",
+      "name": "悬浮球 · 世界时钟与时间戳 · WorldClockOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Worldclockorb tweak for 09 系统工具 on iOS 27. / Твик Worldclockorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Worldclockorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.worldclockorb-1.0.0-zh1.json?v=ea2d1f26",
+      "sha256": "ea2d1f265daaa217e41f44b33811d22bee20693093612f89b2c4254cb8e91413",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.worldclockorb.png"
+    },
+    {
+      "id": "com.exlon360.qrscannerorb",
+      "name": "悬浮球 · 二维码/条码扫描 · QRScannerOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Qrscannerorb tweak for 09 系统工具 on iOS 27. / Твик Qrscannerorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Qrscannerorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.qrscannerorb-1.0.0-zh1.json?v=7ad76b5d",
+      "sha256": "7ad76b5de9f52485732774bbba04563a8fce2ecc89324f6929cf60cbaaf6565d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.qrscannerorb.png"
+    },
+    {
+      "id": "com.exlon360.quickqr",
+      "name": "悬浮球 · 二维码生成 · QuickQR",
+      "version": "1.1.0-zh1",
+      "author": "exlon360 · 007over汉化",
+      "description": "Quickqr tweak for 08 效率与手势 on iOS 27. / Твик Quickqr для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Quickqr 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quickqr-1.1.0-zh1.json?v=98746579",
+      "sha256": "9874657915c2cb96a7ec227bda7ad7e86825c64d67148d78ed17df26436c4e69",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.quickqr.png"
     },
     {
       "id": "com.exlon360.brightnesssunorb",
       "name": "悬浮球 · 亮度太阳 · BrightnessSunOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Brightnesssunorb tweak for 08 效率与手势 on iOS 27. / Твик Brightnesssunorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Brightnesssunorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.brightnesssunorb-1.0.0-zh1.json?v=351e4439",
-      "sha256": "351e44393734ae1d085a8ba68c1a14b70bac84d0de9773395b6f6cf321086f98",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.brightnesssunorb-1.1.0-zh1.json?v=076ebdca",
+      "sha256": "076ebdcaee2ccda29a0ce9bc9e8e9c4df1d2867c5fb17afc44e33298792e45be",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.brightnesssunorb.png"
+    },
+    {
+      "id": "com.exlon360.lowpowerquickorb",
+      "name": "悬浮球 · 低电量模式开关 · LowPowerQuickOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Lowpowerquickorb tweak for 08 效率与手势 on iOS 27. / Твик Lowpowerquickorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Lowpowerquickorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.lowpowerquickorb-1.0.0-zh1.json?v=23386ba0",
+      "sha256": "23386ba0cdc9e659235312a1f0be7a2cde1be10249eb0c2f3ade1f0427a81a72",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.lowpowerquickorb.png"
+    },
+    {
+      "id": "com.exlon360.pixelpetorb",
+      "name": "悬浮球 · 像素宠物月园 · PixelPetOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Pixelpetorb tweak for 11 趣味娱乐 on iOS 27. / Твик Pixelpetorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pixelpetorb 插件。",
+      "section": "11 趣味娱乐",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pixelpetorb-1.0.0-zh1.json?v=c2fdccc6",
+      "sha256": "c2fdccc6b49e190d10ba5550424a8c8c096b7ccf870efd5abee1148784a2f7ea",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pixelpetorb.png"
+    },
+    {
+      "id": "com.exlon360.flashlightcolororb",
+      "name": "悬浮球 · 全屏彩色补光 · FlashlightColorOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Flashlightcolororb tweak for 10 外观动画 on iOS 27. / Твик Flashlightcolororb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Flashlightcolororb 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.flashlightcolororb-1.0.0-zh1.json?v=68f0694c",
+      "sha256": "68f0694c08a2cbb2f7ad79822bdac8395039983f5a108879e095164f6c2c504b",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.flashlightcolororb.png"
+    },
+    {
+      "id": "com.exlon360.splitbilltiporb",
+      "name": "悬浮球 · 分账小费计算 · SplitBillTipOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Splitbilltiporb tweak for 09 系统工具 on iOS 27. / Твик Splitbilltiporb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Splitbilltiporb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.splitbilltiporb-1.0.0-zh1.json?v=c0fea41f",
+      "sha256": "c0fea41fc20cd8df5ed9fe3e1e17e391f615670b2970c7ad5889df5a0bca64ed",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.splitbilltiporb.png"
+    },
+    {
+      "id": "com.exlon360.mirrorcheckorb",
+      "name": "悬浮球 · 前置镜头小镜子 · MirrorCheckOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Mirrorcheckorb tweak for 09 系统工具 on iOS 27. / Твик Mirrorcheckorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Mirrorcheckorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.mirrorcheckorb-1.0.0-zh1.json?v=72cee5ea",
+      "sha256": "72cee5eafa8f0e9caf75ae845ca815925a509d12ee48f4278026d89bfb6b9687",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.mirrorcheckorb.png"
     },
     {
       "id": "com.exlon360.clipboardvaultorb",
       "name": "悬浮球 · 剪贴板保险箱 · ClipboardVaultOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Clipboardvaultorb tweak for 08 效率与手势 on iOS 27. / Твик Clipboardvaultorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Clipboardvaultorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.clipboardvaultorb-1.0.0-zh1.json?v=a834a6de",
-      "sha256": "a834a6deda7d0f3030a06ab22166b2f53d0e6a8be4ed20ecfc9ba4cb5b7df6ae",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.clipboardvaultorb-1.1.0-zh1.json?v=b105f4ba",
+      "sha256": "b105f4bae3231f8440be72d38493e55a5266d213f2a2c0c896aa22c2d77c4af2",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.clipboardvaultorb.png"
+    },
+    {
+      "id": "com.exlon360.textsizezoomorb",
+      "name": "悬浮球 · 动态字体预览 · TextSizeZoomOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Textsizezoomorb tweak for 09 系统工具 on iOS 27. / Твик Textsizezoomorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Textsizezoomorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.textsizezoomorb-1.0.0-zh1.json?v=12e34460",
+      "sha256": "12e3446086fde9557c5c167ed9b13cfee0895beb8744f9d6439b320a2326600d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.textsizezoomorb.png"
+    },
+    {
+      "id": "com.exlon360.dndtoggleorb",
+      "name": "悬浮球 · 勿扰模式开关 · DNDToggleOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Dndtoggleorb tweak for 08 效率与手势 on iOS 27. / Твик Dndtoggleorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Dndtoggleorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.dndtoggleorb-1.0.0-zh1.json?v=7245ce92",
+      "sha256": "7245ce92cc35d2e71a259aa38983206c85e04881f379cda5839025356ac30bb2",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.dndtoggleorb.png"
     },
     {
       "id": "com.exlon360.unitcurrencyorb",
       "name": "悬浮球 · 单位货币换算 · UnitCurrencyOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Unitcurrencyorb tweak for 08 效率与手势 on iOS 27. / Твик Unitcurrencyorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Unitcurrencyorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.unitcurrencyorb-1.0.0-zh1.json?v=4c239c02",
-      "sha256": "4c239c028929c3884ad350f9047dc478ee810f445213ae9304c02774752b6535",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.unitcurrencyorb-1.1.0-zh1.json?v=819203dc",
+      "sha256": "819203dc536efa748f0559517e8d11cbbabf28510d3bc084fd366eb0a5345747",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.unitcurrencyorb.png"
     },
     {
       "id": "com.exlon360.quickswitchorb",
       "name": "悬浮球 · 双应用快切 · QuickSwitchOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Quickswitchorb tweak for 08 效率与手势 on iOS 27. / Твик Quickswitchorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Quickswitchorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quickswitchorb-1.0.0-zh1.json?v=a222a94a",
-      "sha256": "a222a94a729a3a6d14b09265f2a95afc029ccf922866ba2e2188350c0b9eea0f",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quickswitchorb-1.1.0-zh1.json?v=e37e8c28",
+      "sha256": "e37e8c28558a88ff12104da35306b799a0d5a1a3c88cd3cbf5ffef11f61aaca8",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.quickswitchorb.png"
+    },
+    {
+      "id": "com.exlon360.pianokeysorb",
+      "name": "悬浮球 · 口袋钢琴 · PianoKeysOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Pianokeysorb tweak for 11 趣味娱乐 on iOS 27. / Твик Pianokeysorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pianokeysorb 插件。",
+      "section": "11 趣味娱乐",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pianokeysorb-1.0.0-zh1.json?v=d4b3051a",
+      "sha256": "d4b3051a68549f2ab037261467c4c788cd9fea61b018eaed210133eb3f706c2b",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pianokeysorb.png"
+    },
+    {
+      "id": "com.exlon360.guitartunerorb",
+      "name": "悬浮球 · 吉他调音音叉 · GuitarTunerOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Guitartunerorb tweak for 09 系统工具 on iOS 27. / Твик Guitartunerorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Guitartunerorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.guitartunerorb-1.0.0-zh1.json?v=8a569ab9",
+      "sha256": "8a569ab909e7402803f6f7c6da4c05ef4c45f78f3eaadf13db1e580953e28cba",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.guitartunerorb.png"
+    },
+    {
+      "id": "com.exlon360.breathingpacerorb",
+      "name": "悬浮球 · 呼吸节奏引导 · BreathingPacerOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Breathingpacerorb tweak for 11 趣味娱乐 on iOS 27. / Твик Breathingpacerorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Breathingpacerorb 插件。",
+      "section": "11 趣味娱乐",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.breathingpacerorb-1.0.0-zh1.json?v=f0d861aa",
+      "sha256": "f0d861aa1ef09bfd4a0fd90225d469f65841a4ad0991bd7b5a803c7869e45839",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.breathingpacerorb.png"
     },
     {
       "id": "com.exlon360.pomodorowaterorb",
       "name": "悬浮球 · 喝水提醒 · PomodoroWaterOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Pomodorowaterorb tweak for 08 效率与手势 on iOS 27. / Твик Pomodorowaterorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pomodorowaterorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pomodorowaterorb-1.0.0-zh1.json?v=3d3f0520",
-      "sha256": "3d3f05203c3a2718bc6ac691c88dbe391cf58567725eeba9ec3f1497aeef1191",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pomodorowaterorb-1.1.0-zh1.json?v=57b7d244",
+      "sha256": "57b7d2449bb57564ae41162e1afc0a5dee5c1096a7eef142afc283657606d6a0",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pomodorowaterorb.png"
+    },
+    {
+      "id": "com.exlon360.dimmercurtainorb",
+      "name": "悬浮球 · 夜间调光帘 · DimmerCurtainOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Dimmercurtainorb tweak for 10 外观动画 on iOS 27. / Твик Dimmercurtainorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Dimmercurtainorb 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.dimmercurtainorb-1.0.0-zh1.json?v=298c39a6",
+      "sha256": "298c39a663034f111d89e9e32cb85f5d820f641f1cb05dfe55d75ffc899ad2b0",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.dimmercurtainorb.png"
+    },
+    {
+      "id": "com.exlon360.respringsafeorb",
+      "name": "悬浮球 · 安全重启与安全模式 · RespringSafeOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Respringsafeorb tweak for 09 系统工具 on iOS 27. / Твик Respringsafeorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Respringsafeorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.respringsafeorb-1.0.0-zh1.json?v=fe6972df",
+      "sha256": "fe6972df1322211175ee35c694650fc3613687435d248cecc464d1f8b9b0c149",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.respringsafeorb.png"
     },
     {
       "id": "com.exlon360.livefpsmeterorb",
       "name": "悬浮球 · 实时帧率 · LiveFPSMeterOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Livefpsmeterorb tweak for 08 效率与手势 on iOS 27. / Твик Livefpsmeterorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Livefpsmeterorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.livefpsmeterorb-1.0.0-zh1.json?v=277e3b48",
-      "sha256": "277e3b48602d1eca23e5fd52b8631e60427ff7a4fae2335c03bd2211aebdf7d0",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.livefpsmeterorb-1.1.0-zh1.json?v=6e6b066e",
+      "sha256": "6e6b066e0781d047eee8169043f4f76418964f9f629aa9f743fbdfac16c59cbe",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.livefpsmeterorb.png"
+    },
+    {
+      "id": "com.exlon360.passwordgenorb",
+      "name": "悬浮球 · 密码/PIN 生成器 · PasswordGenOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Passwordgenorb tweak for 07 隐私与隐藏 on iOS 27. / Твик Passwordgenorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Passwordgenorb 插件。",
+      "section": "07 隐私与隐藏",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.passwordgenorb-1.0.0-zh1.json?v=c603456c",
+      "sha256": "c603456c3110cc2dc2137218f873311127a4618aa6879113d5a91bc73353cbac",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.passwordgenorb.png"
     },
     {
       "id": "com.exlon360.colorswatchesorb",
       "name": "悬浮球 · 屏幕取色 · ColorSwatchesOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Colorswatchesorb tweak for 08 效率与手势 on iOS 27. / Твик Colorswatchesorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Colorswatchesorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.colorswatchesorb-1.0.0-zh1.json?v=1c5f20d6",
-      "sha256": "1c5f20d61c26f2cd1cd19311d8642246390cda2c565857420fce4e6d658878b1",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.colorswatchesorb-1.1.0-zh1.json?v=689067ac",
+      "sha256": "689067ac7ebf7754302547b7fb146c494a67064beea904e6ab8a2de92f701fed",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.colorswatchesorb.png"
+    },
+    {
+      "id": "com.exlon360.screenawaketoggle",
+      "name": "悬浮球 · 屏幕常亮 · ScreenAwakeToggle",
+      "version": "1.1.0-zh1",
+      "author": "exlon360 · 007over汉化",
+      "description": "Screenawaketoggle tweak for 09 系统工具 on iOS 27. / Твик Screenawaketoggle для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Screenawaketoggle 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.screenawaketoggle-1.1.0-zh1.json?v=ada9a110",
+      "sha256": "ada9a110b188e714dad136f931677e6084cc791dfb2b46d20f95e11c09be01e6",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.screenawaketoggle.png"
+    },
+    {
+      "id": "com.exlon360.screenruler",
+      "name": "悬浮球 · 屏幕标尺 · ScreenRuler",
+      "version": "1.1.0-zh1",
+      "author": "exlon360 · 007over汉化",
+      "description": "Screenruler tweak for 09 系统工具 on iOS 27. / Твик Screenruler для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Screenruler 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.screenruler-1.1.0-zh1.json?v=d90679c0",
+      "sha256": "d90679c090668bc4e89fda4471119b4c5fae3f328b61747e22986548fc6c8281",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.screenruler.png"
     },
     {
       "id": "com.exlon360.applauncherwheelorb",
       "name": "悬浮球 · 应用启动轮盘 · AppLauncherWheelOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Applauncherwheelorb tweak for 08 效率与手势 on iOS 27. / Твик Applauncherwheelorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Applauncherwheelorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.applauncherwheelorb-1.0.0-zh1.json?v=f316871f",
-      "sha256": "f316871fd0db9609c2a2c364f503285da99efd158ffaff548a088b6ffc5fe138",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.applauncherwheelorb-1.1.0-zh1.json?v=2f1a1272",
+      "sha256": "2f1a1272707bfd30b4693a628c6e1a3a6a01a7c87ee0e229c262e1afd4d78000",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.applauncherwheelorb.png"
+    },
+    {
+      "id": "com.exlon360.apptimerlimitorb",
+      "name": "悬浮球 · 应用限时休息 · AppTimerLimitOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Apptimerlimitorb tweak for 08 效率与手势 on iOS 27. / Твик Apptimerlimitorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Apptimerlimitorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.apptimerlimitorb-1.0.0-zh1.json?v=de6c2e1f",
+      "sha256": "de6c2e1fbf6ebab5b8b170ce97bb0897239d1b5a8e19e56c12975de1eff23021",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.apptimerlimitorb.png"
     },
     {
       "id": "com.exlon360.screenrecordorb",
       "name": "悬浮球 · 录屏 · ScreenRecordOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Screenrecordorb tweak for 08 效率与手势 on iOS 27. / Твик Screenrecordorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Screenrecordorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.screenrecordorb-1.0.0-zh1.json?v=a9140c07",
-      "sha256": "a9140c07a931c81eab1ca4277819552eb7ef2b3c888a518f7e64010d84f26709",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.screenrecordorb-1.1.0-zh1.json?v=1904b660",
+      "sha256": "1904b6604fed6392bdce284320832c22d89e98da39687fb1c1ebcc67daf380cb",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.screenrecordorb.png"
+    },
+    {
+      "id": "com.exlon360.silentcameraorb",
+      "name": "悬浮球 · 快捷拍照 · SilentCameraOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Silentcameraorb tweak for 08 效率与手势 on iOS 27. / Твик Silentcameraorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Silentcameraorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.silentcameraorb-1.0.0-zh1.json?v=53f2a8c0",
+      "sha256": "53f2a8c056917b5a531417997a44661c7d1834590571958f90b87ead24df54c6",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.silentcameraorb.png"
+    },
+    {
+      "id": "com.exlon360.alarmquickorb",
+      "name": "悬浮球 · 快速小睡闹钟 · AlarmQuickOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Alarmquickorb tweak for 08 效率与手势 on iOS 27. / Твик Alarmquickorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Alarmquickorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.alarmquickorb-1.0.0-zh1.json?v=cd614639",
+      "sha256": "cd614639b2fb01829851d15cd736eb6a97663eb3f17d60f0e521cc5ce8eff5fb",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.alarmquickorb.png"
+    },
+    {
+      "id": "com.exlon360.quicksearchorb",
+      "name": "悬浮球 · 快速搜索 · QuickSearchOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Quicksearchorb tweak for 08 效率与手势 on iOS 27. / Твик Quicksearchorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Quicksearchorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quicksearchorb-1.0.0-zh1.json?v=7d28c5ab",
+      "sha256": "7d28c5ab63f62b700595deeeff6d7e5d13579d69801a600d1d89efebd56ff371",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.quicksearchorb.png"
+    },
+    {
+      "id": "com.exlon360.stickynoteorb",
+      "name": "悬浮球 · 悬浮便签 · StickyNoteOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Stickynoteorb tweak for 08 效率与手势 on iOS 27. / Твик Stickynoteorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Stickynoteorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.stickynoteorb-1.0.0-zh1.json?v=b69ca765",
+      "sha256": "b69ca7650862d6129cbabc316029c29bd45b698444d8f4a3f4faf38dbd14ec3a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.stickynoteorb.png"
+    },
+    {
+      "id": "com.exlon360.exlonorbhub",
+      "name": "悬浮球 · 悬浮球总枢纽 · ExlonOrbHub",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Exlonorbhub tweak for 09 系统工具 on iOS 27. / Твик Exlonorbhub для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Exlonorbhub 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.exlonorbhub-1.0.0-zh1.json?v=820a2723",
+      "sha256": "820a27231c9a84325c7cd3c241f72b2eb18d565d307f77845a2b22aacee6cc94",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.exlonorbhub.png"
     },
     {
       "id": "com.exlon360.screenshotcroporb",
       "name": "悬浮球 · 截图裁剪 · ScreenshotCropOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Screenshotcroporb tweak for 08 效率与手势 on iOS 27. / Твик Screenshotcroporb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Screenshotcroporb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.screenshotcroporb-1.0.0-zh1.json?v=12236b75",
-      "sha256": "12236b75e666f35910e5bbbe83beba85ff7958f363f2f324492637eb89536a01",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.screenshotcroporb-1.1.0-zh1.json?v=2c0a401c",
+      "sha256": "2c0a401c6171cfeaddaf433ff42144916a16721c86511deec5d2470b3f1eb088",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.screenshotcroporb.png"
     },
     {
       "id": "com.exlon360.torchbeamorb",
       "name": "悬浮球 · 手电筒光束 · TorchBeamOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Torchbeamorb tweak for 08 效率与手势 on iOS 27. / Твик Torchbeamorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Torchbeamorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.torchbeamorb-1.0.0-zh1.json?v=4099ff0a",
-      "sha256": "4099ff0adef69e8cb6e368f01400944c188581335b6c6e55729f67ecc59a0a0c",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.torchbeamorb-1.1.0-zh1.json?v=216387b0",
+      "sha256": "216387b0b2391b63ea77c0bc9491bf751f20bbf36d695ba0f804075176b92300",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.torchbeamorb.png"
+    },
+    {
+      "id": "com.exlon360.quickmorseflash",
+      "name": "悬浮球 · 手电筒摩斯闪光 · QuickMorseFlash",
+      "version": "1.1.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Quickmorseflash tweak for 09 系统工具 on iOS 27. / Твик Quickmorseflash для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Quickmorseflash 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quickmorseflash-1.1.0-zh1.json?v=96b4e4ff",
+      "sha256": "96b4e4ff0c3b9fe6df1256c290eed152fd7c851645c3c0dcc61182ba6cab66c1",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.quickmorseflash.png"
+    },
+    {
+      "id": "com.exlon360.compasslevelorb",
+      "name": "悬浮球 · 指南针与水平仪 · CompassLevelOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Compasslevelorb tweak for 09 系统工具 on iOS 27. / Твик Compasslevelorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Compasslevelorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.compasslevelorb-1.0.0-zh1.json?v=dd1637f6",
+      "sha256": "dd1637f6c87181d735d58ff1c6a018083a78ca4ad7e1f0989a7e1e0a38dd7535",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.compasslevelorb.png"
     },
     {
       "id": "com.exlon360.magnifierloupeorb",
       "name": "悬浮球 · 放大镜 · MagnifierLoupeOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Magnifierloupeorb tweak for 08 效率与手势 on iOS 27. / Твик Magnifierloupeorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Magnifierloupeorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.magnifierloupeorb-1.0.0-zh1.json?v=42fedb82",
-      "sha256": "42fedb829a19d81c70a5d934d28d7077d0353f5c224a1fa7d0047918383f4cbf",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.magnifierloupeorb-1.1.0-zh1.json?v=14e9442f",
+      "sha256": "14e9442fb1c59b3a4d622b38b633e841a09640f231d8c36c8c811bc3c0a911cd",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.magnifierloupeorb.png"
+    },
+    {
+      "id": "com.exlon360.orientationlockorb",
+      "name": "悬浮球 · 旋转锁定开关 · OrientationLockOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Orientationlockorb tweak for 08 效率与手势 on iOS 27. / Твик Orientationlockorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Orientationlockorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.orientationlockorb-1.0.0-zh1.json?v=ce6d0569",
+      "sha256": "ce6d0569922ba65059e55be807a1f1e3da6c37b9033bf8ce93f7d5e33d47a09d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.orientationlockorb.png"
+    },
+    {
+      "id": "com.exlon360.sunmoonphaseorb",
+      "name": "悬浮球 · 日月相位摄影助手 · SunMoonPhaseOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Sunmoonphaseorb tweak for 09 系统工具 on iOS 27. / Твик Sunmoonphaseorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sunmoonphaseorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.sunmoonphaseorb-1.0.0-zh1.json?v=06f23dda",
+      "sha256": "06f23ddac272949f81a50bf4a6e235287ca5c8ada3e2219842c72c0821b5e647",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.sunmoonphaseorb.png"
+    },
+    {
+      "id": "com.exlon360.datediffcalcorb",
+      "name": "悬浮球 · 日期差与倒计时 · DateDiffCalcOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Datediffcalcorb tweak for 09 系统工具 on iOS 27. / Твик Datediffcalcorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Datediffcalcorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.datediffcalcorb-1.0.0-zh1.json?v=38c8bf21",
+      "sha256": "38c8bf212025d0bceb4cf911077c0c97e80d9ccd41971aa0b76ff8d13d36057a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.datediffcalcorb.png"
+    },
+    {
+      "id": "com.exlon360.regextesterorb",
+      "name": "悬浮球 · 正则与 JSON 工具 · RegexTesterOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Regextesterorb tweak for 09 系统工具 on iOS 27. / Твик Regextesterorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Regextesterorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.regextesterorb-1.0.0-zh1.json?v=d4cf0daf",
+      "sha256": "d4cf0daf3c9a2c4c027b07611f9218892de1b9162308a55fd31ccddaad957730",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.regextesterorb.png"
+    },
+    {
+      "id": "com.exlon360.stepcounterorb",
+      "name": "悬浮球 · 步数估算计 · StepCounterOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Stepcounterorb tweak for 09 系统工具 on iOS 27. / Твик Stepcounterorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Stepcounterorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.stepcounterorb-1.0.0-zh1.json?v=cdf51d83",
+      "sha256": "cdf51d83c045ff0c8ffba85b6c2b23be8014ca5bb4fabc51e846b90d2d15ae6c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.stepcounterorb.png"
+    },
+    {
+      "id": "com.exlon360.pomodorostreakorb",
+      "name": "悬浮球 · 每日习惯连签 · PomodoroStreakOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Pomodorostreakorb tweak for 08 效率与手势 on iOS 27. / Твик Pomodorostreakorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pomodorostreakorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pomodorostreakorb-1.0.0-zh1.json?v=7397c8d3",
+      "sha256": "7397c8d35c83dcf0ba73c09ab211b62d0059329a335e32d89bca7433fce7a0a1",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pomodorostreakorb.png"
+    },
+    {
+      "id": "com.exlon360.darkmodefliporb",
+      "name": "悬浮球 · 深浅外观切换 · DarkModeFlipOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Darkmodefliporb tweak for 08 效率与手势 on iOS 27. / Твик Darkmodefliporb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Darkmodefliporb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.darkmodefliporb-1.0.0-zh1.json?v=33302de9",
+      "sha256": "33302de9631e5116e65178747f1756d2f4df0a1cf83745f1c3929334644ea40c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.darkmodefliporb.png"
+    },
+    {
+      "id": "com.exlon360.grayscalereadorb",
+      "name": "悬浮球 · 灰度阅读层 · GrayscaleReadOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Grayscalereadorb tweak for 10 外观动画 on iOS 27. / Твик Grayscalereadorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Grayscalereadorb 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.grayscalereadorb-1.0.0-zh1.json?v=5d181eda",
+      "sha256": "5d181edafe9d2332903b100d70a7311ff26c8c1d04ed83deb6ea29da528b34fe",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.grayscalereadorb.png"
+    },
+    {
+      "id": "com.exlon360.tapcounter",
+      "name": "悬浮球 · 点击计数器 · TapCounter",
+      "version": "1.1.0-zh1",
+      "author": "exlon360 · 007over汉化",
+      "description": "Tapcounter tweak for 08 效率与手势 on iOS 27. / Твик Tapcounter для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Tapcounter 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.tapcounter-1.1.0-zh1.json?v=51ba7c86",
+      "sha256": "51ba7c867479184bd14244745e453534c3b771f5ad2c30554e49e73d8f247539",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.tapcounter.png"
+    },
+    {
+      "id": "com.exlon360.caloriemacroorb",
+      "name": "悬浮球 · 热量蛋白饮水记录 · CalorieMacroOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Caloriemacroorb tweak for 08 效率与手势 on iOS 27. / Твик Caloriemacroorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Caloriemacroorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.caloriemacroorb-1.0.0-zh1.json?v=a8aeaf9b",
+      "sha256": "a8aeaf9b4347bac19bce5155acc4ce31876739c039ec78cd652cadc7233cfef5",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.caloriemacroorb.png"
     },
     {
       "id": "com.exlon360.batterydrainorb",
       "name": "悬浮球 · 电量消耗 · BatteryDrainOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Batterydrainorb tweak for 08 效率与手势 on iOS 27. / Твик Batterydrainorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Batterydrainorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.batterydrainorb-1.0.0-zh1.json?v=0357811f",
-      "sha256": "0357811fba3b9a0aa9ea13aed3dcabcbc2c7a0c2efb72c5ee0de11a50913a7bb",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.batterydrainorb-1.1.0-zh1.json?v=944f726e",
+      "sha256": "944f726e009c43c844737a02e57038cb1a13f853942cda460bac67ccf7e0ab24",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.batterydrainorb.png"
     },
     {
       "id": "com.exlon360.pomodorofocusorb",
       "name": "悬浮球 · 番茄专注 · PomodoroFocusOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Pomodorofocusorb tweak for 08 效率与手势 on iOS 27. / Твик Pomodorofocusorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pomodorofocusorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pomodorofocusorb-1.0.0-zh1.json?v=8bc62687",
-      "sha256": "8bc62687fdc5495734a39260776c343cde0e253586f78dffc61247301836ef5b",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pomodorofocusorb-1.1.0-zh1.json?v=2e8c6202",
+      "sha256": "2e8c6202e9485e642eb6cbe8a21c997aa0029ec31621313f62525ed7797c6d95",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pomodorofocusorb.png"
+    },
+    {
+      "id": "com.exlon360.whitenoiseorb",
+      "name": "悬浮球 · 白噪音助眠 · WhiteNoiseOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Whitenoiseorb tweak for 11 趣味娱乐 on iOS 27. / Твик Whitenoiseorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Whitenoiseorb 插件。",
+      "section": "11 趣味娱乐",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.whitenoiseorb-1.0.0-zh1.json?v=1b7f4f1e",
+      "sha256": "1b7f4f1effee50bc165a6976d5c8a2df463df167a7f8d777adb86f482c74de56",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.whitenoiseorb.png"
+    },
+    {
+      "id": "com.exlon360.magic8ballorb",
+      "name": "悬浮球 · 神奇八号球 · Magic8BallOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Magic8Ballorb tweak for 11 趣味娱乐 on iOS 27. / Твик Magic8Ballorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Magic8Ballorb 插件。",
+      "section": "11 趣味娱乐",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.magic8ballorb-1.0.0-zh1.json?v=79caaaf9",
+      "sha256": "79caaaf9659be02c39961003192697bf877c06ee631a3897981a8bb448db9b1a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.magic8ballorb.png"
     },
     {
       "id": "com.exlon360.netspeedgaugeorb",
       "name": "悬浮球 · 网速仪表 · NetSpeedGaugeOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Netspeedgaugeorb tweak for 08 效率与手势 on iOS 27. / Твик Netspeedgaugeorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Netspeedgaugeorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.netspeedgaugeorb-1.0.0-zh1.json?v=00972c98",
-      "sha256": "00972c98f808aa8c077d6d263a05521a6dc992994c742e1a56e20c4a2fd53657",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.netspeedgaugeorb-1.1.0-zh1.json?v=75d46bb6",
+      "sha256": "75d46bb6ecea2e49efecd55d66b2f8355017b1990582069d9be17c61c55088f3",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.netspeedgaugeorb.png"
     },
     {
       "id": "com.exlon360.translatebubbleorb",
       "name": "悬浮球 · 翻译气泡 · TranslateBubbleOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Translatebubbleorb tweak for 08 效率与手势 on iOS 27. / Твик Translatebubbleorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Translatebubbleorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.translatebubbleorb-1.0.0-zh1.json?v=2a582e50",
-      "sha256": "2a582e5035030a18b9b568bcb24ad0a0a1f03f284698528be89250ae8808bb70",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.translatebubbleorb-1.1.0-zh1.json?v=00e34fc8",
+      "sha256": "00e34fc8a2bb45c39f8b33a4c92dd8698746fb62cad62576042bd1fc0ba91a8b",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.translatebubbleorb.png"
+    },
+    {
+      "id": "com.exlon360.stockcryptotickorb",
+      "name": "悬浮球 · 股票加密货币行情 · StockCryptoTickOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Stockcryptotickorb tweak for 09 系统工具 on iOS 27. / Твик Stockcryptotickorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Stockcryptotickorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.stockcryptotickorb-1.0.0-zh1.json?v=a6f50d54",
+      "sha256": "a6f50d54cd0812c8ea6f946151027e6c76e3c4123c68bc0c3454a958d6ded663",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.stockcryptotickorb.png"
     },
     {
       "id": "com.exlon360.scrollpilotorb",
       "name": "悬浮球 · 自动滚动 · ScrollPilotOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Scrollpilotorb tweak for 08 效率与手势 on iOS 27. / Твик Scrollpilotorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Scrollpilotorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.scrollpilotorb-1.0.0-zh1.json?v=e431f58c",
-      "sha256": "e431f58c789a65af102126db621671b5fb5c4eaefc5608a48f011b2386f3c915",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.scrollpilotorb-1.1.0-zh1.json?v=df95499a",
+      "sha256": "df95499a502d77653669315985a3abb0ba339163466db3d89443e70f5f61d015",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.scrollpilotorb.png"
     },
     {
       "id": "com.exlon360.autoclickerorb",
       "name": "悬浮球 · 自动连点 · AutoClickerOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Autoclickerorb tweak for 08 效率与手势 on iOS 27. / Твик Autoclickerorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Autoclickerorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.autoclickerorb-1.0.0-zh1.json?v=14d2b6df",
-      "sha256": "14d2b6df1a93bb8255a242311383a775bfc823bd5e35bb0c7f2dbf44272dd9e1",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.autoclickerorb-1.1.0-zh1.json?v=8662c5d9",
+      "sha256": "8662c5d9074ff2e14c0d344cf5d82e25ac2390ca1901271a140328d015386efe",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.autoclickerorb.png"
     },
     {
       "id": "com.exlon360.metronomepulseorb",
       "name": "悬浮球 · 节拍器 · MetronomePulseOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Metronomepulseorb tweak for 08 效率与手势 on iOS 27. / Твик Metronomepulseorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Metronomepulseorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.metronomepulseorb-1.0.0-zh1.json?v=1f5ef74b",
-      "sha256": "1f5ef74b541631151dc781aad83dedab7a5d3b76fb4da4782cfa89b8ff58d0cc",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.metronomepulseorb-1.1.0-zh1.json?v=957aa53a",
+      "sha256": "957aa53a8c83bd850424dd5b3b6d50d2d47433d7df66825f2a1606e934e35d87",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.metronomepulseorb.png"
+    },
+    {
+      "id": "com.exlon360.bluetoothbatteryorb",
+      "name": "悬浮球 · 蓝牙配件电量 · BluetoothBatteryOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Bluetoothbatteryorb tweak for 09 系统工具 on iOS 27. / Твик Bluetoothbatteryorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Bluetoothbatteryorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.bluetoothbatteryorb-1.0.0-zh1.json?v=c45079b1",
+      "sha256": "c45079b1216eac85a48e6eac7d46a8fa3def510193b3e970c4d508cd9b4591b7",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.bluetoothbatteryorb.png"
+    },
+    {
+      "id": "com.exlon360.emojipickerorb",
+      "name": "悬浮球 · 表情符号面板 · EmojiPickerOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Emojipickerorb tweak for 08 效率与手势 on iOS 27. / Твик Emojipickerorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Emojipickerorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.emojipickerorb-1.0.0-zh1.json?v=2b1a1af2",
+      "sha256": "2b1a1af2b6d5a292d5dd0cd79b9edb3811a403a64a5c3a18082ba3aad45fea34",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.emojipickerorb.png"
+    },
+    {
+      "id": "com.exlon360.stresssquishorb",
+      "name": "悬浮球 · 解压果冻球 · StressSquishOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Stresssquishorb tweak for 11 趣味娱乐 on iOS 27. / Твик Stresssquishorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Stresssquishorb 插件。",
+      "section": "11 趣味娱乐",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.stresssquishorb-1.0.0-zh1.json?v=9485cfee",
+      "sha256": "9485cfee1d5a0dbfc9d9baad25e9c69eea781af1ab517698d450517e4956905a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.stresssquishorb.png"
+    },
+    {
+      "id": "com.exlon360.touchvisualizerorb",
+      "name": "悬浮球 · 触摸光圈演示 · TouchVisualizerOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Touchvisualizerorb tweak for 09 系统工具 on iOS 27. / Твик Touchvisualizerorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Touchvisualizerorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.touchvisualizerorb-1.0.0-zh1.json?v=f50b4804",
+      "sha256": "f50b48047c30494ed8fca595f42ffd3a21d2ebf26e0f1ce0bdbec9af4e0ab6a5",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.touchvisualizerorb.png"
     },
     {
       "id": "com.exlon360.voicenotetaporb",
       "name": "悬浮球 · 语音备忘 · VoiceNoteTapOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Voicenotetaporb tweak for 08 效率与手势 on iOS 27. / Твик Voicenotetaporb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Voicenotetaporb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.voicenotetaporb-1.0.0-zh1.json?v=11392b44",
-      "sha256": "11392b447fdbdee95f5538614e3bc0a544278a5b913517138754633a162f01e3",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.voicenotetaporb-1.1.0-zh1.json?v=3e1e09bb",
+      "sha256": "3e1e09bb568f365d9d5d32ddb3319773a5af7139e9d0b72b9d2395f83196a4bc",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.voicenotetaporb.png"
+    },
+    {
+      "id": "com.exlon360.uptimemonitororb",
+      "name": "悬浮球 · 运行时间与系统健康 · UptimeMonitorOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Uptimemonitororb tweak for 09 系统工具 on iOS 27. / Твик Uptimemonitororb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Uptimemonitororb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.uptimemonitororb-1.0.0-zh1.json?v=fd3ae656",
+      "sha256": "fd3ae656970da40e938c3a16f923b52d3f1582373ca1a455ed88292ca18ea32a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.uptimemonitororb.png"
+    },
+    {
+      "id": "com.exlon360.minipongorb",
+      "name": "悬浮球 · 迷你乒乓 · MiniPongOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Minipongorb tweak for 11 趣味娱乐 on iOS 27. / Твик Minipongorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Minipongorb 插件。",
+      "section": "11 趣味娱乐",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.minipongorb-1.0.0-zh1.json?v=41da9daa",
+      "sha256": "41da9daa388a19a4830e94f1f1f1267423acdf36a2f8b69a7542f451f08cbbf2",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.minipongorb.png"
+    },
+    {
+      "id": "com.exlon360.minipaintorb",
+      "name": "悬浮球 · 迷你画板 · MiniPaintOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Minipaintorb tweak for 11 趣味娱乐 on iOS 27. / Твик Minipaintorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Minipaintorb 插件。",
+      "section": "11 趣味娱乐",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.minipaintorb-1.0.0-zh1.json?v=cb0f6156",
+      "sha256": "cb0f615688aaa4ec3fb332eae8af133688ec3ed48b844cafb5314057c50fcbe4",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.minipaintorb.png"
+    },
+    {
+      "id": "com.exlon360.urlshortencleanorb",
+      "name": "悬浮球 · 链接去追踪与展开 · URLShortenCleanOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Urlshortencleanorb tweak for 09 系统工具 on iOS 27. / Твик Urlshortencleanorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Urlshortencleanorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.urlshortencleanorb-1.0.0-zh1.json?v=5a50b4f1",
+      "sha256": "5a50b4f171e4807529acce615b0c9f5aec20ce4df720701703ae66c66dbf567c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.urlshortencleanorb.png"
     },
     {
       "id": "com.exlon360.locksleeporb",
       "name": "悬浮球 · 锁屏重启 · LockSleepOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Locksleeporb tweak for 08 效率与手势 on iOS 27. / Твик Locksleeporb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Locksleeporb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.locksleeporb-1.0.0-zh1.json?v=bdc4e658",
-      "sha256": "bdc4e658d3315a034f3bad863414512d97be040bc14135bd8c809ce1aa26909d",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.locksleeporb-1.1.0-zh1.json?v=45c1163e",
+      "sha256": "45c1163eb33f2cdd1aecbc3501c63f4ec66561a3dbfd381354ff22daf2010235",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.locksleeporb.png"
     },
     {
       "id": "com.exlon360.volumewheelorb",
       "name": "悬浮球 · 音量轮盘 · VolumeWheelOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Volumewheelorb tweak for 08 效率与手势 on iOS 27. / Твик Volumewheelorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Volumewheelorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.volumewheelorb-1.0.0-zh1.json?v=a3052c91",
-      "sha256": "a3052c911afc432636ce8b59a49eb8ae5ded1fd6f3d05b10c6d57e1bfc39da86",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.volumewheelorb-1.1.0-zh1.json?v=3d929573",
+      "sha256": "3d929573efb9e30e60f4fd7a5326195527a44bf2d7f0b823bf918f1054ccc513",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.volumewheelorb.png"
     },
     {
       "id": "com.exlon360.dicecoinrngorb",
       "name": "悬浮球 · 骰子硬币随机 · DiceCoinRNGOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Dicecoinrngorb tweak for 08 效率与手势 on iOS 27. / Твик Dicecoinrngorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Dicecoinrngorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.dicecoinrngorb-1.0.0-zh1.json?v=a5118203",
-      "sha256": "a511820397560d8346dbeecd8740f8bc9381bc1af9c6d7d5003be7d9682c69ca",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.dicecoinrngorb-1.1.0-zh1.json?v=63c3a579",
+      "sha256": "63c3a579cc30ccb7285fd72de01129b0e1a748073e488b37b3e33ef41b895ab0",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.dicecoinrngorb.png"
+    },
+    {
+      "id": "com.exlon360.decibelmeterorb",
+      "name": "悬浮球 · 麦克风分贝计 · DecibelMeterOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Decibelmeterorb tweak for 09 系统工具 on iOS 27. / Твик Decibelmeterorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Decibelmeterorb 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.decibelmeterorb-1.0.0-zh1.json?v=2565e5a0",
+      "sha256": "2565e5a0671e3426d6eabac6835b9e612f35628233b83b88c98617e61b8476c2",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.decibelmeterorb.png"
     },
     {
       "id": "com.exlon360.mediavinylorb",
       "name": "悬浮球 · 黑胶唱片 · MediaVinylOrb",
-      "version": "1.0.0-zh1",
+      "version": "1.1.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Mediavinylorb tweak for 08 效率与手势 on iOS 27. / Твик Mediavinylorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Mediavinylorb 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.mediavinylorb-1.0.0-zh1.json?v=3629feb6",
-      "sha256": "3629feb6453ac334c7be2081f78a402051d28734e4a065a85189a245c9e13ba7",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.mediavinylorb-1.1.0-zh1.json?v=e37a9cf6",
+      "sha256": "e37a9cf64ec152dccf6f50f72e2c28bc98ef624f1c7d240cee3f266b8532980c",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.mediavinylorb.png"
     },
     {
@@ -11442,6 +12524,18 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.ajie.shotisland.png"
     },
     {
+      "id": "local.pinframe.ios",
+      "name": "截图钉住 · PinFrame",
+      "version": "0.6.3-plove1",
+      "author": "silentcloud · plove 汉化整合",
+      "description": "Ios tweak for 08 效率与手势 on iOS 27. / Твик Ios для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Ios 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.pinframe.ios-0.6.3-plove1.json?v=7eb9c2ec",
+      "sha256": "7eb9c2ec31f902d54cf4bfabd2721c812ba6bcb7d5dd2ce53ceccf4281507e7d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.pinframe.ios.png",
+      "only": "bar"
+    },
+    {
       "id": "com.yourname.myfirsttweak",
       "name": "截屏检测绕过 · Capture Spoof",
       "version": "1.5-zh1",
@@ -11473,17 +12567,6 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quickflashlighttimer-1.0.0-zh1.json?v=794af8ca",
       "sha256": "794af8ca6afbda5960bd44a4da2b32743497a263bb692a9baaa08cb77a0d38d1",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.quickflashlighttimer.png"
-    },
-    {
-      "id": "com.exlon360.quickmorseflash",
-      "name": "手电筒摩斯闪光 · QuickMorseFlash",
-      "version": "1.0.0-zh1",
-      "author": "Exlon360 · 007over汉化",
-      "description": "Quickmorseflash tweak for 09 系统工具 on iOS 27. / Твик Quickmorseflash для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Quickmorseflash 插件。",
-      "section": "09 系统工具",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quickmorseflash-1.0.0-zh1.json?v=955f62d8",
-      "sha256": "955f62d85b7f3d7f96758d91204eb5a2dd1df4e7c49e75ce32b1c1c6258ba161",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.quickmorseflash.png"
     },
     {
       "id": "dev.licht.noface",
@@ -12363,6 +13446,66 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.jbjfnb666.ersatz.png"
     },
     {
+      "id": "com.exlon360.textcasemenu",
+      "name": "文本编辑 · 大小写转换菜单 · TextCaseMenu",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Textcasemenu tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Textcasemenu для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Textcasemenu 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.textcasemenu-1.0.0-zh1.json?v=68010961",
+      "sha256": "68010961dfe90e0119ae9c1e23b2cd7e3103f5e6b008def84ed393eab32b5840",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.textcasemenu.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.clipboardwordstats",
+      "name": "文本编辑 · 字数统计 · ClipboardWordStats",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Clipboardwordstats tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Clipboardwordstats для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Clipboardwordstats 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.clipboardwordstats-1.0.0-zh1.json?v=60cae376",
+      "sha256": "60cae376f66cf2cbf8efb5295faff5a8d56f381f419327a03c34186341e9523f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.clipboardwordstats.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.insertdatemenu",
+      "name": "文本编辑 · 插入日期时间 · InsertDateMenu",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Insertdatemenu tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Insertdatemenu для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Insertdatemenu 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.insertdatemenu-1.0.0-zh1.json?v=cce97d8a",
+      "sha256": "cce97d8a52ec5e19fc32e069692ce3622b6f3495045541c2b361028f40115779",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.insertdatemenu.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.pasteasplaintext",
+      "name": "文本编辑 · 粘贴纯文本 · PasteAsPlainText",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Pasteasplaintext tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Pasteasplaintext для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pasteasplaintext 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pasteasplaintext-1.0.0-zh1.json?v=21c61c73",
+      "sha256": "21c61c738e45581348bfae8523c0bb94fc315f70dd725e8d9ca5648789a6e597",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pasteasplaintext.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.selectionhighlighter",
+      "name": "文本编辑 · 选词同文高亮 · SelectionHighlighter",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Selectionhighlighter tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Selectionhighlighter для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Selectionhighlighter 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.selectionhighlighter-1.0.0-zh1.json?v=df806e19",
+      "sha256": "df806e19c205bad02fc71cde22392b5d72c01e3e09a0a8184f4ac708be0a4d2d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.selectionhighlighter.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
       "id": "com.mingzi.jinsb.wb-menu",
       "name": "文本菜单精简",
       "version": "1.0",
@@ -12462,6 +13605,18 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.custom.sunshadow.png"
     },
     {
+      "id": "com.exlon360.calendartodayjump",
+      "name": "日历增强 · 双指回今天 · CalendarTodayJump",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Calendartodayjump tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Calendartodayjump для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Calendartodayjump 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.calendartodayjump-1.0.0-zh1.json?v=ed138a94",
+      "sha256": "ed138a9401f90ad1af2c8a715cdef738e73c996392df1bb05668b6b3d79c096c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.calendartodayjump.png",
+      "app": "com.apple.mobilecal"
+    },
+    {
       "id": "com.exlon360.calendarweeknumbers",
       "name": "日历增强 · 周数 · CalendarWeekNumbers",
       "version": "1.0.0-zh1",
@@ -12471,6 +13626,30 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.calendarweeknumbers-1.0.0-zh1.json?v=e5fb050d",
       "sha256": "e5fb050d0b3087337adc4762f56ee0c41717d42a8a50f3a4d7bf06f225001ebe",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.calendarweeknumbers.png",
+      "app": "com.apple.mobilecal"
+    },
+    {
+      "id": "com.exlon360.calendarweekendtint",
+      "name": "日历增强 · 周末列染色 · CalendarWeekendTint",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Calendarweekendtint tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Calendarweekendtint для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Calendarweekendtint 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.calendarweekendtint-1.0.0-zh1.json?v=973a4ed2",
+      "sha256": "973a4ed2ff6c1b6d4c7453bcc2d31ef01cfb56512640e32afdcdb0fcdb7a5ab3",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.calendarweekendtint.png",
+      "app": "com.apple.mobilecal"
+    },
+    {
+      "id": "com.exlon360.calendarmonthheatmap",
+      "name": "日历增强 · 月视图忙碌热力带 · CalendarMonthHeatmap",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Calendarmonthheatmap tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Calendarmonthheatmap для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Calendarmonthheatmap 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.calendarmonthheatmap-1.0.0-zh1.json?v=5f021513",
+      "sha256": "5f021513653ec03ad7482889d2865a9f3acc5a9f396da2e5eaa4d01b50b18b39",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.calendarmonthheatmap.png",
       "app": "com.apple.mobilecal"
     },
     {
@@ -12485,6 +13664,18 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.user.aim.png"
     },
     {
+      "id": "com.exlon360.clocknextalarm",
+      "name": "时钟增强 · 下个闹钟倒计时 · ClockNextAlarm",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Clocknextalarm tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Clocknextalarm для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Clocknextalarm 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.clocknextalarm-1.0.0-zh1.json?v=59371c49",
+      "sha256": "59371c4907c2a8e474a195d84f9cb4d5ef20537e2d3c9b1e352fac9473dfe7f8",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.clocknextalarm.png",
+      "app": "com.apple.mobiletimer"
+    },
+    {
       "id": "com.exlon360.clockbigdigits",
       "name": "时钟增强 · 床头大数字 · ClockBigDigits",
       "version": "1.0.0-zh1",
@@ -12494,6 +13685,30 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.clockbigdigits-1.0.0-zh1.json?v=c61adf89",
       "sha256": "c61adf89de95d37b209a35e37d73559a10578d7672d6769d58615a443dfedbdf",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.clockbigdigits.png",
+      "app": "com.apple.mobiletimer"
+    },
+    {
+      "id": "com.exlon360.clockstopwatchlaps",
+      "name": "时钟增强 · 秒表圈速对比 · ClockStopwatchLaps",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Clockstopwatchlaps tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Clockstopwatchlaps для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Clockstopwatchlaps 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.clockstopwatchlaps-1.0.0-zh1.json?v=a300138e",
+      "sha256": "a300138eccb9c38c916e44cbddf48702bfa5d6e74dbc9b0c53adc1470e722d68",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.clockstopwatchlaps.png",
+      "app": "com.apple.mobiletimer"
+    },
+    {
+      "id": "com.exlon360.clockfaceseconds",
+      "name": "时钟增强 · 表盘秒针 · ClockFaceSeconds",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Clockfaceseconds tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Clockfaceseconds для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Clockfaceseconds 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.clockfaceseconds-1.0.0-zh1.json?v=535650af",
+      "sha256": "535650af1e585b30f6efd57abc0a7ccae2c1bb49195d2a2b7efabd3ef167f67b",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.clockfaceseconds.png",
       "app": "com.apple.mobiletimer"
     },
     {
@@ -12635,12 +13850,12 @@
     {
       "id": "com.ting.snip",
       "name": "框选截图 · 区域长截图翻译 · Screen Snip",
-      "version": "0.6.15-zh1",
+      "version": "0.7.3-zh1",
       "author": "ting · 007over汉化",
       "description": "Snip tweak for 08 效率与手势 on iOS 27. / Твик Snip для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Snip 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.ting.snip-0.6.15-zh1.json?v=2de1f905",
-      "sha256": "2de1f905e218c62b17275ae52bbfb2f70c30953fbfa4f8edbeed77b92ae60182",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.ting.snip-0.7.3-zh1.json?v=86c11b05",
+      "sha256": "86c11b05fb51534044b45a55f2f7ff9ee37bff091863beb5dae02ecb2d299ebc",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.ting.snip.png"
     },
     {
@@ -13044,12 +14259,12 @@
     {
       "id": "com.hu.glasswindow",
       "name": "液态玻璃小窗 · GlassWindow",
-      "version": "0.5.0",
+      "version": "1.0.0",
       "author": "Hu · plove 汉化整合",
       "description": "Glasswindow tweak for 04 程序坞与多任务 on iOS 27. / Твик Glasswindow для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Glasswindow 插件。",
       "section": "04 程序坞与多任务",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.hu.glasswindow-0.5.0.json?v=d008d3c8",
-      "sha256": "d008d3c83ea72f606e8ec5787122e09ceed5c24c5adfd55475b74a767c5ed2fb",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.hu.glasswindow-1.0.0.json?v=df15a623",
+      "sha256": "df15a623afd0f5bc49166b8d0829d006d47e48434ac555528de48e8936a87df3",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.hu.glasswindow.png",
       "only": "bar"
     },
@@ -13495,6 +14710,28 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.yaryk007.dynamicpeninsula.png"
     },
     {
+      "id": "com.exlon360.floatingislandnotifs",
+      "name": "灵动岛 · 通知胶囊横幅 · FloatingIslandNotifs",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Floatingislandnotifs tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Floatingislandnotifs для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Floatingislandnotifs 插件。",
+      "section": "01 状态栏与灵动岛",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.floatingislandnotifs-1.0.0-zh1.json?v=773e756c",
+      "sha256": "773e756c5972723d699b4f7510bcdb24ba9f9fda5e977fc0dc3bae684cbf6ac3",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.floatingislandnotifs.png"
+    },
+    {
+      "id": "com.exlon360.dynamicpillmusic",
+      "name": "灵动岛 · 音乐胶囊 · DynamicPillMusic",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Dynamicpillmusic tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Dynamicpillmusic для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Dynamicpillmusic 插件。",
+      "section": "01 状态栏与灵动岛",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.dynamicpillmusic-1.0.0-zh1.json?v=23820b28",
+      "sha256": "23820b282f5ad00491c9c9c6739bede5a9c6f451c7f4ebf44969624329ce5492",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.dynamicpillmusic.png"
+    },
+    {
       "id": "com.amania.islandoffset",
       "name": "灵动岛偏移 · IslandOffset",
       "version": "1.0-zh1",
@@ -13731,12 +14968,12 @@
     {
       "id": "my.source.islandlyrics",
       "name": "灵动岛歌词 · Island Lyrics",
-      "version": "0.123.0",
+      "version": "0.124.0",
       "author": "QQ127",
       "description": "Islandlyrics tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Islandlyrics для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Islandlyrics 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/my.source.islandlyrics-0.123.0.json?v=727439ed",
-      "sha256": "727439edaaf2f908eb5dcf249ae919d2fc7835c0bba838b36f3423266ae084d5",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/my.source.islandlyrics-0.124.0.json?v=5e8803ec",
+      "sha256": "5e8803ece010e6dc5a630d9300fef8b1d0e6461b810f4aea8c6a1ba523a20939",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/my.source.islandlyrics.png"
     },
     {
@@ -13953,17 +15190,6 @@
       "only": "bar"
     },
     {
-      "id": "com.exlon360.tapcounter",
-      "name": "点击计数器 · TapCounter",
-      "version": "1.0.0-zh1",
-      "author": "exlon360 · 007over汉化",
-      "description": "Tapcounter tweak for 08 效率与手势 on iOS 27. / Твик Tapcounter для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Tapcounter 插件。",
-      "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.tapcounter-1.0.0-zh1.json?v=958c89ec",
-      "sha256": "958c89ec0923c4b4aa4a78d7c77a4ecd5ba6688e57bcda54f9deb192d5db3907",
-      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.tapcounter.png"
-    },
-    {
       "id": "com.diditweaks.confettitap",
       "name": "点按五彩纸屑 · ConfettiTap",
       "version": "1.0-zh1",
@@ -14042,6 +15268,54 @@
       "only": "bar"
     },
     {
+      "id": "com.exlon360.photosruleofthirds",
+      "name": "照片增强 · 三分构图线 · PhotosRuleOfThirds",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Photosruleofthirds tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Photosruleofthirds для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Photosruleofthirds 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.photosruleofthirds-1.0.0-zh1.json?v=98cb0c26",
+      "sha256": "98cb0c26041e00c72c2a1fa572fcc13d3b51d2bfc75be320b3860409777b5665",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.photosruleofthirds.png",
+      "app": "com.apple.mobileslideshow"
+    },
+    {
+      "id": "com.exlon360.photospixelsize",
+      "name": "照片增强 · 像素尺寸读数 · PhotosPixelSize",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Photospixelsize tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Photospixelsize для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Photospixelsize 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.photospixelsize-1.0.0-zh1.json?v=59704a60",
+      "sha256": "59704a606d9483e779b8c73225ae2bb2f8ca71dc8a1d3252a1d27130ea73c522",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.photospixelsize.png",
+      "app": "com.apple.mobileslideshow"
+    },
+    {
+      "id": "com.exlon360.photoscompareframe",
+      "name": "照片增强 · 双图对比框 · PhotosCompareFrame",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Photoscompareframe tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Photoscompareframe для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Photoscompareframe 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.photoscompareframe-1.0.0-zh1.json?v=23280b54",
+      "sha256": "23280b54a7cc48621883518fb096d82c8d2ef09a365b4b8c75f97cafe73a0171",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.photoscompareframe.png",
+      "app": "com.apple.mobileslideshow"
+    },
+    {
+      "id": "com.exlon360.photoshistogram",
+      "name": "照片增强 · 直方图 · PhotosHistogram",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Photoshistogram tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Photoshistogram для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Photoshistogram 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.photoshistogram-1.0.0-zh1.json?v=a2d56dfd",
+      "sha256": "a2d56dfd2f935a0af66c93224c9f494447999eee0a08804c25796d0e031ca2b6",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.photoshistogram.png",
+      "app": "com.apple.mobileslideshow"
+    },
+    {
       "id": "com.exlon360.photosvault",
       "name": "照片增强 · 相簿遮盖 · PhotosVault",
       "version": "1.0.0-zh1",
@@ -14051,6 +15325,30 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.photosvault-1.0.0-zh1.json?v=c0a9a93b",
       "sha256": "c0a9a93b62889b6b0748bd8ce7c287dea654e57c36f8674663adb2b7efc83c68",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.photosvault.png",
+      "app": "com.apple.mobileslideshow"
+    },
+    {
+      "id": "com.exlon360.photosfilmstripzoom",
+      "name": "照片增强 · 胶片条放大镜 · PhotosFilmStripZoom",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Photosfilmstripzoom tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Photosfilmstripzoom для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Photosfilmstripzoom 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.photosfilmstripzoom-1.0.0-zh1.json?v=2c9ab34e",
+      "sha256": "2c9ab34e72e3768aca45fe4b2e332b21b4109297b8ad269d73cc10a6a395905d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.photosfilmstripzoom.png",
+      "app": "com.apple.mobileslideshow"
+    },
+    {
+      "id": "com.exlon360.photoscolorblindproof",
+      "name": "照片增强 · 色觉模拟预览 · PhotosColorBlindProof",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Photoscolorblindproof tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Photoscolorblindproof для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Photoscolorblindproof 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.photoscolorblindproof-1.0.0-zh1.json?v=5a9dd2d9",
+      "sha256": "5a9dd2d939c9df8c562fb2ea1aae3e7c5679fa522915d1c2a3eb19d299d921f0",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.photoscolorblindproof.png",
       "app": "com.apple.mobileslideshow"
     },
     {
@@ -14089,6 +15387,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/dev.nezumi.podshud.png"
     },
     {
+      "id": "local.statusbar.ltelabel",
+      "name": "状态栏 LTE 标识 · LTE Label",
+      "version": "0.2.0-plove1",
+      "author": "JackieZ123430 · plove 汉化整合",
+      "description": "Ltelabel tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Ltelabel для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Ltelabel 插件。",
+      "section": "01 状态栏与灵动岛",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.statusbar.ltelabel-0.2.0-plove1.json?v=ad6b4acd",
+      "sha256": "ad6b4acd99f05c3fa1eaf7619a01a55965c4ece4205d496248f682b3ecc403b4",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.statusbar.ltelabel.png"
+    },
+    {
       "id": "com.apext.vpndisplay",
       "name": "状态栏 VPN 名称 · VPN Display",
       "version": "0.4.2-zh1",
@@ -14098,6 +15407,28 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.apext.vpndisplay-0.4.2-zh1.json?v=65405344",
       "sha256": "65405344f8422c79b0414a94635b0a50fe54bb2c4b4c3f8a20413c032a193cf7",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.apext.vpndisplay.png"
+    },
+    {
+      "id": "com.exlon360.thermalstatusdot",
+      "name": "状态栏 · 温度状态点 · ThermalStatusDot",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Thermalstatusdot tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Thermalstatusdot для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Thermalstatusdot 插件。",
+      "section": "01 状态栏与灵动岛",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.thermalstatusdot-1.0.0-zh1.json?v=b302760e",
+      "sha256": "b302760e8006568bd31122904f7fa147e99941cc18b16496c52216a9db83c832",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.thermalstatusdot.png"
+    },
+    {
+      "id": "com.exlon360.cyberhudcompass",
+      "name": "状态栏 · 赛博 HUD 指南针带 · CyberHUDCompass",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Cyberhudcompass tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Cyberhudcompass для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Cyberhudcompass 插件。",
+      "section": "01 状态栏与灵动岛",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.cyberhudcompass-1.0.0-zh1.json?v=2d9a349f",
+      "sha256": "2d9a349f980d4706b1e4ee82da2c534ba20679741857b2ba233fd2e6a25a7d40",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.cyberhudcompass.png"
     },
     {
       "id": "com.custom.signalimages",
@@ -14147,12 +15478,12 @@
     {
       "id": "com.custom.sbsize",
       "name": "状态栏尺寸 · SBSize",
-      "version": "2.7-zh1",
+      "version": "2.9-zh1",
       "author": "H250604 · 007over汉化",
       "description": "Sbsize tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Sbsize для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sbsize 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.custom.sbsize-2.7-zh1.json?v=a832d52e",
-      "sha256": "a832d52e1975d2568851482341cccfaa3736c252b182cae6e36fe9db61538fa8",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.custom.sbsize-2.9-zh1.json?v=238da7b7",
+      "sha256": "238da7b70849f37c76d2eac6f92da0235b9d5ab69f7f80e91e243f9f941facc1",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.custom.sbsize.png"
     },
     {
@@ -14180,12 +15511,12 @@
     {
       "id": "com.muxi.jinsb.secondplus",
       "name": "状态栏时钟 · MUXI 日期农历网速",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "MUXI（基于 charlesqin7 的 2nd Plus / 007over 汉化修改）",
       "description": "Secondplus tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Secondplus для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Secondplus 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.muxi.jinsb.secondplus-1.0.3.json?v=b35b3098",
-      "sha256": "b35b3098b7fa079e2c445891a8269a793604f32bf9eb4e1e729ad5d6b9afd085",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.muxi.jinsb.secondplus-1.0.4.json?v=94522f36",
+      "sha256": "94522f3696e6d07d16a84506f38b11731f20fb7ee42b02e090864d23f9605128",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.muxi.jinsb.secondplus.png"
     },
     {
@@ -14291,12 +15622,12 @@
     {
       "id": "com.simplestatusbar.pixel",
       "name": "状态栏样式 · Pixel 极简 · SimpleStatusBar",
-      "version": "1.0.1-zh1",
+      "version": "1.0.2-zh1",
       "author": "SimpleStatusBar · 007over汉化",
       "description": "Pixel tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Pixel для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pixel 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.simplestatusbar.pixel-1.0.1-zh1.json?v=8d26593f",
-      "sha256": "8d26593f56c6c4f3ea03c5529cb8833f650ef277754f16b57b08ceff4ffe9d0a",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.simplestatusbar.pixel-1.0.2-zh1.json?v=be674773",
+      "sha256": "be6747730f3657f4c775e71ad49192b46d475d8c4eb7f6dab6ef8db69f22beab",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.simplestatusbar.pixel.png"
     },
     {
@@ -14347,12 +15678,12 @@
     {
       "id": "com.netzen.nethud",
       "name": "状态栏网速 · Net Zen",
-      "version": "1.1.5-zh1",
+      "version": "1.2.0-zh1",
       "author": "Arsh Nijjar · 007over汉化",
       "description": "Nethud tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Nethud для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Nethud 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.netzen.nethud-1.1.5-zh1.json?v=a27768b5",
-      "sha256": "a27768b5bd47f163390a23d0f0806dea50aed139a3ad1eb22fd14d9a2a56d662",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.netzen.nethud-1.2.0-zh1.json?v=9d4282f9",
+      "sha256": "9d4282f98e59fdd0c77addf125ea6f5721152c994ea581e924ad80d62592c86d",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.netzen.nethud.png"
     },
     {
@@ -14460,12 +15791,12 @@
     {
       "id": "local.statusnotifier",
       "name": "状态栏通知图标 · StatusNotifier",
-      "version": "1.1-zh1",
+      "version": "1.2.3-zh1",
       "author": "liquid-me · 007over汉化",
       "description": "Statusnotifier tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Statusnotifier для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Statusnotifier 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.statusnotifier-1.1-zh1.json?v=a2848611",
-      "sha256": "a2848611fb455989b5729b75d7b8286200a0a2a7ecd9d26467d5e61e0163f623",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.statusnotifier-1.2.3-zh1.json?v=73c46bad",
+      "sha256": "73c46badb310041fec9150311ea0c156071159d6711e5492c19e6b884b759beb",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.statusnotifier.png"
     },
     {
@@ -15088,6 +16419,39 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.xiemu.ipaddock.png"
     },
     {
+      "id": "com.exlon360.holographicdockborder",
+      "name": "程序坞 · 全息彩边 · HolographicDockBorder",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Holographicdockborder tweak for 04 程序坞与多任务 on iOS 27. / Твик Holographicdockborder для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Holographicdockborder 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.holographicdockborder-1.0.0-zh1.json?v=baa76c8d",
+      "sha256": "baa76c8d96ee9baf73216862899ff79576836c55f42be0b4d0654924e73f6e63",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.holographicdockborder.png"
+    },
+    {
+      "id": "com.exlon360.docklaunchhints",
+      "name": "程序坞 · 应用提示标签 · DockLaunchHints",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Docklaunchhints tweak for 04 程序坞与多任务 on iOS 27. / Твик Docklaunchhints для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Docklaunchhints 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.docklaunchhints-1.0.0-zh1.json?v=ae9492ef",
+      "sha256": "ae9492ef33cbc82d084de313ce43d47cea1bf93fad807dff5c62b8937a8447d1",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.docklaunchhints.png"
+    },
+    {
+      "id": "com.exlon360.fisheyedock",
+      "name": "程序坞 · 鱼眼放大 · FisheyeDock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Fisheyedock tweak for 04 程序坞与多任务 on iOS 27. / Твик Fisheyedock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Fisheyedock 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.fisheyedock-1.0.0-zh1.json?v=8d1035eb",
+      "sha256": "8d1035eb7d703347cb6695b0de565ab0bf4dcd3994fec040e24f81934da7efa6",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.fisheyedock.png"
+    },
+    {
       "id": "com.custom.dockglow",
       "name": "程序坞呼吸光晕 · DockGlow",
       "version": "1.0-zh1",
@@ -15658,12 +17022,12 @@
     {
       "id": "com.jinsb.meituan.shield",
       "name": "美团众包风控对抗 · 美团盾",
-      "version": "2.1.1-zh1",
+      "version": "2.2.1",
       "author": "@leaf5740",
       "description": "Shield tweak for 99 特殊 · 实验/损坏/慎用 on iOS 27. / Твик Shield для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Shield 插件。",
       "section": "99 特殊 · 实验/损坏/慎用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.jinsb.meituan.shield-2.1.1-zh1.json?v=33a773f5",
-      "sha256": "33a773f56462c06a57af091c00a17abefb9bb9be15de2902aec6ab00d9908a5d",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.jinsb.meituan.shield-2.2.1.json?v=ee500de8",
+      "sha256": "ee500de84294ccd947f5adfe4db875d440c775336bcb9e0c23cc6c73b074dbbf",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.jinsb.meituan.shield.png",
       "app": "com.meituan.banma.crowdsource"
     },
@@ -16104,14 +17468,50 @@
       "app": "com.apple.calculator"
     },
     {
+      "id": "com.exlon360.calculatorkeyreach",
+      "name": "计算器增强 · 单手按键垫 · CalculatorKeyReach",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Calculatorkeyreach tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Calculatorkeyreach для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Calculatorkeyreach 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.calculatorkeyreach-1.0.0-zh1.json?v=786dc526",
+      "sha256": "786dc526272856757b091fcdcb15048daf321924481a3c18be8d8f4ff47a63c6",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.calculatorkeyreach.png",
+      "app": "com.apple.calculator"
+    },
+    {
+      "id": "com.exlon360.calculatornumberwords",
+      "name": "计算器增强 · 数字读作英文 · CalculatorNumberWords",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Calculatornumberwords tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Calculatornumberwords для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Calculatornumberwords 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.calculatornumberwords-1.0.0-zh1.json?v=63ca9d85",
+      "sha256": "63ca9d85a84340da664c5ed2785f0be7cbdef3c046e8d1cbb4dd91f64f364647",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.calculatornumberwords.png",
+      "app": "com.apple.calculator"
+    },
+    {
+      "id": "com.exlon360.calculatorresultspeak",
+      "name": "计算器增强 · 朗读结果 · CalculatorResultSpeak",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Calculatorresultspeak tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Calculatorresultspeak для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Calculatorresultspeak 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.calculatorresultspeak-1.0.0-zh1.json?v=87c65068",
+      "sha256": "87c65068df9e3a7078875d82bfb79c915c96946f4eea430242030cd355cd59ea",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.calculatorresultspeak.png",
+      "app": "com.apple.calculator"
+    },
+    {
       "id": "com.exlon360.exlonmanager",
       "name": "设备管理 · 三指设备管理器 · ExlonManager",
-      "version": "1.4.0-zh1",
+      "version": "1.5.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Exlonmanager tweak for 09 系统工具 on iOS 27. / Твик Exlonmanager для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Exlonmanager 插件。",
       "section": "09 系统工具",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.exlonmanager-1.4.0-zh1.json?v=a6294404",
-      "sha256": "a629440419346773b4afa5e3f31f709bf9bd184761d2109dfc3992bcd823d54b",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.exlonmanager-1.5.0-zh1.json?v=45eac02e",
+      "sha256": "45eac02e6b858a62542c451333a9c89737d07cf7c99770a25837ba8c4d90846d",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.exlonmanager.png"
     },
     {
@@ -16127,6 +17527,42 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.houdini27.settingsx.png"
     },
     {
+      "id": "com.exlon360.settingssectionbookmarks",
+      "name": "设置增强 · 分区位置书签 · SettingsSectionBookmarks",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Settingssectionbookmarks tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Settingssectionbookmarks для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Settingssectionbookmarks 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.settingssectionbookmarks-1.0.0-zh1.json?v=2f70df2b",
+      "sha256": "2f70df2be031347475df2ee9e54cbe163958a311e17c50959219cbedd28b558e",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.settingssectionbookmarks.png",
+      "app": "com.apple.Preferences"
+    },
+    {
+      "id": "com.exlon360.settingspathcopy",
+      "name": "设置增强 · 复制设置路径 · SettingsPathCopy",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Settingspathcopy tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Settingspathcopy для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Settingspathcopy 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.settingspathcopy-1.0.0-zh1.json?v=2ad546c4",
+      "sha256": "2ad546c4a8bbdb8c22ca25000e4bc6321073bd3a665d69f19cc023060c290b53",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.settingspathcopy.png",
+      "app": "com.apple.Preferences"
+    },
+    {
+      "id": "com.exlon360.settingsalphabetindex",
+      "name": "设置增强 · 字母索引跳转 · SettingsAlphabetIndex",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Settingsalphabetindex tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Settingsalphabetindex для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Settingsalphabetindex 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.settingsalphabetindex-1.0.0-zh1.json?v=4360547e",
+      "sha256": "4360547ef4f249c8f23f088c45f62cd651ebda7a221c490efad103f2304a4551",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.settingsalphabetindex.png",
+      "app": "com.apple.Preferences"
+    },
+    {
       "id": "com.exlon360.trueblackmodals",
       "name": "设置增强 · 纯黑弹窗 · TrueBlackModals",
       "version": "1.0.0-zh1",
@@ -16136,6 +17572,18 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.trueblackmodals-1.0.0-zh1.json?v=6c51fc4c",
       "sha256": "6c51fc4c224ae629dff2e166561109f5ed73378dca7feda0ef5b50e7bac0ed32",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.trueblackmodals.png",
+      "app": "com.apple.Preferences"
+    },
+    {
+      "id": "com.exlon360.tableindexjump",
+      "name": "设置增强 · 表格分区索引 · TableIndexJump",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Tableindexjump tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Tableindexjump для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Tableindexjump 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.tableindexjump-1.0.0-zh1.json?v=449a807f",
+      "sha256": "449a807f7bee923a4b6d9ddfe4b7e97c19f1296b45da576296b2445cb5906089",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.tableindexjump.png",
       "app": "com.apple.Preferences"
     },
     {
@@ -16184,6 +17632,18 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/cn.glasser.jinsb-1.0.json?v=e75943df",
       "sha256": "e75943df592519413ee97510d1f41e585d944373302ecc88ad5e362d52e4f129",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/cn.glasser.jinsb.png"
+    },
+    {
+      "id": "com.tiebaclean.jinsb",
+      "name": "贴吧去广告 · TiebaClean",
+      "version": "1.0.0-plove1",
+      "author": "dearlikeme · plove 汉化整合",
+      "description": "Jinsb tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Jinsb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Jinsb 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiebaclean.jinsb-1.0.0-plove1.json?v=74c44ab1",
+      "sha256": "74c44ab1cd7391863f0b616dba7debd120ad9ffafcc28bba66d3d799cbd597ba",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiebaclean.jinsb.png",
+      "app": "com.baidu.tieba"
     },
     {
       "id": "com.libraryhome.tweak",
@@ -16353,6 +17813,50 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.ting.live2dpet.png"
     },
     {
+      "id": "com.exlon360.notificationgroupcount",
+      "name": "通知 · 分组计数片 · NotificationGroupCount",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Notificationgroupcount tweak for 02 锁屏与通知 on iOS 27. / Твик Notificationgroupcount для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Notificationgroupcount 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.notificationgroupcount-1.0.0-zh1.json?v=1af225e6",
+      "sha256": "1af225e6eee5727b9d1701cf3d24d5eda6d1d6a6862251ccb6035fece835bc3f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.notificationgroupcount.png"
+    },
+    {
+      "id": "com.exlon360.notificationfocusframe",
+      "name": "通知 · 聚焦框压暗邻居 · NotificationFocusFrame",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Notificationfocusframe tweak for 02 锁屏与通知 on iOS 27. / Твик Notificationfocusframe для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Notificationfocusframe 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.notificationfocusframe-1.0.0-zh1.json?v=8d63455e",
+      "sha256": "8d63455e8eec088c17e68cbe3f5804862f2cf3859d7293badb259d673c32613c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.notificationfocusframe.png"
+    },
+    {
+      "id": "com.exlon360.notificationagetags",
+      "name": "通知 · 通知年龄标签 · NotificationAgeTags",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Notificationagetags tweak for 02 锁屏与通知 on iOS 27. / Твик Notificationagetags для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Notificationagetags 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.notificationagetags-1.0.0-zh1.json?v=bc04e8ca",
+      "sha256": "bc04e8cabf568370898148f7076b699655de795df4f4b7980e48351f6b96be4f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.notificationagetags.png"
+    },
+    {
+      "id": "com.exlon360.notificationlineclamp",
+      "name": "通知 · 预览行数限制 · NotificationLineClamp",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Notificationlineclamp tweak for 02 锁屏与通知 on iOS 27. / Твик Notificationlineclamp для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Notificationlineclamp 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.notificationlineclamp-1.0.0-zh1.json?v=58e1182f",
+      "sha256": "58e1182f04399576e60342aec90fa36db6d59681da1fb46fb1b55ba89cefb13a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.notificationlineclamp.png"
+    },
+    {
       "id": "io.github.justaiden9.bloom",
       "name": "通知光晕花开 · Bloom",
       "version": "2.2.0-zh1",
@@ -16483,6 +17987,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.prismedgenotifs-1.0.0-zh1.json?v=3fd0206c",
       "sha256": "3fd0206c3d066da6284973bc19f7ae197cbd4a4d0dc18a32b98bb56b4c250194",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.prismedgenotifs.png"
+    },
+    {
+      "id": "com.exlon360.bannercountdown",
+      "name": "通知横幅 · 消失倒计时光条 · BannerCountdown",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Bannercountdown tweak for 02 锁屏与通知 on iOS 27. / Твик Bannercountdown для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Bannercountdown 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.bannercountdown-1.0.0-zh1.json?v=83cb811c",
+      "sha256": "83cb811c5237e466cbdeb43739dd7a7e275110890f6069ffc3e245cd4759cc70",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.bannercountdown.png"
     },
     {
       "id": "com.exlon360.glownotifbanners",
@@ -16673,6 +18188,116 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.rotationinhibitor-1.0-zh1.json?v=b23f689f",
       "sha256": "b23f689f08ffa69c18ca4df7dfa550f1fb77e308db13b9cfa26de7f5b5cb61fd",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.rotationinhibitor.png"
+    },
+    {
+      "id": "com.exlon360.lockcalendarstrip",
+      "name": "锁屏 · 七日日历条 · LockCalendarStrip",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Lockcalendarstrip tweak for 02 锁屏与通知 on iOS 27. / Твик Lockcalendarstrip для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Lockcalendarstrip 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.lockcalendarstrip-1.0.0-zh1.json?v=efd14b3b",
+      "sha256": "efd14b3b642af5dd4fc20533bc44a8b51d79ff5cc3558121293f85b0e7036e10",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.lockcalendarstrip.png"
+    },
+    {
+      "id": "com.exlon360.binarytimelock",
+      "name": "锁屏 · 二进制 LED 时钟 · BinaryTimeLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Binarytimelock tweak for 02 锁屏与通知 on iOS 27. / Твик Binarytimelock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Binarytimelock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.binarytimelock-1.0.0-zh1.json?v=5aab0f4d",
+      "sha256": "5aab0f4d9d306d9a1f9a9c6311b1a4c43827fdb1c75ad3b7d534e0847218659c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.binarytimelock.png"
+    },
+    {
+      "id": "com.exlon360.chargesessionclock",
+      "name": "锁屏 · 充电会话时钟 · ChargeSessionClock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Chargesessionclock tweak for 02 锁屏与通知 on iOS 27. / Твик Chargesessionclock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Chargesessionclock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.chargesessionclock-1.0.0-zh1.json?v=02dd3a09",
+      "sha256": "02dd3a099d666134b185810410e30790434e95a714de8a03e2fe5d02f7303298",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.chargesessionclock.png"
+    },
+    {
+      "id": "com.exlon360.chargingspeedestimate",
+      "name": "锁屏 · 充至目标估算 · ChargingSpeedEstimate",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Chargingspeedestimate tweak for 02 锁屏与通知 on iOS 27. / Твик Chargingspeedestimate для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Chargingspeedestimate 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.chargingspeedestimate-1.0.0-zh1.json?v=aa226fa6",
+      "sha256": "aa226fa6676ae7f225cadfcede69ca42de5974b5a1b01223d47d7df16a70efcc",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.chargingspeedestimate.png"
+    },
+    {
+      "id": "com.exlon360.quietchargewindow",
+      "name": "锁屏 · 安静充电时段 · QuietChargeWindow",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Quietchargewindow tweak for 02 锁屏与通知 on iOS 27. / Твик Quietchargewindow для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Quietchargewindow 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quietchargewindow-1.0.0-zh1.json?v=3c76050f",
+      "sha256": "3c76050fff9b874a92ae58285262c3334492ed03ca79d81e1ba570925c034e61",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.quietchargewindow.png"
+    },
+    {
+      "id": "com.exlon360.yearprogresslock",
+      "name": "锁屏 · 年度进度 · YearProgressLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Yearprogresslock tweak for 02 锁屏与通知 on iOS 27. / Твик Yearprogresslock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Yearprogresslock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.yearprogresslock-1.0.0-zh1.json?v=14994697",
+      "sha256": "1499469741427fb832c666c73a5629ce57ffbdaebb68cf7696a553d05fc00902",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.yearprogresslock.png"
+    },
+    {
+      "id": "com.exlon360.sunrisearclock",
+      "name": "锁屏 · 日出弧线时钟 · SunriseArcLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Sunrisearclock tweak for 02 锁屏与通知 on iOS 27. / Твик Sunrisearclock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sunrisearclock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.sunrisearclock-1.0.0-zh1.json?v=f6775afe",
+      "sha256": "f6775afe185875096ef4a2c5873d42a46345649588ba6de4b2dbb31d24f0b12e",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.sunrisearclock.png"
+    },
+    {
+      "id": "com.exlon360.lockdayplanner",
+      "name": "锁屏 · 日程时间轴 · LockDayPlanner",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Lockdayplanner tweak for 02 锁屏与通知 on iOS 27. / Твик Lockdayplanner для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Lockdayplanner 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.lockdayplanner-1.0.0-zh1.json?v=c4d8a9d9",
+      "sha256": "c4d8a9d908ab27052db4936097389f2795b03fde0edebdeead2f694aa3167b66",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.lockdayplanner.png"
+    },
+    {
+      "id": "com.exlon360.paperplaneunlock",
+      "name": "锁屏 · 纸飞机解锁动画 · PaperPlaneUnlock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Paperplaneunlock tweak for 02 锁屏与通知 on iOS 27. / Твик Paperplaneunlock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Paperplaneunlock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.paperplaneunlock-1.0.0-zh1.json?v=5656952e",
+      "sha256": "5656952ef8691a0aa258fef0c7cb14323bf587881a8ba93b33c84bb6335fbb44",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.paperplaneunlock.png"
+    },
+    {
+      "id": "com.exlon360.clockwordgrid",
+      "name": "锁屏 · 英文文字矩阵时钟 · ClockWordGrid",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Clockwordgrid tweak for 02 锁屏与通知 on iOS 27. / Твик Clockwordgrid для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Clockwordgrid 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.clockwordgrid-1.0.0-zh1.json?v=15929d40",
+      "sha256": "15929d4084ef06e1e7ad533e6ba3c47797ff8f627a91a79e9a07f2f7990a3ba7",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.clockwordgrid.png"
     },
     {
       "id": "com.yves.nextup3.spotify",
@@ -17084,6 +18709,28 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.trouplei.conurelocklyrics.png"
     },
     {
+      "id": "com.exlon360.cloudsealock",
+      "name": "锁屏特效 · 云海 · CloudSeaLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Cloudsealock tweak for 02 锁屏与通知 on iOS 27. / Твик Cloudsealock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Cloudsealock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.cloudsealock-1.0.0-zh1.json?v=357ba7fd",
+      "sha256": "357ba7fd501710c552e0eebdf310532d152b3cea366e731f2da755eb8951d0cc",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.cloudsealock.png"
+    },
+    {
+      "id": "com.exlon360.citywindowslock",
+      "name": "锁屏特效 · 城市窗光 · CityWindowsLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Citywindowslock tweak for 02 锁屏与通知 on iOS 27. / Твик Citywindowslock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Citywindowslock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.citywindowslock-1.0.0-zh1.json?v=cab0bcd1",
+      "sha256": "cab0bcd1cfc8811b06ace4fffac2d1f7bd6e3597e9438a8ab9e2db4fc18986d1",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.citywindowslock.png"
+    },
+    {
       "id": "com.exlon360.spookyfoglock",
       "name": "锁屏特效 · 幽雾弥漫 · SpookyFogLock",
       "version": "1.0.0-zh1",
@@ -17203,6 +18850,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.radarsweephud-1.0.0-zh1.json?v=f7db2334",
       "sha256": "f7db2334d5850e160f3133c55687f786cd18e5aa4d77679f3ef009de1572dcaf",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.radarsweephud.png"
+    },
+    {
+      "id": "com.exlon360.neonconstellationlock",
+      "name": "锁屏特效 · 霓虹星座 · NeonConstellationLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Neonconstellationlock tweak for 02 锁屏与通知 on iOS 27. / Твик Neonconstellationlock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Neonconstellationlock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.neonconstellationlock-1.0.0-zh1.json?v=1127704d",
+      "sha256": "1127704d3c6b4146b0ad266c9d4b10b83110079bf7fa5973e8fa547a0be48d4f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.neonconstellationlock.png"
     },
     {
       "id": "com.diditweaks.lockbattery",
@@ -17678,6 +19336,78 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.m1omoe.snowboard.jinsb.part9.png"
     },
     {
+      "id": "com.exlon360.keyboarddismissswipe",
+      "name": "键盘增强 · 下滑收键盘 · KeyboardDismissSwipe",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Keyboarddismissswipe tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Keyboarddismissswipe для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Keyboarddismissswipe 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.keyboarddismissswipe-1.0.0-zh1.json?v=659a6aa4",
+      "sha256": "659a6aa46337870044f7e3c9e87f271e705a38f1722880c80af86c3052de8cd8",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.keyboarddismissswipe.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.keyboardreachpad",
+      "name": "键盘增强 · 光标方向垫 · KeyboardReachPad",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Keyboardreachpad tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Keyboardreachpad для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Keyboardreachpad 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.keyboardreachpad-1.0.0-zh1.json?v=6bf7d971",
+      "sha256": "6bf7d97168f3a1f5448615159761cb7bdd16cc886933524a58bad4973d16a630",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.keyboardreachpad.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.keyboarddraftclock",
+      "name": "键盘增强 · 写作会话时钟 · KeyboardDraftClock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Keyboarddraftclock tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Keyboarddraftclock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Keyboarddraftclock 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.keyboarddraftclock-1.0.0-zh1.json?v=9be51ca2",
+      "sha256": "9be51ca20d5569310787dd571b014cd140e5129b2b149eb785d61aead9475f30",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.keyboarddraftclock.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.keyboardwordmeter",
+      "name": "键盘增强 · 实时字数计 · KeyboardWordMeter",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Keyboardwordmeter tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Keyboardwordmeter для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Keyboardwordmeter 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.keyboardwordmeter-1.0.0-zh1.json?v=f80b5eab",
+      "sha256": "f80b5eabaeeb80463f1537c4e966876ee558eaaf6f0f94ea5742c9d61bc09e7a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.keyboardwordmeter.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.keyboardbracketpair",
+      "name": "键盘增强 · 成对括号插入 · KeyboardBracketPair",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Keyboardbracketpair tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Keyboardbracketpair для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Keyboardbracketpair 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.keyboardbracketpair-1.0.0-zh1.json?v=a1bcf19d",
+      "sha256": "a1bcf19d960abf622de2958b7f39d88d44a3fb2652800f7c5048c3d2ab5d1a47",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.keyboardbracketpair.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.keyshortcutshelf",
+      "name": "键盘增强 · 符号快捷条 · KeyShortcutShelf",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Keyshortcutshelf tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Keyshortcutshelf для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Keyshortcutshelf 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.keyshortcutshelf-1.0.0-zh1.json?v=345b90af",
+      "sha256": "345b90afacef01a48ec976298942e302f126c88d5f76cc2f1501a00fe89edf1c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.keyshortcutshelf.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
       "id": "com.skylo.keyboard18",
       "name": "键盘外观 · iOS 18 键盘样式 · Keyboard18",
       "version": "0.1-zh1",
@@ -17725,12 +19455,12 @@
     {
       "id": "com.i0czf.bskeyboard",
       "name": "键盘工具栏 · BSKeyBoard",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "author": "i0czf（基于 BS）",
       "description": "Bskeyboard tweak for 08 效率与手势 on iOS 27. / Твик Bskeyboard для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Bskeyboard 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.i0czf.bskeyboard-1.0.0.json?v=96d3c4c1",
-      "sha256": "96d3c4c12ca19ff01dbd73b3f95f386cc0e6c9657a7ede6ad8ab97462d657879",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.i0czf.bskeyboard-1.0.2.json?v=03b597a7",
+      "sha256": "03b597a7e03652b1642dd57f9b561a42531301f4fc0719f957a15cfb77995c99",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.i0czf.bskeyboard.png"
     },
     {
@@ -17860,6 +19590,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.lowbrightness.png"
     },
     {
+      "id": "com.exlon360.switcherprivacyveil",
+      "name": "隐私 · 多任务预览遮盖 · SwitcherPrivacyVeil",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Switcherprivacyveil tweak for 07 隐私与隐藏 on iOS 27. / Твик Switcherprivacyveil для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Switcherprivacyveil 插件。",
+      "section": "07 隐私与隐藏",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.switcherprivacyveil-1.0.0-zh1.json?v=c19b5707",
+      "sha256": "c19b5707dfcb2594565d3699e4607f7c1f27f2f3110c469072a43076aa5c0ddd",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.switcherprivacyveil.png"
+    },
+    {
       "id": "io.github.flori201.whatsappohneagenten",
       "name": "隐藏 AI 按钮 · WhatsApp ohne Agenten",
       "version": "0.1.2-zh1",
@@ -17928,12 +19669,12 @@
     {
       "id": "com.afnas.badgehider.settings",
       "name": "隐藏/玻璃角标 · 仅隐藏设置角标版 · GlassBadge",
-      "version": "3.0-zh1",
+      "version": "3.1-zh1",
       "author": "Afnas · 007over汉化 · 木斯修改",
       "description": "Settings tweak for 03 主屏幕 on iOS 27. / Твик Settings для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Settings 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.afnas.badgehider.settings-3.0-zh1.json?v=d060bfea",
-      "sha256": "d060bfea10f57a802a36d72cf5829f1b122dc3fa7b9667a4584155304570bfd0",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.afnas.badgehider.settings-3.1-zh1.json?v=91976967",
+      "sha256": "91976967bbac1fbe5fa9c898a68c146f5feaba46927c7dc8525d5ad812ce2e55",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.afnas.badgehider.settings.png"
     },
     {
@@ -18213,6 +19954,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.yan.hidenewappdots.png"
     },
     {
+      "id": "com.lanan1010.hidebeta",
+      "name": "隐藏测试版黄点 · HideBeta",
+      "version": "1.0.0",
+      "author": "宝贝",
+      "description": "Hidebeta tweak for 03 主屏幕 on iOS 27. / Твик Hidebeta для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Hidebeta 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lanan1010.hidebeta-1.0.0.json?v=bf4efec6",
+      "sha256": "bf4efec602e36ac4585934dcd3e74ae7de3fc076024d1ff081ffd4d172efc604",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.lanan1010.hidebeta.png"
+    },
+    {
       "id": "com.diditweaks.noscrollindicators",
       "name": "隐藏滚动条 · NoScrollIndicators",
       "version": "1.0-zh1",
@@ -18301,6 +20053,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.nobanners-1.0-zh1.json?v=fa81caf9",
       "sha256": "fa81caf906e875bcc72a68dcbc21c8a8b42b9d0d03f45c014bf50866515dcdd1",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.nobanners.png"
+    },
+    {
+      "id": "com.lanan1010.hideccbar",
+      "name": "隐藏锁屏右上角横条 · HideCCBar",
+      "version": "1.0.0",
+      "author": "宝贝",
+      "description": "Hideccbar tweak for 02 锁屏与通知 on iOS 27. / Твик Hideccbar для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Hideccbar 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lanan1010.hideccbar-1.0.0.json?v=6605b8eb",
+      "sha256": "6605b8eb2c5b955589dd4c1265bfe805b0520ac687bb01aad7f8603a9684d64f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.lanan1010.hideccbar.png"
     },
     {
       "id": "com.diditweaks.nolockmedia",
@@ -18523,6 +20286,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.sidescroll.mitsuha-0.1.1-zh1.json?v=6ed0fbc0",
       "sha256": "6ed0fbc0bfab9e719ccc5bc4b05810073ff299e3d4b349c1153bd349603e58e3",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.sidescroll.mitsuha.png"
+    },
+    {
+      "id": "com.lin.musicedgeglow",
+      "name": "音乐边框跑马灯",
+      "version": "1.0",
+      "author": "lin",
+      "description": "Musicedgeglow tweak for 10 外观动画 on iOS 27. / Твик Musicedgeglow для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Musicedgeglow 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lin.musicedgeglow-1.0.json?v=e15da073",
+      "sha256": "e15da073118097f05d30d218c04dd9a58a5750e6fbff399ce2ed34a2df3f95da",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.lin.musicedgeglow.png"
     },
     {
       "id": "com.houdini27.volumex",
