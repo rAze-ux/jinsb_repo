@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "1125 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 11:30 UTC",
+  "description": "1126 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 11:45 UTC",
   "packages": [
     {
       "id": "com.alaaya.autoarabic",
@@ -39,13 +39,13 @@
     {
       "id": "com.alaaya.instaauto",
       "name": "InstaAuto",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "author": "Alaaaya",
       "description": "Instaauto tweak for Apps on iOS 27. / Твик Instaauto для приложений на iOS 27. / 适用于 iOS 27 应用的 Instaauto 插件。",
       "section": "Apps",
       "iconData": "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",
-      "file": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/packages/com.alaaya.instaauto-1.0.1.json",
-      "sha256": "5265c50a6c1b455c70c3cbce354daaa3ee5a44c1a2bd84f910af6f986e69195f"
+      "file": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/packages/com.alaaya.instaauto-1.0.3.json",
+      "sha256": "b8936f60bb5cc7815ebdcf1641fb1122255d9d1bd807806b46bc5809f3afceff"
     },
     {
       "id": "my.source.wechatswipeback",
@@ -4390,6 +4390,17 @@
       "file": "https://repo.ya-ebal.mom/jinsb/packages/local.classichomebar-0.1.json",
       "sha256": "17b34614e3f2fb61f5443a2f5e4f1c899598ce3309eb9840b8c0739048f3f7d6",
       "icon": "https://repo.ya-ebal.mom/jinsb/icons/local.classichomebar.png"
+    },
+    {
+      "id": "com.skylo.dynamicnotch",
+      "name": "Dynamic Notch",
+      "version": "0.1",
+      "author": "Skylo",
+      "description": "A Dynamic Island for iPhones with a notch. The notch grows to show your music, the volume, charging, the silent switch, Face ID, the flashlight, timers and connected headphones, in every app. / Твик для системы на iOS 27. / 适用于 iOS 27 系统的插件。",
+      "section": "System",
+      "file": "https://jinsb.mommy.wiki/packages/com.skylo.dynamicnotch-0.1.json",
+      "sha256": "e8574ba163a17304d0d06f27a26d4042a13b209d8711e1dba4ca098aa09f2291",
+      "icon": "https://jinsb.mommy.wiki/icons/com.skylo.dynamicnotch.png"
     },
     {
       "id": "com.jxyytf.edgeglow",
