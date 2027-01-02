@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "1336 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 12:45 UTC",
+  "description": "1337 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 13:01 UTC",
   "packages": [
     {
       "id": "com.alaaya.autoarabic",
@@ -2244,7 +2244,7 @@
       "description": "Android-style back gesture for iOS. Swipe in from either screen edge and the Material 3 Expressive cookie follows your finger; let go to go back. Long-press any app on the Home Screen and tap Inject Backdrop to add the gesture to that app through JinSB. / Твик для жестов на iOS 27. / 适用于 iOS 27 手势的插件。",
       "section": "Gestures",
       "file": "https://vityaig1.github.io/VityaRepo/repo/packages/com.vityaig1.backdrop-1.0.json",
-      "sha256": "1af039e4f67b08e6f2f1033f83373e61c96b005593acb1078fc27481ad7d648a",
+      "sha256": "6db5862dab642207505305a9281d478ab2b76dd1eb68edd9a96a47e8d2d3f95f",
       "icon": "https://vityaig1.github.io/VityaRepo/repo/icons/com.vityaig1.backdrop.png"
     },
     {
@@ -4434,12 +4434,12 @@
     {
       "id": "com.skylo.dynamicnotch",
       "name": "Dynamic Notch",
-      "version": "0.3",
+      "version": "0.4.1",
       "author": "Skylo",
       "description": "A Dynamic Island for iPhones with a notch. The notch grows to show your music, the volume, charging, the silent switch, Face ID, the flashlight, timers and connected headphones, in every app. / Твик для системы на iOS 27. / 适用于 iOS 27 系统的插件。",
       "section": "System",
-      "file": "https://jinsb.mommy.wiki/packages/com.skylo.dynamicnotch-0.3.json",
-      "sha256": "c08132da93fe9f274ea6f263daa862ebeea7bfa7509d7fefc7e4b8325773917c",
+      "file": "https://jinsb.mommy.wiki/packages/com.skylo.dynamicnotch-0.4.1.json",
+      "sha256": "f35b7f9cedbcc9901775d977773d184daec99aaab7f55aa1bdd16347ff0ffc49",
       "icon": "https://jinsb.mommy.wiki/icons/com.skylo.dynamicnotch.png"
     },
     {
@@ -4956,6 +4956,16 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.port.force120-1.0-zh1.json?v=1d821037",
       "sha256": "1d8210377e452056c909d7e1345bfdacbf223a22482d610cae7c0e6e49a100a5",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.port.force120.png"
+    },
+    {
+      "id": "com.8dcool.lumacharge",
+      "name": "AirPower充电动画(AirPower Animation)",
+      "version": "0.1.26",
+      "author": "8DCool",
+      "section": "Tweaks",
+      "description": "Lumacharge tweak for Tweaks on iOS 27. / Твик Lumacharge для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Lumacharge 插件。",
+      "file": "https://8dcool.github.io/jinsb/packages/com.8dcool.lumacharge-0.1.26.json",
+      "sha256": "2e7385a29c395263f40e3c6c418f721c56829a81f6f56bec0c981b72b8a36fa6"
     },
     {
       "id": "local.alpine.springboard.prototype",
