@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "513 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 08:00 UTC",
+  "description": "514 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 08:16 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -8596,6 +8596,17 @@
       "file": "https://jinsb.mommy.wiki/packages/com.skylo.keyboard18-0.1.json",
       "sha256": "f52bf9f9cfc0bcbf1a6270bb38be9e64589497ee148742273128c258e75c4f28",
       "icon": "https://jinsb.mommy.wiki/icons/com.skylo.keyboard18.png"
+    },
+    {
+      "id": "com.skylo.keyboard18.probe",
+      "name": "Keyboard18 Test",
+      "version": "0.1",
+      "author": "Skylo",
+      "description": "A test, not a finished tweak: starts one app with Liquid Glass switched off, to find out whether SpringBoard can pass settings to apps it opens. Gone after a respring. / Твик для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的插件。",
+      "section": "Keyboard",
+      "file": "https://jinsb.mommy.wiki/packages/com.skylo.keyboard18.probe-0.1.json",
+      "sha256": "c69fdc8363b0c406674d6270bc5c972d41cb46f05f74533feb694cb8dc78a1f9",
+      "icon": "https://jinsb.mommy.wiki/icons/com.skylo.keyboard18.probe.png"
     },
     {
       "id": "io.github.elixss.smoothenabler",
