@@ -4,9 +4,128 @@ build.py  -  Fetches all JINSB source repos and merges them into repo.json
 Run locally:   python build.py
 Run on CI:     python build.py  (GitHub Actions calls this automatically)
 """
-import json, urllib.request, os
+import json, urllib.request, os, re, time, hashlib, threading
+from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from datetime import datetime, timezone
+
+
+try:
+    from deep_translator import GoogleTranslator
+except ImportError:  # pip install deep-translator
+    GoogleTranslator = None
+    print("WARNING: deep-translator not installed, translation is disabled")
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+RAW_BASE = "https://raw.githubusercontent.com/rAze-ux/jinsb_repo/main"
+PKG_DIR = os.path.join(ROOT, "packages")                 # translated copies of tweak files
+CACHE_FILE = os.path.join(ROOT, "translations_cache.json")  # text -> translation
+PKG_CACHE_FILE = os.path.join(ROOT, "packages_cache.json")  # original sha256 -> translated sha256
+PREF_TEXT_KEYS = ("title", "label", "placeholder", "footer", "subtitle")  # never options/default!
+
+
+def _load(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+CACHE = _load(CACHE_FILE)
+PKG_CACHE = _load(PKG_CACHE_FILE)
+_tl = threading.local()  # per-thread count of failed translations
+
+
+def has_foreign(t):
+    """True if text has letters outside ASCII (Vietnamese, Chinese, Spanish accents...)."""
+    return any(c.isalpha() and ord(c) > 127 for c in (t or ""))
+
+
+def has_cjk(t):
+    return any("\u4e00" <= c <= "\u9fff" for c in (t or ""))
+
+
+def has_cyrillic(t):
+    return any("\u0400" <= c <= "\u04ff" for c in (t or ""))
+
+
+def tr(text, target):
+    """Translate text to `target` (en / ru / zh-CN). Cached. On failure returns the
+    original text, does NOT cache it, and counts the failure so the build retries later."""
+    text = (text or "").strip()
+    if not text:
+        return text
+    key = f"{target}|{text}"
+    if key in CACHE:
+        return CACHE[key]
+    if GoogleTranslator is not None:
+        for attempt in range(3):
+            try:
+                out = GoogleTranslator(source="auto", target=target).translate(text[:4900]) or text
+                CACHE[key] = out
+                time.sleep(0.1)
+                return out
+            except Exception as e:
+                last = str(e)[:60]
+                time.sleep(1 + attempt)
+        print(f"  translate fail: {last}")
+    _tl.fails = getattr(_tl, "fails", 0) + 1
+    return text
+
+
+def translate_prefs(prefs):
+    """Translate only human-readable texts of settings. options/default/key stay untouched,
+    because tweak scripts compare them literally."""
+    changed = False
+    for q in prefs or []:
+        if not isinstance(q, dict):
+            continue
+        for k in PREF_TEXT_KEYS:
+            if has_foreign(q.get(k)):
+                q[k] = tr(q[k], "en")
+                changed = True
+    return changed
+
+
+def localize_file(p, f0):
+    """Download the tweak file, translate its settings, save a copy under a new sha256
+    into packages/ and point the package at that copy."""
+    orig_sha, url = p.get("sha256"), p.get("file")
+    if not orig_sha or not url or not url.split("?")[0].endswith(".json"):
+        return
+    hit = PKG_CACHE.get(orig_sha)
+    if hit == orig_sha:
+        return  # nothing to translate in this file
+    if hit and os.path.exists(os.path.join(PKG_DIR, hit + ".json")):
+        p["file"] = f"{RAW_BASE}/packages/{hit}.json"
+        p["sha256"] = hit
+        return
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.loads(r.read().decode("utf-8"))
+    except Exception as e:
+        print(f"  pkg fail {p.get('id')}: {str(e)[:60]}")
+        return  # keep original link
+    if not isinstance(d, dict):
+        return
+    changed = translate_prefs(d.get("prefs"))
+    if getattr(_tl, "fails", 0) != f0:
+        return  # some translation failed: do not save half-translated file, retry next build
+    if not changed:
+        PKG_CACHE[orig_sha] = orig_sha
+        return
+    d["name"], d["description"], d["section"] = p["name"], p["description"], p["section"]
+    out = json.dumps(d, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    new_sha = hashlib.sha256(out).hexdigest()
+    os.makedirs(PKG_DIR, exist_ok=True)
+    with open(os.path.join(PKG_DIR, new_sha + ".json"), "wb") as f:
+        f.write(out)
+    PKG_CACHE[orig_sha] = new_sha
+    p["file"] = f"{RAW_BASE}/packages/{new_sha}.json"
+    p["sha256"] = new_sha
+
 
 # ─── All source repositories (name, repo.json URL, base URL) ──────────────────
 SOURCES = [
@@ -124,13 +243,47 @@ SECTION_MAP = {
     " 🎉 Bonne année 2027 🎉": "Entertainment",
 }
 
+# Numbered sections of the Chinese (007over) and Vietnamese collections
+SECTION_MAP.update({
+    "01 状态栏与灵动岛": "Status Bar",
+    "02 锁屏与通知": "Lock Screen",
+    "03 主屏幕": "Home Screen",
+    "04 程序坞与多任务": "Dock",
+    "05 控制中心": "Control Center",
+    "06 应用增强 · 其他应用": "Apps",
+    "06 应用增强 · Cask 滚动动画": "Cask 3 (Apps)",
+    "07 隐私与隐藏": "Privacy",
+    "08 效率与手势": "Gestures",
+    "09 系统工具": "System",
+    "10 外观动画": "Themes / UI",
+    "11 趣味娱乐": "Entertainment",
+    "99 特殊 · 实验/损坏/慎用": "Experimental",
+})
+
+VI_SECTION = {  # Vietnamese names WITHOUT the leading number
+    "Màn hình chính": "Home Screen",
+    "Thanh trạng thái và Dynamic Island": "Status Bar",
+    "Màn hình khóa và thông báo": "Lock Screen",
+    "Dock và đa nhiệm": "Dock",
+    "Trung tâm điều khiển": "Control Center",
+    "Ứng dụng · Các ứng dụng khác": "Apps",
+    "Ứng dụng · Hiệu ứng cuộn Cask": "Cask 3 (Apps)",
+    "Ứng dụng · WeChat": "Apps",
+    "Quyền riêng tư và ẩn nội dung": "Privacy",
+    "Tiện ích và cử chỉ": "Gestures",
+    "Công cụ hệ thống": "System",
+    "Giao diện và hiệu ứng": "Themes / UI",
+    "Giải trí": "Entertainment",
+    "Đặc biệt · Thử nghiệm/ Hư hại/ Sử dụng thận trọng": "Experimental",
+}
+
 CAT_ORDER = [
     "Apps", "Cask 3 (Apps)", "Dynamic Island", "Status Bar",
     "Home Screen", "Lock Screen", "Dock", "Control Center",
     "Gestures", "Multitasking", "App Switcher", "Themes / UI",
     "Privacy", "Entertainment", "Home Bar", "System",
     "Notifications", "Utilities", "Buttons", "Clock",
-    "Camera Control", "App Library", "Island",
+    "Camera Control", "App Library", "Island", "Experimental",
 ]
 
 RU_SECTION = {
@@ -202,26 +355,68 @@ T = {
 
 
 def norm_section(s):
-    return SECTION_MAP.get(s, s) if s else "System"
+    if not s:
+        return "System"
+    s = s.strip()
+    if s in SECTION_MAP:
+        return SECTION_MAP[s]
+    stripped = re.sub(r"^\d+\s*", "", s)  # drop the leading number "03 "
+    if stripped in VI_SECTION:
+        return VI_SECTION[stripped]
+    if stripped in SECTION_MAP:
+        return SECTION_MAP[stripped]
+    if has_foreign(s):  # unknown foreign section: translate it, and tell me to add it to the maps
+        en = tr(stripped, "en")
+        print(f"  unmapped section: {s!r} -> {en!r}")
+        return en
+    return s
 
 
-def make_bilingual(pkg, sec):
+EN_WORDS = {"the", "and", "of", "to", "in", "for", "with", "is", "on", "your", "you", "it", "an",
+            "or", "from", "this", "that", "by", "as", "are", "when", "into", "can", "all", "not"}
+
+
+def is_english(t):
+    """ASCII text that looks like English (ASCII-only Spanish/Portuguese etc. is not English)."""
+    if has_foreign(t):
+        return False
+    words = re.findall(r"[a-z]+", (t or "").lower())
+    return len(words) <= 3 or bool(EN_WORDS.intersection(words))
+
+
+def text_rank(t):
+    """Which text is the best source for translation: original English first, then Chinese
+    (the Vietnamese texts are machine translations of the Chinese ones), then anything else."""
+    t = (t or "").strip()
+    if not t:
+        return 9
+    if has_cyrillic(t) and has_cjk(t):
+        return -1  # already EN / RU / ZH
+    if is_english(t):
+        return 0
+    return 1 if has_cjk(t) else 2
+
+
+def make_bilingual(pkg, sec, orig=None):
     """Returns description in three languages: English / Russian / Chinese."""
     pid = pkg.get("id", "")
-    orig = pkg.get("description", "")
+    if orig is None:
+        orig = pkg.get("description")
+    orig = (orig or "").replace("\u2047", "").strip()  # drop junk "⁇"
     if pid in T:
         en, ru, zh = T[pid]
         return f"{en} / {ru} / {zh}"
-    ru_sec = RU_SECTION.get(sec, "iOS 27")
-    zh_sec = ZH_SECTION.get(sec, "iOS 27")
-    # Original description is already English
-    if orig and all(ord(c) < 0x0300 for c in orig):
-        return f"{orig} / Твик для {ru_sec} на iOS 27. / 适用于 iOS 27 {zh_sec}的插件。"
-    # Original is non-English (Vietnamese, Chinese, etc.) - build a readable stub
-    name_en = pid.split(".")[-1].replace("-", " ").replace("_", " ").title()
-    return (f"{name_en} tweak for {sec} on iOS 27. "
-            f"/ Твик {name_en} для {ru_sec} на iOS 27. "
-            f"/ 适用于 iOS 27 {zh_sec}的 {name_en} 插件。")
+    if orig:
+        if text_rank(orig) == -1:
+            return orig
+        en = orig if is_english(orig) else tr(orig, "en")
+        ru = tr(orig, "ru")  # every language is translated straight from the source text
+        cjk = sum("\u4e00" <= c <= "\u9fff" for c in orig)
+        zh = orig if cjk > sum(c.isascii() and c.isalpha() for c in orig) else tr(orig, "zh-CN")
+        return f"{en} / {ru} / {zh}"
+    # no description at all: build it from the (already English) name
+    en = pkg.get("name") or pid.split(".")[-1].replace("-", " ").replace("_", " ").title()
+    return f"{en} / {tr(en, 'ru')} / {tr(en, 'zh-CN')}"
 
 
 def cat_key(p):
@@ -236,6 +431,7 @@ def cat_key(p):
 def fetch_all():
     all_packages = []
     seen_ids = set()
+    alts = {}  # id -> [(name, description)] from ALL sources, used to pick the best text to translate
     for name, url, base_url in SOURCES:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -245,6 +441,8 @@ def fetch_all():
             new = 0
             for pkg in pkgs:
                 pid = pkg.get("id", "")
+                if pid:
+                    alts.setdefault(pid, []).append((pkg.get("name", ""), pkg.get("description", "")))
                 if pid and pid not in seen_ids:
                     seen_ids.add(pid)
                     p = dict(pkg)
@@ -258,16 +456,33 @@ def fetch_all():
             print(f"OK  +{new:3d}  {name}")
         except Exception as e:
             print(f"ERR  ---  {name}: {str(e)[:60]}")
+    for p in all_packages:
+        p["_alts"] = alts.get(p.get("id", ""), [])
     return all_packages
 
 
+def process(pkg):
+    p = dict(pkg)
+    f0 = getattr(_tl, "fails", 0)
+    alts = p.pop("_alts", [])
+    p["section"] = norm_section(p.get("section", ""))
+    names = [p.get("name", "")] + [a[0] for a in alts]
+    name_src = min((n for n in names if n and n.strip()), key=text_rank, default="")
+    p["name"] = tr(name_src, "en") if has_foreign(name_src) else name_src  # name: English only
+    descs = [p.get("description", "")] + [a[1] for a in alts]
+    desc_src = min((d for d in descs if d and d.strip()), key=text_rank, default="")
+    p["description"] = make_bilingual(p, p["section"], desc_src)
+    if isinstance(p.get("prefs"), list):  # settings stored right in repo.json
+        p["prefs"] = json.loads(json.dumps(p["prefs"]))
+        translate_prefs(p["prefs"])
+    if getattr(_tl, "fails", 0) == f0:  # only if everything above translated fine
+        localize_file(p, f0)
+    return p
+
+
 def build(raw_packages):
-    final = []
-    for pkg in raw_packages:
-        p = dict(pkg)
-        p["section"] = norm_section(p.get("section", ""))
-        p["description"] = make_bilingual(p, p["section"])
-        final.append(p)
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        final = list(ex.map(process, raw_packages))
     final.sort(key=cat_key)
     return final
 
@@ -287,6 +502,14 @@ if __name__ == "__main__":
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "repo.json")
     with open(out, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
+    for path, data in ((CACHE_FILE, CACHE), (PKG_CACHE_FILE, PKG_CACHE)):
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=1, sort_keys=True)
+    used = {p["sha256"] + ".json" for p in final if p.get("sha256")}
+    if os.path.isdir(PKG_DIR):  # remove copies of outdated tweak versions
+        for fn in os.listdir(PKG_DIR):
+            if fn not in used:
+                os.remove(os.path.join(PKG_DIR, fn))
     print(f"\nSaved: {out}")
     print(f"Total: {len(final)} packages in {len(secs)} categories")
     for s, c in sorted(secs.items(), key=lambda x: -x[1]):
