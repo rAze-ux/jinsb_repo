@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "1563 unique packages from 43 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 14:45 UTC",
+  "description": "1564 unique packages from 43 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 15:01 UTC",
   "packages": [
     {
       "id": "local.wechat.antirevoke",
@@ -1512,6 +1512,17 @@
       "file": "https://jinsb.mommy.wiki/packages/com.skylo.sproutling-0.12.json",
       "sha256": "fd38bb9fc64ee68dc39e337f3459fcee51971d5734a27f6deb5b04e1e89a43aa",
       "icon": "https://jinsb.mommy.wiki/icons/com.skylo.sproutling.png"
+    },
+    {
+      "id": "com.vityaig1.snowdock",
+      "name": "SnowDock",
+      "version": "1.0",
+      "author": "VityaIG1",
+      "description": "Snow on top of the Dock. Swipe through the snow to roll snowballs, pick them up, throw them across the screen, splat them on icons and watch the snow grow back. / Твик для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的插件。",
+      "section": "Home Screen",
+      "file": "https://vityaig1.github.io/VityaRepo/repo/packages/com.vityaig1.snowdock-1.0.json",
+      "sha256": "cf1484173b07ac6aa6c651d54e4aee5027025de230bbe23baa8179430ce15156",
+      "icon": "https://vityaig1.github.io/VityaRepo/repo/icons/com.vityaig1.snowdock.png"
     },
     {
       "id": "vn.solo.home.cards",
