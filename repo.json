@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "514 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 08:16 UTC",
+  "description": "514 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 08:30 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -1762,12 +1762,90 @@
     {
       "id": "com.yv5b0.colorbattery",
       "name": "ColorBattery",
-      "version": "1.0",
+      "version": "1.1",
       "author": "YV5B0",
-      "description": "The battery in the status bar turns green, orange or red depending on its level. No settings. Green above 50%, orange from 50%, red from 20%. / Твик для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的插件。",
+      "description": "The battery in the status bar turns green, orange or red depending on its level, or the colors you choose. / Твик для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的插件。",
       "section": "Status Bar",
-      "prefs": [],
-      "script": "// ColorBattery : la batterie de la barre d'état est verte, orange ou rouge selon son niveau. Aucun réglage.\n// Pendant la charge et en mode économie d'énergie, iOS garde ses propres couleurs (vert, jaune).\n// Par YV5B0. Licence GPLv3.\nconst CLASSES = [\"STUIStatusBarBatteryView\", \"STUIStatusBarStaticBatteryView\"].filter(n => cls(n));\nlet actif = true, occupe = false, avertis = {}, colorees = 0;\nconst origines = {};                                       // la couleur d'iOS pour chaque batterie, à lui rendre ensuite\nfunction noter(m) { if (!avertis[m]) { avertis[m] = true; log(\"ColorBattery : \" + m); } }\nconst connait = (o, s) => !!o && !!o.respondsToSelector_(s);\nconst adresse = v => (String(v).match(/0x[0-9a-f]+/i) || [])[0] || \"\";\nconst rvb = h => cls(\"UIColor\").call(\"colorWithRed:green:blue:alpha:\", parseInt(h.slice(0, 2), 16) / 255, parseInt(h.slice(2, 4), 16) / 255, parseInt(h.slice(4), 16) / 255, 1);\nconst VERT = rvb(\"30D158\"), ORANGE = rvb(\"FF9F0A\"), ROUGE = rvb(\"FF453A\"), NOTRES = [VERT, ORANGE, ROUGE];\nconst pareil = (a, b) => !!a && !!a.isEqual_(b);\n\nfunction niveau(b) {\n  let n = connait(b, \"chargePercent\") ? Number(b.chargePercent()) : -1;\n  if (!(n >= 0 && n <= 1)) { const a = cls(\"UIDevice\").currentDevice(); a.setBatteryMonitoringEnabled_(true); n = Number(a.batteryLevel()); }\n  return n >= 0 ? Math.round(n * 100) : -1;\n}\nfunction colorer(b) {\n  if (occupe) return;                                      // changer la couleur relance la mise à jour de la batterie\n  occupe = true;\n  try {\n    const avant = b.fillColor(), notre = NOTRES.some(c => pareil(avant, c)), a = adresse(b);\n    if (!actif) {\n      if (notre) b.setFillColor_(origines[a] || cls(\"UIColor\").labelColor());\n      delete origines[a];\n      return;\n    }\n    const n = niveau(b);\n    if (n < 0) return;\n    const c = n > 50 ? VERT : n > 20 ? ORANGE : ROUGE;\n    if (!notre && avant) origines[a] = avant;\n    if (!pareil(avant, c)) { b.setFillColor_(c); colorees++; }\n  } catch (e) { noter(\"couleur : \" + e); } finally { occupe = false; }\n}\nconst ours = b => CLASSES.some(n => b.isKindOfClass_(cls(n)));\nfunction toutes() { for (const n of CLASSES) for (const b of views(n)) colorer(b); }\n\nfunction demarrer() {\n  if (!CLASSES.length) { log(\"ColorBattery : batterie introuvable sur cette version d'iOS\"); return; }\n  const poses = [];\n  // le style change avec le fond, clair ou sombre : iOS remet alors sa couleur\n  for (const n of CLASSES) poses.push(!!hook(n, \"applyStyleAttributes:\", (b, orig) => { const r = orig(); colorer(b); return r; }));\n  for (const s of [\"setChargePercent:\", \"setChargingState:\", \"didMoveToWindow\"])\n    poses.push(!!hook(\"_UIBatteryView\", s, (b, orig) => { const r = orig(); if (ours(b)) colorer(b); return r; }));\n  toutes();\n  every(10, () => { if (actif) toutes(); });\n  log(\"ColorBattery : crochets\", poses.join(\" \"), \"- batteries colorées\", colorees);\n}\nonSwitch(etat => { actif = etat; avertis = {}; toutes(); });\nafter(2, demarrer);                                       // laisse l'injection se terminer\n",
+      "prefs": [
+        {
+          "key": "haut",
+          "title": "Above 50%",
+          "kind": "choice",
+          "default": "Green",
+          "options": [
+            "Green",
+            "Orange",
+            "Red",
+            "Yellow",
+            "Teal",
+            "Blue",
+            "Purple",
+            "Pink",
+            "White",
+            "Gray",
+            "Black",
+            "iOS color",
+            "Custom"
+          ]
+        },
+        {
+          "key": "milieu",
+          "title": "21% to 50%",
+          "kind": "choice",
+          "default": "Orange",
+          "options": [
+            "Green",
+            "Orange",
+            "Red",
+            "Yellow",
+            "Teal",
+            "Blue",
+            "Purple",
+            "Pink",
+            "White",
+            "Gray",
+            "Black",
+            "iOS color",
+            "Custom"
+          ]
+        },
+        {
+          "key": "bas",
+          "title": "20% and below",
+          "kind": "choice",
+          "default": "Red",
+          "options": [
+            "Green",
+            "Orange",
+            "Red",
+            "Yellow",
+            "Teal",
+            "Blue",
+            "Purple",
+            "Pink",
+            "White",
+            "Gray",
+            "Black",
+            "iOS color",
+            "Custom"
+          ]
+        },
+        {
+          "key": "perso",
+          "title": "Custom colors (high, medium, low)",
+          "kind": "text",
+          "default": "#30D158, #FF9F0A, #FF453A"
+        },
+        {
+          "kind": "note",
+          "title": "Pick “Custom” above to use your own color codes. One code is enough to use it for every level."
+        },
+        {
+          "kind": "note",
+          "title": "By YV5B0 · @YV5B0 on X"
+        }
+      ],
+      "script": "// ColorBattery : la batterie de la barre d'état est verte, orange ou rouge selon son niveau, ou des couleurs choisies dans les réglages.\n// Pendant la charge et en mode économie d'énergie, iOS garde ses propres couleurs (vert, jaune).\n// Par YV5B0. Licence GPLv3.\nconst CLASSES = [\"STUIStatusBarBatteryView\", \"STUIStatusBarStaticBatteryView\"].filter(n => cls(n));\nlet actif = true, occupe = false, avertis = {}, colorees = 0;\nconst origines = {};                                       // la couleur d'iOS pour chaque batterie, à lui rendre ensuite\nfunction noter(m) { if (!avertis[m]) { avertis[m] = true; log(\"ColorBattery : \" + m); } }\nconst connait = (o, s) => !!o && !!o.respondsToSelector_(s);\nconst adresse = v => (String(v).match(/0x[0-9a-f]+/i) || [])[0] || \"\";\nconst rvb = h => cls(\"UIColor\").call(\"colorWithRed:green:blue:alpha:\", parseInt(h.slice(0, 2), 16) / 255, parseInt(h.slice(2, 4), 16) / 255, parseInt(h.slice(4), 16) / 255, 1);\nconst TEINTES = { Green: \"30D158\", Orange: \"FF9F0A\", Red: \"FF453A\", Yellow: \"FFD60A\", Teal: \"40C8E0\", Blue: \"0A84FF\", Purple: \"BF5AF2\", Pink: \"FF375F\", White: \"FFFFFF\", Gray: \"8E8E93\", Black: \"000000\" };\nconst DEPART = [\"Green\", \"Orange\", \"Red\"];\n// Les trois couleurs, de la plus haute à la plus basse ; null : celle d'iOS. « Custom » les prend dans l'ordre du champ de texte\nlet palette = [], lue = \"\";\nfunction lirePalette() {\n  const choix = [\"haut\", \"milieu\", \"bas\"].map(k => String(pref(k))), perso = String(pref(\"perso\") || \"\"), cle = choix.join() + perso;\n  if (cle === lue) return;\n  lue = cle;\n  const codes = perso.split(/[\\s,;]+/).filter(x => x).map(x => x.replace(\"#\", \"\")).map(x => /^[0-9a-f]{3}$/i.test(x) ? x.replace(/./g, \"$&$&\") : x);\n  palette = choix.map((c, i) => {\n    if (c === \"iOS color\") return null;\n    const h = c === \"Custom\" ? codes[Math.min(i, codes.length - 1)] : TEINTES[c];\n    return rvb(/^[0-9a-f]{6}$/i.test(h || \"\") ? h : TEINTES[DEPART[i]]);\n  });\n}\nconst posees = {};                                         // la couleur que nous avons mise sur chaque batterie\nconst pareil = (a, b) => !!a && !!a.isEqual_(b);\n\nfunction niveau(b) {\n  let n = connait(b, \"chargePercent\") ? Number(b.chargePercent()) : -1;\n  if (!(n >= 0 && n <= 1)) { const a = cls(\"UIDevice\").currentDevice(); a.setBatteryMonitoringEnabled_(true); n = Number(a.batteryLevel()); }\n  return n >= 0 ? Math.round(n * 100) : -1;\n}\nfunction colorer(b) {\n  if (occupe) return;                                      // changer la couleur relance la mise à jour de la batterie\n  occupe = true;\n  try {\n    lirePalette();\n    const avant = b.fillColor(), a = adresse(b), notre = pareil(avant, posees[a]) || (!posees[a] && palette.some(c => pareil(avant, c)));\n    if (!actif) {\n      if (notre) b.setFillColor_(origines[a] || cls(\"UIColor\").labelColor());\n      delete origines[a]; delete posees[a];\n      return;\n    }\n    const n = niveau(b);\n    if (n < 0) return;\n    const voulue = palette[n > 50 ? 0 : n > 20 ? 1 : 2];\n    if (!notre && avant) origines[a] = avant;\n    if (!voulue) { if (notre) b.setFillColor_(origines[a] || cls(\"UIColor\").labelColor()); delete posees[a]; return; }\n    posees[a] = voulue;\n    if (!pareil(avant, voulue)) { b.setFillColor_(voulue); colorees++; }\n  } catch (e) { noter(\"couleur : \" + e); } finally { occupe = false; }\n}\nconst ours = b => CLASSES.some(n => b.isKindOfClass_(cls(n)));\nfunction toutes() { for (const n of CLASSES) for (const b of views(n)) colorer(b); }\n\nfunction demarrer() {\n  if (!CLASSES.length) { log(\"ColorBattery : batterie introuvable sur cette version d'iOS\"); return; }\n  const poses = [];\n  // le style change avec le fond, clair ou sombre : iOS remet alors sa couleur\n  for (const n of CLASSES) poses.push(!!hook(n, \"applyStyleAttributes:\", (b, orig) => { const r = orig(); colorer(b); return r; }));\n  for (const s of [\"setChargePercent:\", \"setChargingState:\", \"didMoveToWindow\"])\n    poses.push(!!hook(\"_UIBatteryView\", s, (b, orig) => { const r = orig(); if (ours(b)) colorer(b); return r; }));\n  toutes();\n  every(10, () => { if (actif) toutes(); });\n  log(\"ColorBattery : crochets\", poses.join(\" \"), \"- batteries colorées\", colorees);\n}\nonPrefs(() => { if (actif) toutes(); });\nonSwitch(etat => { actif = etat; avertis = {}; toutes(); });\nafter(2, demarrer);                                       // laisse l'injection se terminer\n",
       "iconData": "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"
     },
     {
