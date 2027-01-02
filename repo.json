@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "505 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 01:45 UTC",
+  "description": "505 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 01:58 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -1090,7 +1090,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.Preferences",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.settings-1.0-zh1.json",
-      "sha256": "2ce105ef9997e218da214cc8e1f37f884788436ccec482ea4f1605e74c9b1a2f",
+      "sha256": "ad88c67a9be7507f2b271f816ed4b98891254b7a822836ec9f6f506d2d4705b0",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.hann.cask.settings.png"
     },
     {
@@ -1282,7 +1282,7 @@
       "section": "Cask 3 (Apps)",
       "app": "com.apple.shortcuts",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.shortcuts-1.0.6.json",
-      "sha256": "a5eb7871de399d4144b62111329223a360a38cfca5f48d4e1800a476a3fe54e3",
+      "sha256": "2d65b7160509f188f442e9ee8ddbbd8aa912aff5749148e77466a51fefcc4c23",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.cask3.shortcuts.png"
     },
     {
