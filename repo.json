@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "507 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 05:30 UTC",
+  "description": "507 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 05:45 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -1428,12 +1428,12 @@
     {
       "id": "my.source.islandlyrics",
       "name": "Lời bài hát đảo thông minh\nDynamic Island Lyrics · 灵动岛歌词",
-      "version": "0.46.0",
+      "version": "0.74.0",
       "author": "QQ127",
       "description": "Islandlyrics tweak for Dynamic Island on iOS 27. / Твик Islandlyrics для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Islandlyrics 插件。",
       "section": "Dynamic Island",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.islandlyrics-0.46.0.json",
-      "sha256": "2de3aee34aae0be453e2c4e96be2d9dea5fe8946b970d4a99a4905d534078db6",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.islandlyrics-0.74.0.json",
+      "sha256": "2ffb9767a8be5e4860a3f68de3b3688c10a0c65368f6f81ae8d5c7ded30cd6bb",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/my.source.islandlyrics.png"
     },
     {
@@ -1921,12 +1921,12 @@
     {
       "id": "com.xiemu.duobar",
       "name": "DuoBar cung tròn pin\nDuoBar · 圆弧电量状态栏",
-      "version": "1.1.20-zh1",
+      "version": "1.1.22",
       "author": "F1Z · 007over汉化",
       "description": "Duobar tweak for Status Bar on iOS 27. / Твик Duobar для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Duobar 插件。",
       "section": "Status Bar",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiemu.duobar-1.1.20-zh1.json",
-      "sha256": "a1d73c7d0bbd6bc22b724c3c95b5be51238b15b524caca952dd64038222868d2",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiemu.duobar-1.1.22.json",
+      "sha256": "6598f3f241e0db4cbe4f1a85b635d08b772f3dae82b9ec26147dd8860f37ef3a",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.xiemu.duobar.png"
     },
     {
@@ -2055,12 +2055,12 @@
     {
       "id": "io.github.mattisklein.seconds.bar",
       "name": "Giây thanh trạng thái\nSeconds · 状态栏秒数",
-      "version": "0.2.2-zh1",
+      "version": "0.4.0-zh1",
       "author": "mattisklein · 007over汉化",
       "description": "Bar tweak for Status Bar on iOS 27. / Твик Bar для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Bar 插件。",
       "section": "Status Bar",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.seconds.bar-0.2.2-zh1.json",
-      "sha256": "9125495c3989dc2bc807ccb9e05d8c5491781468fdea8ac478e10a1d1fbb796d",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.seconds.bar-0.4.0-zh1.json",
+      "sha256": "3a8a223c832dda51afb1e476acb758676f51abb76a4d509fe5b01a0c08fbb51e",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.mattisklein.seconds.bar.png"
     },
     {
@@ -3274,12 +3274,12 @@
     {
       "id": "com.snowtweak.jinsb.snow",
       "name": "Tuyết rơi màn hình\nSnowTweak · 桌面飘雪",
-      "version": "0.1.0-alpha.11-zh1",
+      "version": "2.0.0-zh1",
       "author": "SnowTweak Reborn · 007over汉化",
       "description": "Snow tweak for Home Screen on iOS 27. / Твик Snow для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的 Snow 插件。",
       "section": "Home Screen",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.snowtweak.jinsb.snow-0.1.0-alpha.11-zh1.json",
-      "sha256": "1c9745ddd30dace256c1a4480906da3d89e8384fee5b0d72dd28a8c09ae11d7f",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.snowtweak.jinsb.snow-2.0.0-zh1.json",
+      "sha256": "3d88b503ea814ba04b03d32b5ade2f6731e76ca154f51e90192d7ed52a57410c",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.snowtweak.jinsb.snow.png"
     },
     {
@@ -3528,12 +3528,12 @@
     {
       "id": "com.leguan.jinsb.notifshield",
       "name": "Chặn thông báo & ẩn riêng tư\nNotifShield · 通知降噪与锁屏隐私盾",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "樂樂觀",
       "description": "Notifshield tweak for Lock Screen on iOS 27. / Твик Notifshield для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Notifshield 插件。",
       "section": "Lock Screen",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.notifshield-1.0.0.json",
-      "sha256": "8b352f90ab616c61aae3a6795169368f44d2c1b4bd5f89b586711a7395cba3b5",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.notifshield-1.1.0.json",
+      "sha256": "31d6483810211c0f7f8bec35a78cefdce2cb92b26a096d28d1942ffd8cd62d04",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.leguan.jinsb.notifshield.png"
     },
     {
@@ -3616,34 +3616,34 @@
     {
       "id": "io.github.justaiden9.bloom",
       "name": "Hiệu ứng nở thông báo\nBloom · 通知光晕花开",
-      "version": "2.1.2-zh1",
+      "version": "2.2.0-zh1",
       "author": "Aiden · 007over汉化",
       "description": "Bloom tweak for Lock Screen on iOS 27. / Твик Bloom для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Bloom 插件。",
       "section": "Lock Screen",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.bloom-2.1.2-zh1.json",
-      "sha256": "2514cc0a37c08480725c899ef047f93a83003f7d77ea5124015e92faba31fede",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.bloom-2.2.0-zh1.json",
+      "sha256": "a85fd265ef2798c5385965aa32aee872204d592780833b83825759ecffc15c41",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.justaiden9.bloom.png"
     },
     {
       "id": "com.butterflycrusader.videowallpaper",
       "name": "Hình nền video\nVideo Wallpaper · 视频壁纸",
-      "version": "1.4-zh1",
+      "version": "1.12-zh1",
       "author": "butterflycrusader · 007over汉化",
       "description": "Videowallpaper tweak for Lock Screen on iOS 27. / Твик Videowallpaper для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Videowallpaper 插件。",
       "section": "Lock Screen",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.butterflycrusader.videowallpaper-1.4-zh1.json",
-      "sha256": "71273ba112c8520f4b8101e2b931aca4bafaaaf5d08e0565d344ff11d785e784",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.butterflycrusader.videowallpaper-1.12-zh1.json",
+      "sha256": "f79fa6eb553da4c9647d72bfab629a5c236db3b797a3990d18f411f82c39b3a3",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.butterflycrusader.videowallpaper.png"
     },
     {
       "id": "io.github.justaiden9.drift",
       "name": "Hình nền động\nDrift · 动态壁纸",
-      "version": "1.2.1-zh1",
+      "version": "1.2.2-zh1",
       "author": "Aiden · 007over汉化",
       "description": "Drift tweak for Lock Screen on iOS 27. / Твик Drift для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Drift 插件。",
       "section": "Lock Screen",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.drift-1.2.1-zh1.json",
-      "sha256": "44228499022d0364571540b99f8819b50a77a0f1f5b03d5db50e89edae789c1a",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.drift-1.2.2-zh1.json",
+      "sha256": "919b936becf8aaa5e02b0010fc106da9b8eb9c5c64c2a68945e858d159dd69c2",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.justaiden9.drift.png"
     },
     {
@@ -4049,12 +4049,12 @@
     {
       "id": "io.github.justaiden9.driftclips",
       "name": "Video chuyển cảnh khoá\nDrift Clips · Drift 锁屏过渡视频",
-      "version": "1.1.1-zh1",
+      "version": "1.1.2-zh1",
       "author": "Aiden · 007over汉化",
       "description": "Driftclips tweak for Lock Screen on iOS 27. / Твик Driftclips для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Driftclips 插件。",
       "section": "Lock Screen",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.driftclips-1.1.1-zh1.json",
-      "sha256": "fae1fe8cd6a6baadee4729159b4419263a8e6f76daa019d7a78ce04d6e8d0400",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.driftclips-1.1.2-zh1.json",
+      "sha256": "82d9139d19b01a629d2793ff8680c7355969f29e313071e628299d4f60926d94",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.justaiden9.driftclips.png"
     },
     {
@@ -4345,12 +4345,12 @@
     {
       "id": "com.custom.sidedock",
       "name": "Dock bên cạnh\nSideDock · 侧边程序坞",
-      "version": "2.4-zh1",
+      "version": "2.5-zh1",
       "author": "H250604 · 007over汉化",
       "description": "Sidedock tweak for Dock on iOS 27. / Твик Sidedock для Dock на iOS 27. / 适用于 iOS 27 程序坞的 Sidedock 插件。",
       "section": "Dock",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.custom.sidedock-2.4-zh1.json",
-      "sha256": "97c629af80a9f4cd34d98274f2704ae787b606447784e49bca50f0d7dc6e8095",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.custom.sidedock-2.5-zh1.json",
+      "sha256": "060647750d51222538fb427ec581a1ae80d055cc58278474c759f39dc45b0099",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.custom.sidedock.png"
     },
     {
@@ -4854,13 +4854,13 @@
     {
       "id": "com.leguan.jinsb.edgequickpanel",
       "name": "Bảng tiện ích thanh bên\nEdgeQuickPanel · 侧边全能效率面板",
-      "version": "1.5.0",
+      "version": "1.8.0",
       "author": "樂樂觀",
       "description": "Edgequickpanel tweak for Gestures on iOS 27. / Твик Edgequickpanel для жестов на iOS 27. / 适用于 iOS 27 手势的 Edgequickpanel 插件。",
       "section": "Gestures",
       "only": "bar",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.edgequickpanel-1.5.0.json",
-      "sha256": "ddbc0bfb087e5a688d4e3d7078ea90d1662eba1ca0a80304e35b7c0ecb850482",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.edgequickpanel-1.8.0.json",
+      "sha256": "de27e3a3524e6e9533f0997e4e101c526cacc71c0f59c26d188d3d0347a9d4f2",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.leguan.jinsb.edgequickpanel.png"
     },
     {
@@ -4965,13 +4965,13 @@
     {
       "id": "com.leguan.jinsb.edgemusic",
       "name": "Nhạc thanh bên\nEdgeMusic · 侧边栏音乐播放器",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "author": "樂樂觀",
       "description": "Edgemusic tweak for Gestures on iOS 27. / Твик Edgemusic для жестов на iOS 27. / 适用于 iOS 27 手势的 Edgemusic 插件。",
       "section": "Gestures",
       "only": "bar",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.edgemusic-1.4.0.json",
-      "sha256": "6fc82888aabaefc1d4223b58d8e2305c0bd476a897e56ab78969365d6757b89b",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.edgemusic-1.4.1.json",
+      "sha256": "da41c0ebf94dd7c059240f40330837872ea46b5f0258a6952cde99e5d483fd5f",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.leguan.jinsb.edgemusic.png"
     },
     {
@@ -5044,12 +5044,12 @@
     {
       "id": "com.tweakhay.chatheads",
       "name": "Bong bóng chat nổi\nChatHeads · 悬浮聊天",
-      "version": "1.8.19",
+      "version": "1.8.20",
       "author": "Trần Hữu Long",
       "description": "Chatheads tweak for Multitasking on iOS 27. / Твик Chatheads для многозадачности на iOS 27. / 适用于 iOS 27 多任务的 Chatheads 插件。",
       "section": "Multitasking",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.tweakhay.chatheads-1.8.19.json",
-      "sha256": "155b7217cd3d0902748f69df3f339c3df38d543ec6ef9249a2bd6e64e9a6052c",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.tweakhay.chatheads-1.8.20.json",
+      "sha256": "df74e517ab83fb38398885e2c5b5eceb5534e42d189e2dcbe81f8352cb2cc88a",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.tweakhay.chatheads.png"
     },
     {
@@ -5321,12 +5321,12 @@
     {
       "id": "com.ajie.nopaste",
       "name": "Bỏ popup dán\nNo Paste Popup · 去粘贴弹窗 NoPaste",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "0xkuj（原版 NoPasteAlerts16）/ jinsb 移植",
       "description": "Nopaste tweak for Privacy on iOS 27. / Твик Nopaste для конфиденциальности на iOS 27. / 适用于 iOS 27 隐私的 Nopaste 插件。",
       "section": "Privacy",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.nopaste-1.0.0.json",
-      "sha256": "29b3aa211a8ae0af87a6991121bfe7edef661d662772ff3da37b04d7e14747d1",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.nopaste-1.1.0.json",
+      "sha256": "e214e8b8bad6f647d5ccf84c1058a4d41f8cef26f4c3ca208aa09a5dacc304d2",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.nopaste.png"
     },
     {
@@ -5670,12 +5670,12 @@
     {
       "id": "com.8dcool.blurtune",
       "name": "BlurTune\nBlurTune · 模糊调节",
-      "version": "0.1.31",
+      "version": "0.1.32-zh1",
       "author": "8DCool",
       "description": "Blurtune tweak for System on iOS 27. / Твик Blurtune для системы на iOS 27. / 适用于 iOS 27 系统的 Blurtune 插件。",
       "section": "System",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.8dcool.blurtune-0.1.31.json",
-      "sha256": "f78345073c57ba4da0ea192da96feecc0361ee3052a50d028cda443cab188667",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.8dcool.blurtune-0.1.32-zh1.json",
+      "sha256": "64dfc1c9f0fc19c53255cda0eef7e8bd668ed0ae8679326f46f5591564766754",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.8dcool.blurtune.png"
     },
     {
@@ -7570,12 +7570,12 @@
     {
       "id": "br.tweak.nobetabanner",
       "name": "Chặn popup beta\nNoBetaBanner · 屏蔽测试版更新弹窗",
-      "version": "1.4-zh1",
+      "version": "1.5-zh1",
       "author": "gohu · 007over汉化",
       "description": "Nobetabanner tweak for System on iOS 27. / Твик Nobetabanner для системы на iOS 27. / 适用于 iOS 27 系统的 Nobetabanner 插件。",
       "section": "System",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/br.tweak.nobetabanner-1.4-zh1.json",
-      "sha256": "1f9f39348037f757135902ee5b9048b4856b9c6844c317cb79a63ca5031e2c7e",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/br.tweak.nobetabanner-1.5-zh1.json",
+      "sha256": "05ea73a4c911d4e7dbffaa77ddaeafc3c25914d4194df4a1fd96b58612e82f00",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/br.tweak.nobetabanner.png"
     },
     {
@@ -7603,12 +7603,12 @@
     {
       "id": "io.github.strezzy.bannerflux",
       "name": "Dòng biểu ngữ (Alpha)\nBanner Flux (Alpha) · 横幅通量（Alpha）",
-      "version": "0.1.6",
+      "version": "0.1.11",
       "author": "Strezzy",
       "description": "Bannerflux tweak for System on iOS 27. / Твик Bannerflux для системы на iOS 27. / 适用于 iOS 27 系统的 Bannerflux 插件。",
       "section": "System",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.bannerflux-0.1.6.json",
-      "sha256": "ae9fb2c297cab394e433c43f67d3ee1431c9b110067732cc1fe98ed51b5648d1",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.bannerflux-0.1.11.json",
+      "sha256": "ef6aa57325148279de937457773d399e91877c2362327675283e10636d84b335",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.strezzy.bannerflux.png"
     },
     {
@@ -7714,12 +7714,12 @@
     {
       "id": "com.adnan120hz.controlcenterv2",
       "name": "Kiểu trung tâm điều khiển · Trung tâm điều khiển góc tròn iOS 18 V2 · Trung tâm điều khiển V2.0\nControl Center Style · iOS 18 Rounded Corner Control Center V2 · Control Center V2.0 · 控制中心样式 · iOS 18 圆角控制中心 V2 · Control Center V2.0",
-      "version": "2.0.0-zh1",
+      "version": "2.0.17-zh1",
       "author": "Adnan (adnan120hz) · 007over汉化",
       "description": "Controlcenterv2 tweak for System on iOS 27. / Твик Controlcenterv2 для системы на iOS 27. / 适用于 iOS 27 系统的 Controlcenterv2 插件。",
       "section": "System",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.controlcenterv2-2.0.0-zh1.json",
-      "sha256": "bf8a55b244c4205d380b2ad6b808e4b58d7d44015e21b2b0e2a702125401a366",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.controlcenterv2-2.0.17-zh1.json",
+      "sha256": "d5378eb4bfaca64deb6065176e0fe6d01600d08ed9fef4adec96b20048fda0bc",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.adnan120hz.controlcenterv2.png"
     },
     {
@@ -8151,13 +8151,13 @@
     {
       "id": "io.github.strezzy.voltcapsule",
       "name": "Viên nang thanh trạng thái · Viên nang tín hiệu pin · Viên nang Volt\nStatus Bar Capsule · Battery Signal Capsule · Volt Capsule · 状态栏胶囊 · 电量信号胶囊 · Volt Capsule",
-      "version": "0.1.11-zh1",
+      "version": "0.1.13-zh1",
       "author": "Strezzy · 007over汉化",
       "description": "Voltcapsule tweak for System on iOS 27. / Твик Voltcapsule для системы на iOS 27. / 适用于 iOS 27 系统的 Voltcapsule 插件。",
       "section": "System",
       "only": "bar",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.voltcapsule-0.1.11-zh1.json",
-      "sha256": "4cbe368e5ecf550ee9825aaf0f3a37588559771e904bd15924e7ef701954edcb",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.voltcapsule-0.1.13-zh1.json",
+      "sha256": "1fb0d6f66a5b53c6170c64b03578311602496b42c7f96e59b35018edae5c5c03",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.strezzy.voltcapsule.png"
     },
     {
@@ -8253,12 +8253,12 @@
     {
       "id": "com.abs571.fanhuadate",
       "name": "Đồng hồ màn hình khóa ·Ngày thịnh vượng\nLock screen clock·Prosperous date · 锁屏时钟 · 繁华日期",
-      "version": "2.0.0-zh1",
+      "version": "2.0.1",
       "author": "Muse · 007over汉化",
       "description": "Fanhuadate tweak for System on iOS 27. / Твик Fanhuadate для системы на iOS 27. / 适用于 iOS 27 系统的 Fanhuadate 插件。",
       "section": "System",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.abs571.fanhuadate-2.0.0-zh1.json",
-      "sha256": "c02450f6fc2bb4424114d27f5454166c14746be82f7a5840984d7cb0b1f7bc00",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.abs571.fanhuadate-2.0.1.json",
+      "sha256": "c4759e4d0dc4ea0b0141888416065501ceadf17e5f3a5d3dfd0434a958f278e2",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.abs571.fanhuadate.png"
     },
     {
