@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "507 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 05:45 UTC",
+  "description": "510 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 06:01 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -3084,6 +3084,17 @@
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.jangcuber.jinsb.panoramapages.png"
     },
     {
+      "id": "com.34306.labelfade",
+      "name": "Mờ tên icon\nLabelFade · 图标名称淡化",
+      "version": "1.0",
+      "author": "34306",
+      "description": "Labelfade tweak for Home Screen on iOS 27. / Твик Labelfade для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的 Labelfade 插件。",
+      "section": "Home Screen",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.34306.labelfade-1.0.json",
+      "sha256": "0e4d9d06c8edc734497b388ea212833db6723f537aecec415b1bae7d38a924e3",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.34306.labelfade.png"
+    },
+    {
       "id": "com.jbjfnb666.lower",
       "name": "Nhãn chữ thường\nLower · 小写标签",
       "version": "1.0-zh1",
@@ -3380,6 +3391,17 @@
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.cyanide.hidepagedots-1.0.0.json",
       "sha256": "6bc197f4f8fcf273c29d77f560ebac4eb6b5fa539e52ad08c251ed29c48005e4",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.cyanide.hidepagedots.png"
+    },
+    {
+      "id": "com.34306.nopagedots",
+      "name": "Ẩn chấm trang\nNoPageDots · 隐藏页面圆点",
+      "version": "1.0",
+      "author": "34306",
+      "description": "Nopagedots tweak for Home Screen on iOS 27. / Твик Nopagedots для рабочего стола на iOS 27. / 适用于 iOS 27 主屏幕的 Nopagedots 插件。",
+      "section": "Home Screen",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.34306.nopagedots-1.0.json",
+      "sha256": "3851e26514825943881f07b80db3fdbe1c08f9390f1823ccc7ebbaa31925a738",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.34306.nopagedots.png"
     },
     {
       "id": "com.cyanide.hidenewappdots",
@@ -4407,6 +4429,17 @@
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.paddock-0.1.7.json",
       "sha256": "d590d4cf8739bc66f87522100c9331d53dd862a30644a53887a750e81d1d5f8a",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.paddock.png"
+    },
+    {
+      "id": "com.34306.cleardock",
+      "name": "Dock trong suốt\nClearDock · 透明程序坞",
+      "version": "1.0",
+      "author": "34306",
+      "description": "Cleardock tweak for Dock on iOS 27. / Твик Cleardock для Dock на iOS 27. / 适用于 iOS 27 程序坞的 Cleardock 插件。",
+      "section": "Dock",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.34306.cleardock-1.0.json",
+      "sha256": "4054ffbd2c163dcfa69b693e638e4839adc983368ef58d8515e94a651686ba46",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.34306.cleardock.png"
     },
     {
       "id": "io.github.mattisklein.orbitdock",
