@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build.py  -  Fetches all 28 JINSB source repos and merges them into repo.json
+build.py  -  Fetches all JINSB source repos and merges them into repo.json
 Run locally:   python build.py
 Run on CI:     python build.py  (GitHub Actions calls this automatically)
 """
@@ -8,7 +8,7 @@ import json, urllib.request, os
 from collections import Counter
 from datetime import datetime, timezone
 
-# ─── All 28 source repositories (name, repo.json URL, base URL) ───────────────
+# ─── All source repositories (name, repo.json URL, base URL) ──────────────────
 SOURCES = [
     ("Mr-P0tat00",    "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json",
                       "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main"),
@@ -66,6 +66,33 @@ SOURCES = [
                       "https://vityaig1.github.io/VityaRepo/repo"),
     ("meowfox",       "https://jinsb.meowfox.net/repo.json",
                       "https://jinsb.meowfox.net"),
+    # ─── Added sources ────────────────────────────────────────────────────────
+    ("007over",       "https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json",
+                      "https://raw.githubusercontent.com/007over/jinsb-zh/main"),
+    ("Cyanide-terminus", "https://raw.githubusercontent.com/kolbicz/Cyanide-terminus/main/repo.json",
+                      "https://raw.githubusercontent.com/kolbicz/Cyanide-terminus/main"),
+    ("Jamie",         "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+                      "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main"),
+    ("QQ127",         "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
+                      "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main"),
+    ("ChatHeads",     "https://thuanh8631-max.github.io/ChatHeads/repo.json",
+                      "https://thuanh8631-max.github.io/ChatHeads"),
+    ("Strezzy",       "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json",
+                      "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main"),
+    ("Romashka",      "https://romashkatea.github.io/jinsb-tweaks/repo.json",
+                      "https://romashkatea.github.io/jinsb-tweaks"),
+    ("TrollSpeed",    "https://arsh3344.github.io/TrollSpeed-Jinsb-Source/repo.json",
+                      "https://arsh3344.github.io/TrollSpeed-Jinsb-Source"),
+    ("Leguan",        "https://jinsb-plugins.leguandev.com/repo.json",
+                      "https://jinsb-plugins.leguandev.com"),
+    ("8DCool",        "https://8dcool.github.io/jinsb/repo.json",
+                      "https://8dcool.github.io/jinsb"),
+    ("isaaczipperstein", "https://isaaczipperstein.com/jinsb/repo.json",
+                      "https://isaaczipperstein.com/jinsb"),
+    ("nguyenls3005",  "https://raw.githubusercontent.com/nguyenls3005-cell/repo/main/repo.json",
+                      "https://raw.githubusercontent.com/nguyenls3005-cell/repo/main"),
+    ("elixss-CameraClick", "https://raw.githubusercontent.com/elixss/CameraClick/main/repo.json",
+                      "https://raw.githubusercontent.com/elixss/CameraClick/main"),
 ]
 
 # ─── Section normalisation ────────────────────────────────────────────────────
