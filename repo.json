@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "1341 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 13:30 UTC",
+  "description": "1398 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 13:55 UTC",
   "packages": [
     {
       "id": "com.alaaya.autoarabic",
@@ -1622,12 +1622,12 @@
     {
       "id": "local.lockscreen15",
       "name": "Lock Screen 15",
-      "version": "0.1",
+      "version": "0.2",
       "author": "Lumid, after aronsz26",
-      "description": "The lock screen of iOS 15: thin clock with the date below it, big padlock, notifications right under them. For iOS 27. Port of LockScreenRestore (MIT License). / Твик для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的插件。",
+      "description": "The lock screen of iOS 15: thin clock with the date below it, big padlock, Focus under the date, notifications right under them. For iOS 27. Port of LockScreenRestore (MIT License). / Твик для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的插件。",
       "section": "Lock Screen",
-      "file": "https://repo.ya-ebal.mom/jinsb/packages/local.lockscreen15-0.1.json",
-      "sha256": "35ea5a5cbf498f063ab557fa1c975aa6a3fb404f8c9e76b78df49ae2aa560ac8",
+      "file": "https://repo.ya-ebal.mom/jinsb/packages/local.lockscreen15-0.2.json",
+      "sha256": "4d4b17a83da01d31eea3e39e294009c27af1e81e7c1fd8e8d54dda4638e7dbda",
       "icon": "https://repo.ya-ebal.mom/jinsb/icons/local.lockscreen15.png"
     },
     {
@@ -2085,7 +2085,7 @@
     {
       "id": "com.yv5b0.dockduo",
       "name": "DockDuo",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "YV5B0",
       "description": "Puts the Dock on the right or left edge, like on the iPhone Duo, with a status ring above it, and makes room for both on the Home Screen. / Твик для Dock на iOS 27. / 适用于 iOS 27 程序坞的插件。",
       "section": "Dock",
@@ -2165,7 +2165,7 @@
           "title": "By YV5B0 · @YV5B0 on X"
         }
       ],
-      "script": "// DockDuo : le dock à la verticale, sur le bord droit ou gauche, comme sur l'iPhone Duo.\n// Le dock reste celui d'iOS : il est placé dans un support tourné, et chaque icône est redressée.\n// La grille de l'accueil est resserrée avec les réglages prévus par iOS 27 (les mêmes que dans « home_layout » de Cyanide-terminus).\n// Le cercle d'état (batterie, Wi-Fi ou réseau mobile, points de réception) est dessiné ici ; l'idée vient de l'iPhone Duo et de DuoBar (34306), sans reprise de code.\n// Par YV5B0. Licence GPLv3.\nconst W = Math.min(device.width, device.height), H = Math.max(device.width, device.height), MARGE = 10, BORD = 14;\nlet actif = true, avertis = {}, pose = null, echelles = null;\nlet redressees = [];                                       // les icônes tournées par nous, pour les remettre si elles quittent le dock\nfunction noter(m) { if (!avertis[m]) { avertis[m] = true; log(\"DockDuo : \" + m); } }\nconst connait = (o, s) => !!o && !!o.respondsToSelector_(s);\nconst lire = (o, s) => connait(o, s) ? o.call(s) : null;\nconst nombre = (cle, bas, haut, defaut) => { const n = Number(pref(cle)); return Math.min(haut, Math.max(bas, Number.isFinite(n) ? n : defaut)); };\nconst agauche = () => /^Left/.test(pref(\"cote\"));\nconst proche = (a, b) => !!a && a.length === b.length && a.every((x, i) => Math.abs(x - b[i]) < 0.01);\nconst DROIT = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];\n\n// ======== le dock ========\n// Le dock fait un quart de tour : sa gauche va en haut. Chaque icône fait le quart de tour inverse, et reste droite.\nconst tourne = s => [0, s, -s, 0, 0, 0];\nconst REDRESSE = [0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];\n// Le fond du dock dans la vue du dock : c'est lui qu'on aligne\nfunction fondDe(dock) {\n  const f = lire(dock, \"backgroundView\"), b = dock.bounds();\n  const r = f ? f.frame() : null;\n  return r && r[2] > 100 && r[3] > 30 && r[2] <= b[2] + 1 ? r : [0, 0, b[2], b[3]];\n}\nfunction mesurer() {\n  const s = nombre(\"taille\", 70, 100, 85) / 100, f = pose.fond, d = pose.cadre, haut = f[2] * s, large = f[3] * s;\n  // à 50, l'ensemble cercle, dock et loupe est au milieu exact de l'écran ; 0 le colle sous l'heure, 100 en bas\n  const avant = cercleVoulu() ? HEURE + CERCLE + ECART : 0, apres = loupeVoulue() ? CERCLE + ECART : 0, tout = avant + haut + apres;\n  const mini = 62 + tout / 2, maxi = H - 44 - tout / 2, centre = maxi > mini ? Math.min(maxi, Math.max(mini, H / 2)) : H / 2, h = nombre(\"hauteur\", 0, 100, 50) / 50;\n  const milieu = maxi <= mini ? centre : h < 1 ? mini + (centre - mini) * h : centre + (maxi - centre) * (h - 1), y = milieu + (avant - apres) / 2;\n  return { s, large, haut, milieu, x: agauche() ? MARGE + large / 2 : W - MARGE - large / 2, y, ecart: [f[0] + f[2] / 2 - d[2] / 2, f[1] + f[3] / 2 - d[3] / 2] };\n}\nfunction placer() {\n  const m = mesurer(), t = tourne(m.s), e = m.ecart;\n  pose.support.setTransform_(t);\n  pose.support.setBounds_(pose.cadre);\n  pose.support.setCenter_([m.x - t[0] * e[0] - t[2] * e[1], m.y - t[1] * e[0] - t[3] * e[1]]);\n}\n// Deux façons de redresser une icône. D'ordinaire c'est la vue elle-même qui est tournée : pour iOS elle est alors droite, et l'app qui se ferme revient bien dedans.\n// Pendant la modification de l'accueil, le tremblement d'iOS se sert déjà de cette rotation : on tourne alors seulement le contenu.\nconst PLAT = [1, 0, 0, 1, 0, 0], QUART = [0, -1, 1, 0, 0, 0];\nconst enModif = v => !!lire(v, \"isEditing\") || (v.layer().animationKeys() || []).some(k => /jit|jiggl|wiggl|rotat/i.test(String(k)));\n// Sans animation : sinon iOS ferait tourner l'icône sous les yeux\nfunction orienter(v, droite, modif) {\n  const c = v.layer(), b = v.bounds(), vue = !droite && !modif && !enModif(v) && Math.abs(b[2] - b[3]) < 1, T = cls(\"CATransaction\");\n  const t = vue ? QUART : PLAT, m = droite || vue ? DROIT : REDRESSE;\n  // une icône rendue à iOS : on n'enlève que notre quart de tour, pas ses propres effets\n  const bouge = droite ? proche(v.transform(), QUART) : !proche(v.transform(), t) && (vue || proche(v.transform(), QUART)), contenu = !proche(c.sublayerTransform(), m);\n  if (!bouge && !contenu) return;\n  T.begin(); T.setDisableActions_(true);\n  try { if (bouge) v.setTransform_(t); if (contenu) c.setSublayerTransform_(m); } finally { T.commit(); }\n}\n// Une icône vient de changer de place : on la redresse tout de suite, avant qu'elle soit affichée\nfunction changeDePlace(v) {\n  if (!actif || !pose) return;\n  const p = v.superview(), i = redressees.findIndex(x => x.isEqual_(v));\n  if (p && p.isEqual_(pose.liste)) { orienter(v, false); if (i < 0) redressees.push(v); }\n  else if (i >= 0 && p) { orienter(v, true); redressees.splice(i, 1); }\n}\nfunction redresser() {\n  const garde = [];\n  for (const v of redressees) { const p = v.superview(); if (!p || !p.isEqual_(pose.liste)) orienter(v, true); else garde.push(v); }\n  redressees = garde;\n  const C = cls(\"SBIconView\");\n  for (const v of pose.liste.subviews()) {\n    if (!v.isKindOfClass_(C)) continue;\n    orienter(v, false);\n    if (!redressees.some(x => x.isEqual_(v))) redressees.push(v);\n  }\n}\nfunction trouver() {\n  for (const r of views(\"SBRootFolderView\")) {\n    if (!r.window()) continue;\n    const dock = lire(r, \"dockView\"), liste = lire(r, \"dockListView\") || lire(dock, \"dockListView\");\n    if (dock && liste) return { racine: r, dock, liste };\n  }\n  return null;\n}\nconst adresse = v => (String(v).match(/0x[0-9a-f]+/i) || [])[0] || \"\";\nconst genre = v => (String(v).match(/^<([^:;> ]+)/) || [])[1] || \"?\";\nfunction lignee(v) { const n = []; for (let i = 0; v && i < 8; v = v.superview(), i++) n.push(genre(v)); return n.join(\" < \"); }\nfunction poser() {\n  const t = trouver();\n  if (!t) { noter(\"dock introuvable, nouvel essai dans une seconde\"); return; }\n  const { racine, dock, liste } = t, cadre = dock.frame(), b = racine.bounds(), parent = dock.superview();\n  pose = { parent };\n  const enFace = accueilEnFace();\n  pose = null;\n  if (!enFace) { noter(\"en attente d'une page d'accueil\"); return; }\n  if (dock.isHidden()) { noter(\"le dock d'origine est caché : désactivez iPad Dock, puis faites un respring\"); return; }\n  // le dock est dans la vue de l'accueil, ou dans une vue plein écran posée dedans (iPhone 14 Plus, iOS 27.0)\n  const pb = parent ? parent.bounds() : null;\n  if (!pb || Math.abs(pb[2] - b[2]) > 2 || Math.abs(pb[3] - b[3]) > 2 || Math.abs(pb[0]) > 2 || Math.abs(pb[1]) > 2) { noter(\"le dock est rangé ailleurs (\" + String(parent).slice(0, 60) + \"), rien n'a été changé\"); return; }\n  if (!dock.translatesAutoresizingMaskIntoConstraints()) { noter(\"le dock est attaché par des contraintes, rien n'a été changé\"); return; }\n  if (b[2] > b[3] || cadre[2] < W * 0.8 || cadre[1] + cadre[3] > H + 2) { noter(\"dock pas encore en place : \" + cadre.map(Math.round)); return; }\n  const support = cls(\"UIView\").alloc().init(), rang = parent.subviews().findIndex(v => v.isEqual_(dock));\n  const acces = parent.subviews().find(v => /ScrollAccessory/.test(genre(v))) || null;\n  if (!acces) noter(\"bouton Recherche introuvable, laissé en place\");\n  pose = { racine, parent, acces, dock, liste, cadre, fond: null, support, rang };\n  pose.fond = fondDe(dock);\n  log(\"DockDuo : dock\", cadre.map(Math.round).join(), \"- fond\", pose.fond.map(Math.round).join(), \"- rang\", rang, \"sur\", parent.subviews().length, \"- icônes\", liste.subviews().length, \"- contenu :\", dock.subviews().map(v => genre(v) + (v.isHidden() ? \" caché\" : \"\") + \" \" + v.alpha().toFixed(2)).join(\", \"));\n  log(\"DockDuo : vues\", lignee(dock), \"- voisines :\", parent.subviews().map(genre).join(\", \"), \"- accueil :\", racine.subviews().map(genre).join(\", \"));\n  placer();\n  parent.addSubview_(support);                             // au-dessus des pages, pour recevoir les touches\n  support.addSubview_(dock);\n  redresser();\n  grille(true);\n  essayerCercle();\n  essayerLoupe();\n}\nfunction retirer() {\n  const p = pose;\n  try { ranger(); } catch (e) { noter(\"Recherche : \" + e); }\n  pose = null;\n  for (const v of redressees) try { orienter(v, true); } catch (e) { noter(\"icône : \" + e); }\n  redressees = [];\n  if (!p) return;\n  const c = p.dock.viewWithTag_(TAG);\n  if (c) c.removeFromSuperview();\n  const g = p.dock.viewWithTag_(TAGL);\n  if (g) g.removeFromSuperview();\n  cercleFait = loupeFaite = \"\";\n  p.parent.insertSubview_atIndex_(p.dock, Math.max(0, p.rang));\n  p.dock.setFrame_(p.cadre);\n  p.support.removeFromSuperview();\n  p.racine.setNeedsLayout();\n}\n\n// ======== le cercle d'état ========\nconst CERCLE = 50, HEURE = 22, ECART = 14, TAG = 731500;\nlet cercleFait = \"\";\nconst cercleVoulu = () => !!pref(\"cercle\");\nconst entree = (d, nom) => { const e = lire(d, nom); return e && (!connait(e, \"isEnabled\") || e.isEnabled()) ? e : null; };\n// { avion, wifi : 0 à 3 ou -1, barres : 0 à 4 ou -1, texte : 5G, 4G… }\nfunction reseau() {\n  const r = { avion: false, wifi: -1, barres: -1, texte: \"\" };\n  for (const nom of [\"STUIStatusBar\", \"_UIStatusBar\"]) for (const b of cls(nom) ? views(nom) : []) {\n    const d = lire(b, \"currentAggregatedData\") || lire(b, \"currentData\");\n    if (!d) continue;\n    const a = entree(d, \"airplaneModeEntry\"), w = entree(d, \"wifiEntry\"), c = entree(d, \"cellularEntry\");\n    if (a) r.avion = true;\n    if (w && connait(w, \"displayValue\")) r.wifi = Math.max(r.wifi, Number(w.displayValue()));\n    if (c && connait(c, \"displayValue\")) r.barres = Math.max(r.barres, Number(c.displayValue()));\n    if (w || c || a) break;\n  }\n  if (r.wifi <= 0 && !r.avion && cls(\"STUIStatusBarStringView\")) for (const v of views(\"STUIStatusBarStringView\")) {\n    const t = String(lire(v, \"text\") || \"\").trim();\n    if (/^(5G\\+?|5G ?UW|5GE|LTE\\+?|4G\\+?|3G|H\\+?|EDGE|E|GPRS)$/.test(t)) { r.texte = t; break; }\n  }\n  return r;\n}\n// L'heure, au format de l'iPhone : 11:32 ou 1:48\nlet douze = null;\nfunction heure() {\n  if (douze === null) try { douze = /a/.test(String(cls(\"NSDateFormatter\").call(\"dateFormatFromTemplate:options:locale:\", \"j\", 0, cls(\"NSLocale\").currentLocale()))); } catch (e) { douze = false; noter(\"format de l'heure : \" + e); }\n  const d = new Date(), h = d.getHours();\n  return (douze ? h % 12 || 12 : String(h).padStart(2, \"0\")) + \":\" + String(d.getMinutes()).padStart(2, \"0\");\n}\n// Une couleur ou un tracé donné par son adresse (CGColor, CGPath) ne vit pas plus longtemps que son objet : sans cette liste, JavaScript peut le libérer\n// juste avant qu'iOS s'en serve, et SpringBoard plante.\nconst TENUS = [];\nconst tenir = x => { TENUS.push(x); if (TENUS.length > 400) TENUS.splice(0, 200); return x; };\nconst teinte = (h, a) => cls(\"UIColor\").call(\"colorWithRed:green:blue:alpha:\", (h >> 16) / 255, ((h >> 8) & 255) / 255, (h & 255) / 255, a);\nfunction arc(vue, de, a, epais, couleur) {\n  const c = CERCLE / 2, x = d => (d - 90) * Math.PI / 180, l = cls(\"CAShapeLayer\").layer();\n  l.setFrame_([0, 0, CERCLE, CERCLE]); l.setContentsScale_(3);\n  l.setPath_(tenir(cls(\"UIBezierPath\").bezierPathWithArcCenter_radius_startAngle_endAngle_clockwise_([c, c], c - 3, x(de), x(a), true)).CGPath());\n  l.setFillColor_(null); l.setStrokeColor_(tenir(couleur).CGColor()); l.setLineWidth_(epais); l.setLineCap_(\"round\");\n  vue.layer().addSublayer_(l);\n}\n// Un cercle ou une capsule d'un autre tweak (DuoBar de 34306, DuoBar Ring et Capsule de Lober26…) : une vue simple, marquée, ajoutée à droite de la barre d'état\nconst MARQUES = [0x44554F, 26083200, 73812041];             // DuoBar ; DuoBar Ring et Capsule ; Volt Capsule\nconst barreDe = f => { const b = f.superview(); return b && /^STUIStatusBar$/.test(genre(b)) ? b : f; };\nfunction ailleurs() {\n  const visible = v => { const b = v.bounds(); return !v.isHidden() && v.alpha() > 0.05 && b[2] >= 18 && b[2] <= 110 && b[3] >= 14 && b[3] <= 60; };\n  for (const f of barresAccueil()) {\n    const barre = barreDe(f);\n    for (const t of MARQUES) { const v = barre.viewWithTag_(t); if (v && visible(v)) return v; }\n    for (const h of barre.isEqual_(f) ? [f] : [f, barre]) for (const v of h.subviews())\n      if (genre(v) === \"UIView\" && v.tag() && visible(v) && v.center()[0] > W * 0.5 && (v.subviews().length || (v.layer().sublayers() || []).length)) return v;\n  }\n  return null;\n}\n// Sa copie, à la place de notre cercle. Un simple reflet (_UIPortalView) reste vide : la barre d'état est masquée, et dans une autre fenêtre.\n// On relit donc ses vues et ses calques, et on les redessine dans le dock ; la copie est refaite dès que l'original change.\nconst estUn = (o, nom) => { const C = cls(nom); return !!C && o.isKindOfClass_(C); };\nconst reprendre = (de, vers, noms) => { for (const n of noms) if (connait(de, n)) { const x = de.call(n); if (x !== null && x !== undefined) vers.call(\"set\" + n[0].toUpperCase() + n.slice(1) + \":\", x); } };\nconst ALLURE = [\"backgroundColor\", \"cornerRadius\", \"masksToBounds\", \"borderWidth\", \"borderColor\", \"opacity\"];\nconst TRAIT = [\"path\", \"strokeColor\", \"lineWidth\", \"lineCap\", \"lineJoin\", \"strokeStart\", \"strokeEnd\", \"lineDashPattern\", \"fillRule\"];\nfunction animations(de, vers) { for (const k of de.animationKeys() || []) { const a = de.animationForKey_(k); if (a && Number(lire(a, \"repeatCount\")) > 50) vers.addAnimation_forKey_(a, k); } }\nfunction copierCalque(c, suite) {\n  const genreC = [\"CAShapeLayer\", \"CAGradientLayer\"].find(n => estUn(c, n)) || \"CALayer\", n = cls(genreC).layer();\n  reprendre(c, n, [\"anchorPoint\", \"bounds\", \"position\", \"affineTransform\", \"contentsScale\"]);\n  reprendre(c, n, ALLURE);\n  if (genreC === \"CAShapeLayer\") { n.setFillColor_(c.fillColor()); reprendre(c, n, TRAIT); }\n  else if (genreC === \"CAGradientLayer\") reprendre(c, n, [\"colors\", \"locations\", \"startPoint\", \"endPoint\"]);\n  else reprendre(c, n, [\"contents\", \"contentsGravity\", \"contentsRect\"]);\n  suite.n++;\n  if (c.mask()) n.setMask_(copierCalque(c.mask(), suite));\n  for (const x of c.sublayers() || []) if (!x.isHidden() && suite.n < 150) n.addSublayer_(copierCalque(x, suite));\n  animations(c, n);\n  return n;\n}\nfunction copierVue(v, suite) {\n  const genreV = [\"UILabel\", \"UIImageView\"].find(n => estUn(v, n)) || \"UIView\", n = cls(genreV).alloc().init(), c = v.layer(), d = n.layer();\n  n.setUserInteractionEnabled_(false);\n  reprendre(v, n, [\"bounds\", \"center\", \"transform\", \"alpha\", \"contentMode\", \"tintColor\"]);\n  reprendre(c, d, ALLURE.slice(0, 5));\n  suite.n++;\n  if (genreV === \"UILabel\") reprendre(v, n, [\"font\", \"text\", \"textColor\", \"textAlignment\", \"numberOfLines\", \"adjustsFontSizeToFitWidth\", \"minimumScaleFactor\"]);\n  else {\n    if (genreV === \"UIImageView\") { if (v.image()) n.setImage_(v.image()); else reprendre(c, d, [\"contents\"]); }\n    const filles = v.subviews();\n    for (const x of c.sublayers() || []) {\n      if (x.isHidden() || suite.n >= 150) continue;\n      const f = filles.find(y => y.layer().isEqual_(x));\n      if (f) n.addSubview_(copierVue(f, suite)); else if (genreV === \"UIView\") d.addSublayer_(copierCalque(x, suite));\n    }\n  }\n  if (c.mask()) d.setMask_(copierCalque(c.mask(), suite));\n  animations(c, d);\n  return n;\n}\n// Ce qui se voit d'une vue, en une phrase : si elle change, la copie est à refaire\nfunction empreinte(v) {\n  const l = [adresse(v)];\n  const calque = c => { if (l.length > 400) return; l.push(adresse(c), c.isHidden() ? 0 : 1, c.opacity(), c.bounds().map(Math.round), c.position().map(Math.round), estUn(c, \"CAShapeLayer\") ? [adresse(c.path()), c.strokeEnd(), adresse(c.strokeColor()), adresse(c.fillColor())] : \"\"); for (const x of c.sublayers() || []) calque(x); };\n  const vue = x => { if (l.length > 600) return; if (estUn(x, \"UILabel\")) l.push(String(x.text()), String(x.textColor())); else if (estUn(x, \"UIImageView\")) l.push(adresse(x.image()), String(x.tintColor())); for (const y of x.subviews()) vue(y); };\n  calque(v.layer()); vue(v);\n  return l.join();\n}\nfunction copier(vue, source) {\n  const b = source.bounds(), k = Math.min(CERCLE / b[3], (b[2] > b[3] * 1.5 ? 76 : CERCLE) / b[2]), suite = { n: 0 }, p = copierVue(source, suite);\n  if (suite.n < 2) throw \"rien à copier\";\n  p.setTransform_([1, 0, 0, 1, 0, 0]); p.setAlpha_(1);\n  p.setBounds_([b[0], b[1], b[2], b[3]]); p.setCenter_([CERCLE / 2, CERCLE / 2]); p.setTransform_([k, 0, 0, k, 0, 0]);\n  vue.addSubview_(p);\n  noter(\"cercle d'un autre tweak : marque \" + source.tag() + \", \" + b[2] + \" x \" + b[3] + \", \" + suite.n + \" éléments copiés\");\n}\nfunction dessiner(vue, r, charge, branche, texte, autre) {\n  const t = cls(\"UILabel\").alloc().init();\n  t.setFrame_([-15, -HEURE, CERCLE + 30, 18]); t.setText_(texte); t.setTextAlignment_(1); t.setTextColor_(teinte(0xffffff, 1));\n  t.setFont_(cls(\"UIFont\").call(\"monospacedDigitSystemFontOfSize:weight:\", 15, 0.3));\n  vue.addSubview_(t);\n  if (autre) { copier(vue, autre); return; }\n  const DEBUT = -138, TOUR = 276, niveau = Math.max(0, Math.min(1, charge));\n  arc(vue, DEBUT, DEBUT + TOUR, 4, teinte(0xffffff, 0.3));\n  if (niveau > 0.01) arc(vue, DEBUT, DEBUT + TOUR * niveau, 4, teinte(branche ? 0x30d158 : niveau <= 0.2 ? 0xff453a : 0xffffff, 1));\n  // les quatre points de réception, dans l'ouverture du bas\n  for (let i = 0; i < 4; i++) {\n    const a = (207 - i * 18) * Math.PI / 180, x = CERCLE / 2 + Math.sin(a) * (CERCLE / 2 - 3), y = CERCLE / 2 - Math.cos(a) * (CERCLE / 2 - 3), p = cls(\"UIView\").alloc().init();\n    p.setFrame_([x - 2, y - 2, 4, 4]); p.layer().setCornerRadius_(2); p.setBackgroundColor_(teinte(0xffffff, !r.avion && i < r.barres ? 1 : 0.3));\n    vue.addSubview_(p);\n  }\n  if (r.texte) {\n    const e = cls(\"UILabel\").alloc().init();\n    e.setFrame_([6, CERCLE / 2 - 9, CERCLE - 12, 18]); e.setText_(r.texte); e.setTextAlignment_(1); e.setTextColor_(teinte(0xffffff, 1));\n    e.setFont_(cls(\"UIFont\").call(\"systemFontOfSize:weight:\", r.texte.length > 3 ? 10 : 13, 0.4));\n    vue.addSubview_(e);\n    return;\n  }\n  const nom = r.wifi > 0 ? \"wifi\" : r.avion ? \"airplane\" : r.barres >= 0 ? \"antenna.radiowaves.left.and.right\" : \"wifi.slash\", U = cls(\"UIImage\");\n  let image = null;\n  if (nom === \"wifi\") try { image = U.call(\"systemImageNamed:variableValue:withConfiguration:\", nom, Math.min(1, r.wifi / 3), null); } catch (e) { noter(\"wifi : \" + e); }\n  image = image || U.systemImageNamed_(nom);\n  const v = cls(\"UIImageView\").alloc().init();\n  v.setContentMode_(1); v.setImage_(image); v.setTintColor_(teinte(0xffffff, 1)); v.setFrame_([CERCLE / 2 - 10, CERCLE / 2 - 10, 20, 20]);\n  vue.addSubview_(v);\n}\n// Le cercle est rangé dans le dock, pour partir et revenir avec lui ; il est donc redressé et remis à sa taille\nfunction cercle() {\n  const ancien = pose.dock.viewWithTag_(TAG);\n  if (!cercleVoulu()) { if (ancien) ancien.removeFromSuperview(); cercleFait = \"\"; return; }\n  const a = cls(\"UIDevice\").currentDevice();\n  a.setBatteryMonitoringEnabled_(true);\n  const r = reseau(), charge = Number(a.batteryLevel()), branche = Number(a.batteryState()) >= 2, m = mesurer(), f = pose.fond, texte = heure();\n  let autre = null, aspect = \"\";\n  try { autre = ailleurs(); if (autre) aspect = empreinte(autre); } catch (e) { autre = null; noter(\"autre cercle : \" + e); }\n  const cle = JSON.stringify(autre ? [texte, aspect, m.s, pose.fond] : [texte, r, Math.round(charge * 100), branche, m.s, pose.fond]);\n  if (ancien && cle === cercleFait) return;\n  cercleFait = cle;\n  if (ancien) ancien.removeFromSuperview();\n  const v = cls(\"UIView\").alloc().init(), k = 1 / m.s;\n  v.setTag_(TAG); v.setUserInteractionEnabled_(false);\n  v.setBounds_([0, 0, CERCLE, CERCLE]);\n  v.setCenter_([f[0] + f[2] / 2 + (-m.haut / 2 - ECART - CERCLE / 2) * k, f[1] + f[3] / 2]);\n  v.setTransform_([0, -k, k, 0, 0, 0]);\n  const o = v.layer(); o.setShadowColor_(tenir(teinte(0, 1)).CGColor()); o.setShadowOpacity_(0.25); o.setShadowRadius_(3); o.setShadowOffset_([0, 0]);\n  try { dessiner(v, r, charge, branche, texte, autre); }\n  catch (e) { if (!autre) throw e; noter(\"copie : \" + e); for (const x of v.subviews()) x.removeFromSuperview(); dessiner(v, r, charge, branche, texte, null); }\n  pose.dock.addSubview_(v);\n  noter(\"cercle : \" + JSON.stringify(r) + \" \" + charge);\n}\nconst essayerCercle = () => { try { cercle(); } catch (e) { noter(\"cercle : \" + e); } };\n\n// ======== la loupe ========\n// Le rond en verre n'est qu'un dessin, rangé dans le dock. Le vrai bouton « Recherche » d'iOS est posé dessus, presque invisible : c'est lui qui reçoit le toucher.\nconst TAGL = 731501, PRESQUE = 0.02, DUREE = 1300;\nlet porte = null, pause = 0, loupeFaite = \"\", pages = 1, defile = 0, glisse = null;\nconst loupeVoulue = () => !!pref(\"loupe\") && (!pose || !!pose.acces);\n// La pastille elle-même (SBHSearchPillView), et sa place dans la vue de l'accueil : [x, y, largeur, hauteur]\nconst vuePastille = a => a.subviews().find(v => /SearchPill/.test(genre(v))) || null;\nfunction pastille() {\n  const a = pose.acces, f = a.frame(), v = vuePastille(a);\n  if (!v) return f;\n  const r = v.convertRect_toView_(v.bounds(), a), b = a.bounds();\n  return r[2] > 30 && r[3] > 15 ? [f[0] + r[0] - b[0], f[1] + r[1] - b[1], r[2], r[3]] : f;\n}\n// Un masque vide : la vue ne se voit plus, verre compris, mais elle reçoit toujours le toucher. Il la suit même quand iOS la reprend pour ouvrir ou fermer la recherche\nfunction invisible(v, oui) {\n  const c = v.layer(), deja = !!c.mask();\n  if (deja === oui) return;\n  if (!oui) { c.setMask_(null); return; }\n  const m = cls(\"CALayer\").layer();\n  m.setFrame_([0, 0, 0, 0]);\n  c.setMask_(m);\n}\n// Le verre d'iOS ignore la transparence et les masques : il faut l'éteindre lui-même, et empêcher iOS de le rallumer\nlet verreBloque = null;\nconst avecVerre = a => { const l = [a]; for (const v of a.subviews()) l.push(v, ...v.subviews()); return l.slice(0, 24); };\nfunction eteindreVerre(a) {\n  const C = \"SBFolderScrollAccessoryView\", S = \"setShowsGlassBackground:\";\n  if (!verreBloque && connait(a, S)) { a.setShowsGlassBackground_(false); verreBloque = always(C, S, 0); noter(\"verre de Recherche éteint\"); }\n  const E = cls(\"UIVisualEffectView\");\n  for (const v of avecVerre(a)) {\n    if (lire(v, \"sbh_hasGlass\") && connait(v, \"sbh_removeGlass\")) { v.sbh_removeGlass(); noter(\"verre retiré de \" + genre(v)); }\n    if (E && v.isKindOfClass_(E) && v.effect()) { v.setEffect_(null); noter(\"effet retiré de \" + genre(v)); }\n  }\n}\nfunction rallumerVerre(a) {\n  if (typeof verreBloque === \"function\") { verreBloque(false); a.setShowsGlassBackground_(true); }\n  verreBloque = null;\n  const r = pose ? pose.racine : null;\n  if (connait(r, \"updatePageControlConfiguration\")) r.updatePageControlConfiguration();\n}\n// Pour comprendre à distance comment iOS reçoit le toucher\nfunction decrire(a) {\n  const U = cls(\"UIControl\");\n  return avecVerre(a).map(v => genre(v) + (U && v.isKindOfClass_(U) ? \" [bouton]\" : \"\") + ((v.gestureRecognizers() || []).length ? \" [\" + v.gestureRecognizers().map(genre).join(\"+\") + \"]\" : \"\")).join(\", \");\n}\nfunction dessinerLoupe() {\n  const ancien = pose.dock.viewWithTag_(TAGL);\n  if (!loupeVoulue()) { if (ancien) ancien.removeFromSuperview(); loupeFaite = \"\"; return; }\n  const m = mesurer(), f = pose.fond, cle = [m.s, m.haut, f].join();\n  if (ancien && cle === loupeFaite) return;\n  loupeFaite = cle;\n  if (ancien) ancien.removeFromSuperview();\n  const v = cls(\"UIView\").alloc().init(), k = 1 / m.s;\n  v.setTag_(TAGL); v.setUserInteractionEnabled_(false);\n  v.setBounds_([0, 0, CERCLE, CERCLE]);\n  v.setCenter_([f[0] + f[2] / 2 + (m.haut / 2 + ECART + CERCLE / 2) * k, f[1] + f[3] / 2]);\n  v.setTransform_([0, -k, k, 0, 0, 0]);\n  try {\n    const g = cls(\"UIVisualEffectView\").alloc().initWithEffect_(cls(\"UIGlassEffect\").effectWithStyle_(0));\n    g.setFrame_([0, 0, CERCLE, CERCLE]); g.setCornerConfiguration_(cls(\"UICornerConfiguration\").capsuleConfiguration()); g.setUserInteractionEnabled_(false);\n    v.addSubview_(g);\n  } catch (e) { noter(\"verre : \" + e); v.setBackgroundColor_(teinte(0x808080, 0.35)); v.layer().setCornerRadius_(CERCLE / 2); }\n  const i = cls(\"UIImageView\").alloc().init();\n  i.setContentMode_(1); i.setImage_(cls(\"UIImage\").systemImageNamed_(\"magnifyingglass\")); i.setTintColor_(teinte(0xffffff, 1)); i.setFrame_([CERCLE / 2 - 11, CERCLE / 2 - 11, 22, 22]);\n  v.addSubview_(i);\n  pose.dock.addSubview_(v);\n}\nfunction ranger() {\n  if (!porte) return;\n  const p = porte;\n  porte = null;\n  invisible(p.acces, false);\n  rallumerVerre(p.acces);\n  const v = vuePastille(p.acces);\n  if (v) invisible(v, false);\n  p.parent.insertSubview_atIndex_(p.acces, Math.max(0, p.rang));\n  p.vue.removeFromSuperview();\n}\nfunction loupe() {\n  if (!pose) return;\n  dessinerLoupe();\n  if (!loupeVoulue()) { ranger(); return; }\n  if (!porte) {\n    const vue = cls(\"UIView\").alloc().init(), rang = pose.parent.subviews().findIndex(v => v.isEqual_(pose.acces));\n    if (rang < 0) { noter(\"bouton Recherche rangé ailleurs, laissé en place\"); pose.acces = null; dessinerLoupe(); placer(); return; }\n    porte = { vue, rang, acces: pose.acces, parent: pose.parent, cle: \"\" };\n    log(\"DockDuo : bouton Recherche\", pose.acces.frame().map(Math.round).join(), \"- pastille\", pastille().map(Math.round).join(), \"- contenu :\", decrire(pose.acces));\n    pose.parent.addSubview_(vue);\n    vue.addSubview_(pose.acces);\n  }\n  // pendant la recherche, iOS se sert du bouton pour son animation : on ne le reprend qu'une fois rendu à l'accueil\n  const q = porte.acces.superview();\n  if (Date.now() < pause) return;\n  if (!q || !q.isEqual_(porte.vue)) {\n    noter(\"bouton Recherche utilisé par iOS, rangé dans \" + lignee(q));\n    if (q && !q.isEqual_(pose.parent)) return;\n    porte.vue.addSubview_(porte.acces);\n  }\n  // pendant le défilement entre plusieurs pages, iOS y montre les points : on le laisse à sa place\n  const points = pages > 1 && Date.now() - defile < DUREE, r = points ? porte.acces.frame() : pastille();\n  if (!(r[2] > 10 && r[3] > 10)) return;\n  const mot = vuePastille(porte.acces);\n  if (mot) invisible(mot, true);                            // le mot « Recherche » ne doit pas revenir avec les points\n  invisible(porte.acces, !points);\n  eteindreVerre(porte.acces);\n  const m = mesurer(), cle = [points, r.map(x => x.toFixed(1)), m.x, m.y, m.haut].join();\n  if (cle === porte.cle) return;\n  porte.cle = cle;\n  porte.vue.setTransform_(points ? [1, 0, 0, 1, 0, 0] : [CERCLE / r[2], 0, 0, CERCLE / r[3], 0, 0]);\n  porte.vue.setBounds_(r);\n  // comme sur l'iPhone Duo : les points tout en bas, centrés sous les icônes et non sur l'écran\n  const cote = MARGE + m.large + BORD;\n  porte.vue.setCenter_(points ? [(agauche() ? W - BORD + cote : W - cote + BORD) / 2, H - 40] : [m.x, m.y + m.haut / 2 + ECART + CERCLE / 2]);\n  porte.vue.setAlpha_(points ? 1 : PRESQUE);\n}\n// Juste avant l'ouverture de la recherche : le bouton retourne au milieu de l'écran, pour que la barre en parte comme d'habitude\nfunction avantRecherche(c) {\n  if (!actif || !pose || !porte || pause > Date.now() || !loupeVoulue() || !c.isDescendantOfView_(porte.acces)) return;\n  const q = porte.acces.superview();\n  if (!q || !q.isEqual_(porte.vue)) return;\n  const r = porte.acces.frame();\n  noter(\"recherche ouverte par \" + genre(c));\n  pause = Date.now() + 1200;\n  porte.cle = \"\";\n  porte.vue.setTransform_(PLAT); porte.vue.setBounds_(r); porte.vue.setCenter_([r[0] + r[2] / 2, r[1] + r[3] / 2]);\n}\nconst essayerLoupe = () => { try { loupe(); } catch (e) { noter(\"loupe : \" + e); } };\nfunction guetterDefilement() {\n  if (!porte || pages < 2) return;\n  const d = pose.parent.subviews().find(v => connait(v, \"contentOffset\"));\n  if (!d) return;\n  const x = d.contentOffset()[0];\n  if (glisse !== null && Math.abs(x - glisse) > 1) { const debut = Date.now() - defile > DUREE; defile = Date.now(); if (debut) essayerLoupe(); }\n  glisse = x;\n}\n\n// ======== les icônes d'état du haut ========\n// Sur l'accueil, la barre d'état est masquée : le cercle donne déjà l'heure, le réseau et la batterie. Les apps et l'écran verrouillé gardent la leur.\nlet masquees = [];\nfunction surAccueil() {\n  const a = cls(\"UIApplication\").sharedApplication(), q = [\"sb_frontmostApplication\", \"_accessibilityFrontMostApplication\"].find(x => connait(a, x));\n  const app = q ? a.call(q) : null, L = cls(\"SBLockScreenManager\"), m = L ? lire(L, \"sharedInstanceIfExists\") || lire(L, \"sharedInstance\") : null;\n  return (!app || String(app.bundleIdentifier()) === \"com.apple.springboard\") && !(m && lire(m, \"isUILocked\"));\n}\nconst AILLEURS = /Application|Scene(View|Host)|Switcher|Deck|CoverSheet|^CS|^CCUI|ControlCenter|Notification/;\nfunction barresAccueil() {\n  return views(\"STUIStatusBarForegroundView\").filter(f => {\n    const b = f.bounds();\n    if (!f.window() || b[2] < W * 0.9 || b[2] > W + 2) return false;\n    for (let v = f, i = 0; v && i < 14; v = v.superview(), i++) if (AILLEURS.test(genre(v))) return false;\n    noter(\"barre d'état de l'accueil : \" + lignee(f));\n    return true;\n  });\n}\nfunction rendreBarres() { for (const f of masquees.splice(0)) try { f.layer().setMask_(null); } catch (e) { noter(\"barre d'état : \" + e); } }\nfunction barres() {\n  if (!pose || !actif || !cercleVoulu() || !pref(\"icones\") || !surAccueil()) { rendreBarres(); return; }\n  if (masquees.length && masquees.every(f => f.window() && f.layer().mask())) return;\n  rendreBarres();\n  for (const f of barresAccueil()) {\n    const m = cls(\"CALayer\").layer();                       // un masque vide : rien ne se voit\n    m.setFrame_([0, 0, 0, 0]);\n    const barre = barreDe(f);\n    barre.layer().setMask_(m);\n    masquees.push(barre);\n  }\n  if (!masquees.length) noter(\"barre d'état de l'accueil introuvable : \" + views(\"STUIStatusBarForegroundView\").map(lignee).join(\" | \"));\n}\nconst essayerBarres = () => { try { barres(); } catch (e) { noter(\"barre d'état : \" + e); } };\n\n// ======== la grille de l'accueil ========\nconst marges = {};                                         // les marges d'iOS, par configuration\n// Un grand widget prend toute la largeur : sa page doit être réduite pour laisser la place au dock. Les autres gardent de grandes icônes\nfunction aDesWidgets(l) {\n  const C = cls(\"SBWidgetIcon\"), i = lire(l, \"icons\") || lire(lire(l, \"model\"), \"icons\") || l.subviews().map(v => lire(v, \"icon\")).filter(x => x);\n  return !!C && i.some(x => x.isKindOfClass_(C));\n}\nfunction grille(vraiment) {\n  const m = vraiment ? mesurer() : null;\n  let faites = 0, vues = 0;\n  for (const l of views(\"SBIconListView\")) try {\n    if (!/^SBIconLocationRoot/.test(String(l.iconLocation() || \"\"))) continue;\n    if (![\"setAdditionalLayoutInsets:\", \"additionalLayoutInsets\", \"setIconContentScale:\", \"iconContentScale\", \"layoutIconsNow\"].every(s => connait(l, s))) { noter(\"la grille ne peut pas être resserrée sur cette version d'iOS\"); return; }\n    vues++;\n    let plus = [0, 0, 0, 0], taille = 1;\n    if (vraiment) {\n      const c = lire(lire(l, \"layout\"), \"layoutConfiguration\"), i = c && connait(c, \"portraitLayoutInsets\") ? c.portraitLayoutInsets() : null;\n      if (!i) { noter(\"marges de la grille introuvables\"); return; }\n      const g = i[1], d = i[3], place = MARGE + m.large + BORD;                                  // la place du dock\n      taille = Math.max(0.6, Math.min(1, (W - place - BORD) / (W - g - d)));\n      const choisie = nombre(\"icone\", 75, 100, 100) / 100;\n      taille = aDesWidgets(l) ? Math.min(taille, choisie) : choisie;\n      // « Center » : au milieu de l'ensemble cercle, dock et loupe ; 14 points de plus en bas pour le nom des apps\n      // l'ancien dock, et Recherche si elle est sous le dock, laissent de la place en bas : les icônes peuvent y descendre\n      const jeu = Math.max(0, loupeVoulue() ? i[2] - 70 : Math.min(50, i[2] - 70)), ou = String(pref(\"grille\"));\n      const bas = Math.round(/^Bottom/.test(ou) ? jeu : /^Center/.test(ou) ? Math.max(0, Math.min(jeu, m.milieu - (i[0] + H - i[2] + 14) / 2)) : 0);\n      plus = agauche() ? [bas, place - g, -bas, BORD - d] : [bas, BORD - g, -bas, place - d];\n      noter(\"grille : marges d'iOS \" + i.map(x => x.toFixed(1)) + \" - ajout \" + plus.map(x => x.toFixed(1)) + \" - taille \" + taille.toFixed(3));\n    }\n    if (proche(l.additionalLayoutInsets(), plus) && Math.abs(l.iconContentScale() - taille) < 0.001) continue;\n    l.setAdditionalLayoutInsets_(plus);\n    l.setIconContentScale_(taille);\n    l.layoutIconsNow();\n    faites++;\n  } catch (e) { noter(\"grille : \" + e); }\n  if (vues) pages = vues;\n  if (faites) noter(\"pages resserrées : \" + faites);\n}\n\n// ======== suivi ========\n// iOS pousse le dock sur le côté avec la page Bibliothèque : une fois tourné, il partirait vers le haut ou le bas.\n// Sa place de repos est donc celle qu'il a quand une page d'accueil est bien en face ; ailleurs, il s'efface.\nfunction accueilEnFace() {\n  for (const l of views(\"SBIconListView\")) {\n    if (!/^SBIconLocationRoot/.test(String(l.iconLocation() || \"\")) || !l.window()) continue;\n    const r = l.convertRect_toView_(l.bounds(), pose.parent);\n    if (Math.abs(r[0] + r[2] / 2 - W / 2) < 3) return true;\n  }\n  return false;\n}\nfunction suivreAccueil() {\n  const f = pose.dock.frame();\n  if (f.every((x, i) => Math.abs(x - pose.cadre[i]) < 1) || f[1] + f[3] > H + 2 || !accueilEnFace()) return;\n  log(\"DockDuo : place du dock\", pose.cadre.map(Math.round).join(), \"->\", f.map(Math.round).join());\n  pose.cadre = f; pose.fond = fondDe(pose.dock);\n  placer(); essayerCercle(); essayerLoupe();\n}\nfunction effacer() {\n  if (!actif || !pose) return;\n  try {\n    guetterDefilement();\n    const d = Math.abs(pose.dock.frame()[0] - pose.cadre[0]), a = d < 1 ? 1 : Math.max(0, 1 - d / 140);\n    if (Math.abs(pose.support.alpha() - a) > 0.02) pose.support.setAlpha_(a);\n    if (porte && porte.vue.isHidden() !== a < 0.5) porte.vue.setHidden_(a < 0.5);\n  } catch (e) { noter(\"effacement : \" + e); }\n}\nfunction suivre() {\n  if (!actif) return;\n  try {\n    if (pose && !pose.dock.window()) { noter(\"l'accueil a été refait\"); const p = pose; if (porte) { porte.vue.removeFromSuperview(); porte = null; } pose = null; redressees = []; p.support.removeFromSuperview(); }\n    if (!pose) poser();\n    if (!pose) return;\n    const s = pose.dock.superview();\n    if (!s || !s.isEqual_(pose.support)) { noter(\"iOS a repris le dock\"); pose.support.addSubview_(pose.dock); }\n    suivreAccueil();\n    if (porte) eteindreVerre(porte.acces);\n    if (porte) { const q = porte.acces.superview(); if (!porte.cle || !q || !q.isEqual_(porte.vue)) essayerLoupe(); }\n    redresser();\n  } catch (e) { noter(\"suivi : \" + e); }\n}\nfunction demarrer() {\n  // iOS n'agrandit ou ne réduit les icônes d'une page que si cette question répond oui ; à la taille 1 cela ne change rien\n  if (cls(\"SBIconListViewLayoutMetrics\")) echelles = always(\"SBIconListViewLayoutMetrics\", \"adjustedIconContentScaleToFit\", 1);\n  suivre();\n  every(0.5, suivre);\n  every(0.15, effacer);\n  every(0.3, essayerBarres);\n  const h = [\"didMoveToSuperview\", \"didMoveToWindow\"].map(m => !!hook(\"SBIconView\", m, (v, orig) => { orig(); try { changeDePlace(v); } catch (e) { noter(\"déplacement : \" + e); } }));\n  // le doigt se lève sur la loupe ; iOS replace les icônes du dock ; l'accueil passe en modification\n  h.push(!!hook(\"UIControl\", \"sendAction:to:forEvent:\", (c, orig, a, b, e) => { if (porte) try { avantRecherche(c); } catch (x) { noter(\"recherche : \" + x); } return orig(a, b, e); }));\n  h.push(!!hook(\"SBIconListView\", \"layoutIconsNow\", (l, orig) => { orig(); if (actif && pose && l.isEqual_(pose.liste)) try { redresser(); } catch (e) { noter(\"dock replacé : \" + e); } }));\n  h.push(!!hook(\"SBIconView\", \"setEditing:animated:\", (v, orig, oui, anime) => { if (actif && pose && oui) try { const p = v.superview(); if (p && p.isEqual_(pose.liste)) orienter(v, false, true); } catch (e) { noter(\"modification : \" + e); } return orig(oui, anime); }));\n  log(\"DockDuo : crochets\", h.join(\" \"));\n  every(2, () => { if (actif && pose) { grille(true); essayerCercle(); essayerLoupe(); } });\n}\nonPrefs(() => { if (actif && pose) try { placer(); redresser(); grille(true); essayerCercle(); essayerLoupe(); essayerBarres(); } catch (e) { noter(\"réglages : \" + e); } });\nonSwitch(etat => {\n  actif = etat; avertis = {};\n  try { if (etat) { suivre(); if (pose) { grille(true); essayerCercle(); } } else { retirer(); rendreBarres(); grille(false); log(\"DockDuo : dock d'origine remis\"); } } catch (e) { noter(\"interrupteur : \" + e); }\n});\nafter(4, demarrer);                                       // laisse l'injection se terminer\n",
+      "script": "// DockDuo : le dock à la verticale, sur le bord droit ou gauche, comme sur l'iPhone Duo.\n// Le dock reste celui d'iOS : il est placé dans un support tourné, et chaque icône est redressée.\n// La grille de l'accueil est resserrée avec les réglages prévus par iOS 27 (les mêmes que dans « home_layout » de Cyanide-terminus).\n// Le cercle d'état (batterie, Wi-Fi ou réseau mobile, points de réception) est dessiné ici ; l'idée vient de l'iPhone Duo et de DuoBar (34306), sans reprise de code.\n// Par YV5B0. Licence GPLv3.\nconst W = Math.min(device.width, device.height), H = Math.max(device.width, device.height), MARGE = 10, BORD = 14;\nlet actif = true, avertis = {}, pose = null, echelles = null;\nlet redressees = [];                                       // les icônes tournées par nous, pour les remettre si elles quittent le dock\nfunction noter(m) { if (!avertis[m]) { avertis[m] = true; log(\"DockDuo : \" + m); } }\nconst connait = (o, s) => !!o && !!o.respondsToSelector_(s);\nconst lire = (o, s) => connait(o, s) ? o.call(s) : null;\nconst nombre = (cle, bas, haut, defaut) => { const n = Number(pref(cle)); return Math.min(haut, Math.max(bas, Number.isFinite(n) ? n : defaut)); };\nconst agauche = () => /^Left/.test(pref(\"cote\"));\nconst proche = (a, b) => !!a && a.length === b.length && a.every((x, i) => Math.abs(x - b[i]) < 0.01);\nconst DROIT = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];\n\n// ======== le dock ========\n// Le dock fait un quart de tour : sa gauche va en haut. Chaque icône fait le quart de tour inverse, et reste droite.\nconst tourne = s => [0, s, -s, 0, 0, 0];\nconst REDRESSE = [0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];\n// Le fond du dock dans la vue du dock : c'est lui qu'on aligne\nfunction fondDe(dock) {\n  const f = lire(dock, \"backgroundView\"), b = dock.bounds();\n  const r = f ? f.frame() : null;\n  return r && r[2] > 100 && r[3] > 30 && r[2] <= b[2] + 1 ? r : [0, 0, b[2], b[3]];\n}\nfunction mesurer() {\n  const s = nombre(\"taille\", 70, 100, 85) / 100, f = pose.fond, d = pose.cadre, haut = f[2] * s, large = f[3] * s;\n  // à 50, l'ensemble cercle, dock et loupe est au milieu exact de l'écran ; 0 le colle sous l'heure, 100 en bas\n  const avant = cercleVoulu() ? HEURE + CERCLE + ECART : 0, apres = loupeVoulue() ? CERCLE + ECART : 0, tout = avant + haut + apres;\n  const mini = 62 + tout / 2, maxi = H - 44 - tout / 2, centre = maxi > mini ? Math.min(maxi, Math.max(mini, H / 2)) : H / 2, h = nombre(\"hauteur\", 0, 100, 50) / 50;\n  const milieu = maxi <= mini ? centre : h < 1 ? mini + (centre - mini) * h : centre + (maxi - centre) * (h - 1), y = milieu + (avant - apres) / 2;\n  return { s, large, haut, milieu, x: agauche() ? MARGE + large / 2 : W - MARGE - large / 2, y, ecart: [f[0] + f[2] / 2 - d[2] / 2, f[1] + f[3] / 2 - d[3] / 2] };\n}\nfunction placer() {\n  const m = mesurer(), t = tourne(m.s), e = m.ecart;\n  pose.support.setTransform_(t);\n  pose.support.setBounds_(pose.cadre);\n  pose.support.setCenter_([m.x - t[0] * e[0] - t[2] * e[1], m.y - t[1] * e[0] - t[3] * e[1]]);\n}\n// Deux façons de redresser une icône. D'ordinaire c'est la vue elle-même qui est tournée : pour iOS elle est alors droite, et l'app qui se ferme revient bien dedans.\n// Pendant la modification de l'accueil, le tremblement d'iOS se sert déjà de cette rotation : on tourne alors seulement le contenu.\nconst PLAT = [1, 0, 0, 1, 0, 0], QUART = [0, -1, 1, 0, 0, 0];\nconst enModif = v => !!lire(v, \"isEditing\") || (v.layer().animationKeys() || []).some(k => /jit|jiggl|wiggl|rotat/i.test(String(k)));\n// Sans animation : sinon iOS ferait tourner l'icône sous les yeux\nfunction orienter(v, droite, modif) {\n  const c = v.layer(), b = v.bounds(), vue = !droite && !modif && !enModif(v) && Math.abs(b[2] - b[3]) < 1, T = cls(\"CATransaction\");\n  const t = vue ? QUART : PLAT, m = droite || vue ? DROIT : REDRESSE;\n  // une icône rendue à iOS : on n'enlève que notre quart de tour, pas ses propres effets\n  const bouge = droite ? proche(v.transform(), QUART) : !proche(v.transform(), t) && (vue || proche(v.transform(), QUART)), contenu = !proche(c.sublayerTransform(), m);\n  if (!droite && !vue) noter(\"icône redressée par son contenu : \" + b.slice(2).map(Math.round) + \" modification \" + !!lire(v, \"isEditing\") + \" animations \" + (c.animationKeys() || []).join());\n  if (!bouge && !contenu) return;\n  T.begin(); T.setDisableActions_(true);\n  try { if (bouge) v.setTransform_(t); if (contenu) c.setSublayerTransform_(m); } finally { T.commit(); }\n}\n// Une icône vient de changer de place : on la redresse tout de suite, avant qu'elle soit affichée\nfunction changeDePlace(v) {\n  if (!actif || !pose) return;\n  const p = v.superview(), i = redressees.findIndex(x => x.isEqual_(v));\n  if (p && p.isEqual_(pose.liste)) { orienter(v, false); if (i < 0) redressees.push(v); }\n  else if (i >= 0 && p) { orienter(v, true); redressees.splice(i, 1); }\n}\nfunction redresser() {\n  const garde = [];\n  for (const v of redressees) { const p = v.superview(); if (!p || !p.isEqual_(pose.liste)) orienter(v, true); else garde.push(v); }\n  redressees = garde;\n  const C = cls(\"SBIconView\");\n  for (const v of pose.liste.subviews()) {\n    if (!v.isKindOfClass_(C)) continue;\n    orienter(v, false);\n    if (!redressees.some(x => x.isEqual_(v))) redressees.push(v);\n  }\n}\n// À la fin de la fermeture d'une app, iOS remet sa vue à plat juste avant de la montrer : on la redresse dans le même instant\nfunction verifier() {\n  for (const v of redressees) { const p = v.superview(); if (p && p.isEqual_(pose.liste) && !proche(v.transform(), QUART) && !enModif(v)) orienter(v, false); }\n}\n// Pour comprendre à distance où iOS fait arriver une app qui se ferme : les mesures des trois premières fermetures\nlet etaitApp = false, fermetures = 0;\nconst arrondi = a => (a || []).map(x => +Number(x).toFixed(2)).join();\nfunction mesures(quand) {\n  const ic = pose.liste.subviews().filter(v => v.isKindOfClass_(cls(\"SBIconView\")));\n  const l = ic.map(v => arrondi(v.convertRect_toView_(v.bounds(), null)) + \" alpha \" + v.alpha() + (v.isHidden() ? \" caché\" : \"\")).join(\" | \"), haut = [];\n  for (let v = pose.support, i = 0; v && i < 12; v = v.superview(), i++) { const t = v.transform(), q = v.layer().sublayerTransform(); if (!proche(t, PLAT) || !proche(q, DROIT)) haut.push(genre(v) + \" \" + arrondi(t) + (proche(q, DROIT) ? \"\" : \" contenu \" + arrondi([q[0], q[5], q[12], q[13]]))); }\n  const autres = views(\"SBIconView\").concat(cls(\"SBIconImageView\") ? views(\"SBIconImageView\") : []).filter(v => { let n = 0; for (let q = v.superview(); q && n < 14; q = q.superview(), n++) if (/IconListView|DockView|Folder/.test(genre(q))) return false; return !!v.window(); });\n  log(\"DockDuo : fermeture\", fermetures, quand, \"- dock\", l, \"- zooms\", haut.join(\" ; \") || \"aucun\", \"- en vol\", autres.slice(0, 4).map(v => lignee(v) + \" \" + arrondi(v.convertRect_toView_(v.bounds(), null)) + \" \" + arrondi(v.transform())).join(\" | \") || \"rien\");\n}\nfunction guetterFermeture() {\n  if (fermetures >= 3) return;\n  const app = !surAccueil();\n  if (etaitApp && !app) {\n    fermetures++;\n    for (const d of [0.01, 0.12, 0.3, 0.6, 1]) after(d, () => { if (actif && pose) try { mesures(d + \" s\"); } catch (e) { noter(\"mesures : \" + e); } });\n    if (fermetures === 1) after(2, methodes);\n  }\n  etaitApp = app;\n}\nfunction methodes() {\n  for (const n of [\"SBFullScreenToHomeIconZoomSwitcherModifier\", \"SBFluidSwitcherViewController\", \"SBHomeScreenViewController\", \"SBIconController\", \"SBHomeScreenController\", \"SBIconView\", \"SBRootFolderView\"]) try {\n    const C = cls(n);\n    if (!C) { log(\"DockDuo : classe absente\", n); continue; }\n    const m = [...new Set((String(C.call(\"_shortMethodDescription\")).match(/[-+] \\([^)]*\\) ?[^;\\n]*/g) || []).map(x => x.replace(/\\s+/g, \" \")).filter(x => /icon.*(frame|center|scale|zoom|rect|position)|homeScreen.*(scale|frame)|(zoom|scale).*icon|iconImage.*alpha/i.test(x)))];\n    for (let i = 0; i < m.length && i < 60; i += 12) log(\"DockDuo :\", n, m.slice(i, i + 12).join(\" ; \"));\n    if (!m.length) log(\"DockDuo :\", n, \"rien\");\n  } catch (e) { log(\"DockDuo : méthodes de\", n, String(e)); }\n}\nfunction trouver() {\n  for (const r of views(\"SBRootFolderView\")) {\n    if (!r.window()) continue;\n    const dock = lire(r, \"dockView\"), liste = lire(r, \"dockListView\") || lire(dock, \"dockListView\");\n    if (dock && liste) return { racine: r, dock, liste };\n  }\n  return null;\n}\nconst adresse = v => (String(v).match(/0x[0-9a-f]+/i) || [])[0] || \"\";\nconst genre = v => (String(v).match(/^<([^:;> ]+)/) || [])[1] || \"?\";\nfunction lignee(v) { const n = []; for (let i = 0; v && i < 8; v = v.superview(), i++) n.push(genre(v)); return n.join(\" < \"); }\nfunction poser() {\n  const t = trouver();\n  if (!t) { noter(\"dock introuvable, nouvel essai dans une seconde\"); return; }\n  const { racine, dock, liste } = t, cadre = dock.frame(), b = racine.bounds(), parent = dock.superview();\n  pose = { parent };\n  const enFace = accueilEnFace();\n  pose = null;\n  if (!enFace) { noter(\"en attente d'une page d'accueil\"); return; }\n  if (dock.isHidden()) { noter(\"le dock d'origine est caché : désactivez iPad Dock, puis faites un respring\"); return; }\n  // le dock est dans la vue de l'accueil, ou dans une vue plein écran posée dedans (iPhone 14 Plus, iOS 27.0)\n  const pb = parent ? parent.bounds() : null;\n  if (!pb || Math.abs(pb[2] - b[2]) > 2 || Math.abs(pb[3] - b[3]) > 2 || Math.abs(pb[0]) > 2 || Math.abs(pb[1]) > 2) { noter(\"le dock est rangé ailleurs (\" + String(parent).slice(0, 60) + \"), rien n'a été changé\"); return; }\n  if (!dock.translatesAutoresizingMaskIntoConstraints()) { noter(\"le dock est attaché par des contraintes, rien n'a été changé\"); return; }\n  if (b[2] > b[3] || cadre[2] < W * 0.8 || cadre[1] + cadre[3] > H + 2) { noter(\"dock pas encore en place : \" + cadre.map(Math.round)); return; }\n  const support = cls(\"UIView\").alloc().init(), rang = parent.subviews().findIndex(v => v.isEqual_(dock));\n  const acces = parent.subviews().find(v => /ScrollAccessory/.test(genre(v))) || null;\n  if (!acces) noter(\"bouton Recherche introuvable, laissé en place\");\n  pose = { racine, parent, acces, dock, liste, cadre, fond: null, support, rang };\n  pose.fond = fondDe(dock);\n  log(\"DockDuo : dock\", cadre.map(Math.round).join(), \"- fond\", pose.fond.map(Math.round).join(), \"- rang\", rang, \"sur\", parent.subviews().length, \"- icônes\", liste.subviews().length, \"- contenu :\", dock.subviews().map(v => genre(v) + (v.isHidden() ? \" caché\" : \"\") + \" \" + v.alpha().toFixed(2)).join(\", \"));\n  log(\"DockDuo : vues\", lignee(dock), \"- voisines :\", parent.subviews().map(genre).join(\", \"), \"- accueil :\", racine.subviews().map(genre).join(\", \"));\n  placer();\n  parent.addSubview_(support);                             // au-dessus des pages, pour recevoir les touches\n  support.addSubview_(dock);\n  redresser();\n  grille(true);\n  essayerCercle();\n  essayerLoupe();\n}\nfunction retirer() {\n  const p = pose;\n  try { ranger(); } catch (e) { noter(\"Recherche : \" + e); }\n  pose = null;\n  for (const v of redressees) try { orienter(v, true); } catch (e) { noter(\"icône : \" + e); }\n  redressees = [];\n  if (!p) return;\n  const c = p.dock.viewWithTag_(TAG);\n  if (c) c.removeFromSuperview();\n  const g = p.dock.viewWithTag_(TAGL);\n  if (g) g.removeFromSuperview();\n  cercleFait = loupeFaite = \"\";\n  p.parent.insertSubview_atIndex_(p.dock, Math.max(0, p.rang));\n  p.dock.setFrame_(p.cadre);\n  p.support.removeFromSuperview();\n  p.racine.setNeedsLayout();\n}\n\n// ======== le cercle d'état ========\nconst CERCLE = 50, HEURE = 22, ECART = 14, TAG = 731500;\nlet cercleFait = \"\";\nconst cercleVoulu = () => !!pref(\"cercle\");\nconst entree = (d, nom) => { const e = lire(d, nom); return e && (!connait(e, \"isEnabled\") || e.isEnabled()) ? e : null; };\n// { avion, wifi : 0 à 3 ou -1, barres : 0 à 4 ou -1, texte : 5G, 4G… }\nfunction reseau() {\n  const r = { avion: false, wifi: -1, barres: -1, texte: \"\" };\n  for (const nom of [\"STUIStatusBar\", \"_UIStatusBar\"]) for (const b of cls(nom) ? views(nom) : []) {\n    const d = lire(b, \"currentAggregatedData\") || lire(b, \"currentData\");\n    if (!d) continue;\n    const a = entree(d, \"airplaneModeEntry\"), w = entree(d, \"wifiEntry\"), c = entree(d, \"cellularEntry\");\n    if (a) r.avion = true;\n    if (w && connait(w, \"displayValue\")) r.wifi = Math.max(r.wifi, Number(w.displayValue()));\n    if (c && connait(c, \"displayValue\")) r.barres = Math.max(r.barres, Number(c.displayValue()));\n    if (w || c || a) break;\n  }\n  if (r.wifi <= 0 && !r.avion && cls(\"STUIStatusBarStringView\")) for (const v of views(\"STUIStatusBarStringView\")) {\n    const t = String(lire(v, \"text\") || \"\").trim();\n    if (/^(5G\\+?|5G ?UW|5GE|LTE\\+?|4G\\+?|3G|H\\+?|EDGE|E|GPRS)$/.test(t)) { r.texte = t; break; }\n  }\n  return r;\n}\n// L'heure, au format de l'iPhone : 11:32 ou 1:48\nlet douze = null;\nfunction heure() {\n  if (douze === null) try { douze = /a/.test(String(cls(\"NSDateFormatter\").call(\"dateFormatFromTemplate:options:locale:\", \"j\", 0, cls(\"NSLocale\").currentLocale()))); } catch (e) { douze = false; noter(\"format de l'heure : \" + e); }\n  const d = new Date(), h = d.getHours();\n  return (douze ? h % 12 || 12 : String(h).padStart(2, \"0\")) + \":\" + String(d.getMinutes()).padStart(2, \"0\");\n}\n// Une couleur ou un tracé donné par son adresse (CGColor, CGPath) ne vit pas plus longtemps que son objet : sans cette liste, JavaScript peut le libérer\n// juste avant qu'iOS s'en serve, et SpringBoard plante.\nconst TENUS = [];\nconst tenir = x => { TENUS.push(x); if (TENUS.length > 400) TENUS.splice(0, 200); return x; };\nconst teinte = (h, a) => cls(\"UIColor\").call(\"colorWithRed:green:blue:alpha:\", (h >> 16) / 255, ((h >> 8) & 255) / 255, (h & 255) / 255, a);\nfunction arc(vue, de, a, epais, couleur) {\n  const c = CERCLE / 2, x = d => (d - 90) * Math.PI / 180, l = cls(\"CAShapeLayer\").layer();\n  l.setFrame_([0, 0, CERCLE, CERCLE]); l.setContentsScale_(3);\n  l.setPath_(tenir(cls(\"UIBezierPath\").bezierPathWithArcCenter_radius_startAngle_endAngle_clockwise_([c, c], c - 3, x(de), x(a), true)).CGPath());\n  l.setFillColor_(null); l.setStrokeColor_(tenir(couleur).CGColor()); l.setLineWidth_(epais); l.setLineCap_(\"round\");\n  vue.layer().addSublayer_(l);\n}\n// Un cercle ou une capsule d'un autre tweak (DuoBar de 34306, DuoBar Ring et Capsule de Lober26…) : une vue simple, marquée, ajoutée à droite de la barre d'état\nconst MARQUES = [0x44554F, 26083200, 73812041];             // DuoBar ; DuoBar Ring et Capsule ; Volt Capsule\nconst barreDe = f => { const b = f.superview(); return b && /^STUIStatusBar$/.test(genre(b)) ? b : f; };\nfunction ailleurs() {\n  const visible = v => { const b = v.bounds(); return !v.isHidden() && v.alpha() > 0.05 && b[2] >= 18 && b[2] <= 110 && b[3] >= 14 && b[3] <= 60; };\n  for (const f of barresAccueil()) {\n    const barre = barreDe(f);\n    for (const t of MARQUES) { const v = barre.viewWithTag_(t); if (v && visible(v)) return v; }\n    for (const h of barre.isEqual_(f) ? [f] : [f, barre]) for (const v of h.subviews())\n      if (genre(v) === \"UIView\" && v.tag() && visible(v) && v.center()[0] > W * 0.5 && (v.subviews().length || (v.layer().sublayers() || []).length)) return v;\n  }\n  return null;\n}\n// Sa copie, à la place de notre cercle. Un simple reflet (_UIPortalView) reste vide : la barre d'état est masquée, et dans une autre fenêtre.\n// On relit donc ses vues et ses calques, et on les redessine dans le dock ; la copie est refaite dès que l'original change.\nconst estUn = (o, nom) => { const C = cls(nom); return !!C && o.isKindOfClass_(C); };\nconst reprendre = (de, vers, noms) => { for (const n of noms) if (connait(de, n)) { const x = de.call(n); if (x !== null && x !== undefined) vers.call(\"set\" + n[0].toUpperCase() + n.slice(1) + \":\", x); } };\nconst ALLURE = [\"backgroundColor\", \"cornerRadius\", \"masksToBounds\", \"borderWidth\", \"borderColor\", \"opacity\"];\nconst TRAIT = [\"path\", \"strokeColor\", \"lineWidth\", \"lineCap\", \"lineJoin\", \"strokeStart\", \"strokeEnd\", \"lineDashPattern\", \"fillRule\"];\nfunction animations(de, vers) { for (const k of de.animationKeys() || []) { const a = de.animationForKey_(k); if (a && Number(lire(a, \"repeatCount\")) > 50) vers.addAnimation_forKey_(a, k); } }\nfunction copierCalque(c, suite) {\n  const genreC = [\"CAShapeLayer\", \"CAGradientLayer\"].find(n => estUn(c, n)) || \"CALayer\", n = cls(genreC).layer();\n  reprendre(c, n, [\"anchorPoint\", \"bounds\", \"position\", \"affineTransform\", \"contentsScale\"]);\n  reprendre(c, n, ALLURE);\n  if (genreC === \"CAShapeLayer\") { n.setFillColor_(c.fillColor()); reprendre(c, n, TRAIT); }\n  else if (genreC === \"CAGradientLayer\") reprendre(c, n, [\"colors\", \"locations\", \"startPoint\", \"endPoint\"]);\n  else reprendre(c, n, [\"contents\", \"contentsGravity\", \"contentsRect\"]);\n  suite.n++;\n  if (c.mask()) n.setMask_(copierCalque(c.mask(), suite));\n  for (const x of c.sublayers() || []) if (!x.isHidden() && suite.n < 150) n.addSublayer_(copierCalque(x, suite));\n  animations(c, n);\n  return n;\n}\nfunction copierVue(v, suite) {\n  const genreV = [\"UILabel\", \"UIImageView\"].find(n => estUn(v, n)) || \"UIView\", n = cls(genreV).alloc().init(), c = v.layer(), d = n.layer();\n  n.setUserInteractionEnabled_(false);\n  reprendre(v, n, [\"bounds\", \"center\", \"transform\", \"alpha\", \"contentMode\", \"tintColor\"]);\n  reprendre(c, d, ALLURE.slice(0, 5));\n  suite.n++;\n  if (genreV === \"UILabel\") reprendre(v, n, [\"font\", \"text\", \"textColor\", \"textAlignment\", \"numberOfLines\", \"adjustsFontSizeToFitWidth\", \"minimumScaleFactor\"]);\n  else {\n    if (genreV === \"UIImageView\") { if (v.image()) n.setImage_(v.image()); else reprendre(c, d, [\"contents\"]); }\n    const filles = v.subviews();\n    for (const x of c.sublayers() || []) {\n      if (x.isHidden() || suite.n >= 150) continue;\n      const f = filles.find(y => y.layer().isEqual_(x));\n      if (f) n.addSubview_(copierVue(f, suite)); else if (genreV === \"UIView\") d.addSublayer_(copierCalque(x, suite));\n    }\n  }\n  if (c.mask()) d.setMask_(copierCalque(c.mask(), suite));\n  animations(c, d);\n  return n;\n}\n// Ce qui se voit d'une vue, en une phrase : si elle change, la copie est à refaire\nfunction empreinte(v) {\n  const l = [adresse(v)];\n  const calque = c => { if (l.length > 400) return; l.push(adresse(c), c.isHidden() ? 0 : 1, c.opacity(), c.bounds().map(Math.round), c.position().map(Math.round), estUn(c, \"CAShapeLayer\") ? [adresse(c.path()), c.strokeEnd(), adresse(c.strokeColor()), adresse(c.fillColor())] : \"\"); for (const x of c.sublayers() || []) calque(x); };\n  const vue = x => { if (l.length > 600) return; if (estUn(x, \"UILabel\")) l.push(String(x.text()), String(x.textColor())); else if (estUn(x, \"UIImageView\")) l.push(adresse(x.image()), String(x.tintColor())); for (const y of x.subviews()) vue(y); };\n  calque(v.layer()); vue(v);\n  return l.join();\n}\nfunction copier(vue, source) {\n  const b = source.bounds(), k = Math.min(CERCLE / b[3], (b[2] > b[3] * 1.5 ? 76 : CERCLE) / b[2]), suite = { n: 0 }, p = copierVue(source, suite);\n  if (suite.n < 2) throw \"rien à copier\";\n  p.setTransform_([1, 0, 0, 1, 0, 0]); p.setAlpha_(1);\n  p.setBounds_([b[0], b[1], b[2], b[3]]); p.setCenter_([CERCLE / 2, CERCLE / 2]); p.setTransform_([k, 0, 0, k, 0, 0]);\n  vue.addSubview_(p);\n  noter(\"cercle d'un autre tweak : marque \" + source.tag() + \", \" + b[2] + \" x \" + b[3] + \", \" + suite.n + \" éléments copiés\");\n}\nfunction dessiner(vue, r, charge, branche, texte, autre) {\n  const t = cls(\"UILabel\").alloc().init();\n  t.setFrame_([-15, -HEURE, CERCLE + 30, 18]); t.setText_(texte); t.setTextAlignment_(1); t.setTextColor_(teinte(0xffffff, 1));\n  t.setFont_(cls(\"UIFont\").call(\"monospacedDigitSystemFontOfSize:weight:\", 15, 0.3));\n  vue.addSubview_(t);\n  if (autre) { copier(vue, autre); return; }\n  const DEBUT = -138, TOUR = 276, niveau = Math.max(0, Math.min(1, charge));\n  arc(vue, DEBUT, DEBUT + TOUR, 4, teinte(0xffffff, 0.3));\n  if (niveau > 0.01) arc(vue, DEBUT, DEBUT + TOUR * niveau, 4, teinte(branche ? 0x30d158 : niveau <= 0.2 ? 0xff453a : 0xffffff, 1));\n  // les quatre points de réception, dans l'ouverture du bas\n  for (let i = 0; i < 4; i++) {\n    const a = (207 - i * 18) * Math.PI / 180, x = CERCLE / 2 + Math.sin(a) * (CERCLE / 2 - 3), y = CERCLE / 2 - Math.cos(a) * (CERCLE / 2 - 3), p = cls(\"UIView\").alloc().init();\n    p.setFrame_([x - 2, y - 2, 4, 4]); p.layer().setCornerRadius_(2); p.setBackgroundColor_(teinte(0xffffff, !r.avion && i < r.barres ? 1 : 0.3));\n    vue.addSubview_(p);\n  }\n  if (r.texte) {\n    const e = cls(\"UILabel\").alloc().init();\n    e.setFrame_([6, CERCLE / 2 - 9, CERCLE - 12, 18]); e.setText_(r.texte); e.setTextAlignment_(1); e.setTextColor_(teinte(0xffffff, 1));\n    e.setFont_(cls(\"UIFont\").call(\"systemFontOfSize:weight:\", r.texte.length > 3 ? 10 : 13, 0.4));\n    vue.addSubview_(e);\n    return;\n  }\n  const nom = r.wifi > 0 ? \"wifi\" : r.avion ? \"airplane\" : r.barres >= 0 ? \"antenna.radiowaves.left.and.right\" : \"wifi.slash\", U = cls(\"UIImage\");\n  let image = null;\n  if (nom === \"wifi\") try { image = U.call(\"systemImageNamed:variableValue:withConfiguration:\", nom, Math.min(1, r.wifi / 3), null); } catch (e) { noter(\"wifi : \" + e); }\n  image = image || U.systemImageNamed_(nom);\n  const v = cls(\"UIImageView\").alloc().init();\n  v.setContentMode_(1); v.setImage_(image); v.setTintColor_(teinte(0xffffff, 1)); v.setFrame_([CERCLE / 2 - 10, CERCLE / 2 - 10, 20, 20]);\n  vue.addSubview_(v);\n}\n// Le cercle est rangé dans le dock, pour partir et revenir avec lui ; il est donc redressé et remis à sa taille\nfunction cercle() {\n  const ancien = pose.dock.viewWithTag_(TAG);\n  if (!cercleVoulu()) { if (ancien) ancien.removeFromSuperview(); cercleFait = \"\"; return; }\n  const a = cls(\"UIDevice\").currentDevice();\n  a.setBatteryMonitoringEnabled_(true);\n  const r = reseau(), charge = Number(a.batteryLevel()), branche = Number(a.batteryState()) >= 2, m = mesurer(), f = pose.fond, texte = heure();\n  let autre = null, aspect = \"\";\n  try { autre = ailleurs(); if (autre) aspect = empreinte(autre); } catch (e) { autre = null; noter(\"autre cercle : \" + e); }\n  const cle = JSON.stringify(autre ? [texte, aspect, m.s, pose.fond] : [texte, r, Math.round(charge * 100), branche, m.s, pose.fond]);\n  if (ancien && cle === cercleFait) return;\n  cercleFait = cle;\n  if (ancien) ancien.removeFromSuperview();\n  const v = cls(\"UIView\").alloc().init(), k = 1 / m.s;\n  v.setTag_(TAG); v.setUserInteractionEnabled_(false);\n  v.setBounds_([0, 0, CERCLE, CERCLE]);\n  v.setCenter_([f[0] + f[2] / 2 + (-m.haut / 2 - ECART - CERCLE / 2) * k, f[1] + f[3] / 2]);\n  v.setTransform_([0, -k, k, 0, 0, 0]);\n  const o = v.layer(); o.setShadowColor_(tenir(teinte(0, 1)).CGColor()); o.setShadowOpacity_(0.25); o.setShadowRadius_(3); o.setShadowOffset_([0, 0]);\n  try { dessiner(v, r, charge, branche, texte, autre); }\n  catch (e) { if (!autre) throw e; noter(\"copie : \" + e); for (const x of v.subviews()) x.removeFromSuperview(); dessiner(v, r, charge, branche, texte, null); }\n  pose.dock.addSubview_(v);\n  noter(\"cercle : \" + JSON.stringify(r) + \" \" + charge);\n}\nconst essayerCercle = () => { try { cercle(); } catch (e) { noter(\"cercle : \" + e); } };\n\n// ======== la loupe ========\n// Le rond en verre n'est qu'un dessin, rangé dans le dock. Le vrai bouton « Recherche » d'iOS est posé dessus, presque invisible : c'est lui qui reçoit le toucher.\nconst TAGL = 731501, PRESQUE = 0.02, DUREE = 1300;\nlet porte = null, pause = 0, loupeFaite = \"\", pages = 1, defile = 0, glisse = null;\nconst loupeVoulue = () => !!pref(\"loupe\") && (!pose || !!pose.acces);\n// La pastille elle-même (SBHSearchPillView), et sa place dans la vue de l'accueil : [x, y, largeur, hauteur]\nconst vuePastille = a => a.subviews().find(v => /SearchPill/.test(genre(v))) || null;\nfunction pastille() {\n  const a = pose.acces, f = a.frame(), v = vuePastille(a);\n  if (!v) return f;\n  const r = v.convertRect_toView_(v.bounds(), a), b = a.bounds();\n  return r[2] > 30 && r[3] > 15 ? [f[0] + r[0] - b[0], f[1] + r[1] - b[1], r[2], r[3]] : f;\n}\n// Un masque vide : la vue ne se voit plus, verre compris, mais elle reçoit toujours le toucher. Il la suit même quand iOS la reprend pour ouvrir ou fermer la recherche\nfunction invisible(v, oui) {\n  const c = v.layer(), deja = !!c.mask();\n  if (deja === oui) return;\n  if (!oui) { c.setMask_(null); return; }\n  const m = cls(\"CALayer\").layer();\n  m.setFrame_([0, 0, 0, 0]);\n  c.setMask_(m);\n}\n// Le verre d'iOS ignore la transparence et les masques : il faut l'éteindre lui-même, et empêcher iOS de le rallumer\nlet verreBloque = null;\nconst avecVerre = a => { const l = [a]; for (const v of a.subviews()) l.push(v, ...v.subviews()); return l.slice(0, 24); };\nfunction eteindreVerre(a) {\n  const C = \"SBFolderScrollAccessoryView\", S = \"setShowsGlassBackground:\";\n  if (!verreBloque && connait(a, S)) { a.setShowsGlassBackground_(false); verreBloque = always(C, S, 0); noter(\"verre de Recherche éteint\"); }\n  const E = cls(\"UIVisualEffectView\");\n  for (const v of avecVerre(a)) {\n    if (lire(v, \"sbh_hasGlass\") && connait(v, \"sbh_removeGlass\")) { v.sbh_removeGlass(); noter(\"verre retiré de \" + genre(v)); }\n    if (E && v.isKindOfClass_(E) && v.effect()) { v.setEffect_(null); noter(\"effet retiré de \" + genre(v)); }\n  }\n}\nfunction rallumerVerre(a) {\n  if (typeof verreBloque === \"function\") { verreBloque(false); a.setShowsGlassBackground_(true); }\n  verreBloque = null;\n  const r = pose ? pose.racine : null;\n  if (connait(r, \"updatePageControlConfiguration\")) r.updatePageControlConfiguration();\n}\n// Pour comprendre à distance comment iOS reçoit le toucher\nfunction decrire(a) {\n  const U = cls(\"UIControl\");\n  return avecVerre(a).map(v => genre(v) + (U && v.isKindOfClass_(U) ? \" [bouton]\" : \"\") + ((v.gestureRecognizers() || []).length ? \" [\" + v.gestureRecognizers().map(genre).join(\"+\") + \"]\" : \"\")).join(\", \");\n}\nfunction dessinerLoupe() {\n  const ancien = pose.dock.viewWithTag_(TAGL);\n  if (!loupeVoulue()) { if (ancien) ancien.removeFromSuperview(); loupeFaite = \"\"; return; }\n  const m = mesurer(), f = pose.fond, cle = [m.s, m.haut, f].join();\n  if (ancien && cle === loupeFaite) return;\n  loupeFaite = cle;\n  if (ancien) ancien.removeFromSuperview();\n  const v = cls(\"UIView\").alloc().init(), k = 1 / m.s;\n  v.setTag_(TAGL); v.setUserInteractionEnabled_(false);\n  v.setBounds_([0, 0, CERCLE, CERCLE]);\n  v.setCenter_([f[0] + f[2] / 2 + (m.haut / 2 + ECART + CERCLE / 2) * k, f[1] + f[3] / 2]);\n  v.setTransform_([0, -k, k, 0, 0, 0]);\n  try {\n    const g = cls(\"UIVisualEffectView\").alloc().initWithEffect_(cls(\"UIGlassEffect\").effectWithStyle_(0));\n    g.setFrame_([0, 0, CERCLE, CERCLE]); g.setCornerConfiguration_(cls(\"UICornerConfiguration\").capsuleConfiguration()); g.setUserInteractionEnabled_(false);\n    v.addSubview_(g);\n  } catch (e) { noter(\"verre : \" + e); v.setBackgroundColor_(teinte(0x808080, 0.35)); v.layer().setCornerRadius_(CERCLE / 2); }\n  const i = cls(\"UIImageView\").alloc().init();\n  i.setContentMode_(1); i.setImage_(cls(\"UIImage\").systemImageNamed_(\"magnifyingglass\")); i.setTintColor_(teinte(0xffffff, 1)); i.setFrame_([CERCLE / 2 - 11, CERCLE / 2 - 11, 22, 22]);\n  v.addSubview_(i);\n  pose.dock.addSubview_(v);\n}\nfunction ranger() {\n  if (!porte) return;\n  const p = porte;\n  porte = null;\n  invisible(p.acces, false);\n  rallumerVerre(p.acces);\n  const v = vuePastille(p.acces);\n  if (v) invisible(v, false);\n  p.parent.insertSubview_atIndex_(p.acces, Math.max(0, p.rang));\n  p.vue.removeFromSuperview();\n}\nfunction loupe() {\n  if (!pose) return;\n  dessinerLoupe();\n  if (!loupeVoulue()) { ranger(); return; }\n  if (!porte) {\n    const vue = cls(\"UIView\").alloc().init(), rang = pose.parent.subviews().findIndex(v => v.isEqual_(pose.acces));\n    if (rang < 0) { noter(\"bouton Recherche rangé ailleurs, laissé en place\"); pose.acces = null; dessinerLoupe(); placer(); return; }\n    porte = { vue, rang, acces: pose.acces, parent: pose.parent, cle: \"\" };\n    log(\"DockDuo : bouton Recherche\", pose.acces.frame().map(Math.round).join(), \"- pastille\", pastille().map(Math.round).join(), \"- contenu :\", decrire(pose.acces));\n    pose.parent.addSubview_(vue);\n    vue.addSubview_(pose.acces);\n  }\n  // pendant la recherche, iOS se sert du bouton pour son animation : on ne le reprend qu'une fois rendu à l'accueil\n  const q = porte.acces.superview();\n  if (Date.now() < pause) return;\n  if (!q || !q.isEqual_(porte.vue)) {\n    noter(\"bouton Recherche utilisé par iOS, rangé dans \" + lignee(q));\n    if (q && !q.isEqual_(pose.parent)) return;\n    porte.vue.addSubview_(porte.acces);\n  }\n  // pendant le défilement entre plusieurs pages, iOS y montre les points : on le laisse à sa place\n  const points = pages > 1 && Date.now() - defile < DUREE, r = points ? porte.acces.frame() : pastille();\n  if (!(r[2] > 10 && r[3] > 10)) return;\n  const mot = vuePastille(porte.acces);\n  if (mot) invisible(mot, true);                            // le mot « Recherche » ne doit pas revenir avec les points\n  invisible(porte.acces, !points);\n  eteindreVerre(porte.acces);\n  const m = mesurer(), cle = [points, r.map(x => x.toFixed(1)), m.x, m.y, m.haut].join();\n  if (cle === porte.cle) return;\n  porte.cle = cle;\n  porte.vue.setTransform_(points ? [1, 0, 0, 1, 0, 0] : [CERCLE / r[2], 0, 0, CERCLE / r[3], 0, 0]);\n  porte.vue.setBounds_(r);\n  // comme sur l'iPhone Duo : les points tout en bas, centrés sous les icônes et non sur l'écran\n  const cote = MARGE + m.large + BORD;\n  porte.vue.setCenter_(points ? [(agauche() ? W - BORD + cote : W - cote + BORD) / 2, H - 40] : [m.x, m.y + m.haut / 2 + ECART + CERCLE / 2]);\n  porte.vue.setAlpha_(points ? 1 : PRESQUE);\n}\n// Juste avant l'ouverture de la recherche : le bouton retourne au milieu de l'écran, pour que la barre en parte comme d'habitude\nfunction avantRecherche(c) {\n  if (!actif || !pose || !porte || pause > Date.now() || !loupeVoulue() || !c.isDescendantOfView_(porte.acces)) return;\n  const q = porte.acces.superview();\n  if (!q || !q.isEqual_(porte.vue)) return;\n  const r = porte.acces.frame();\n  noter(\"recherche ouverte par \" + genre(c));\n  pause = Date.now() + 1200;\n  porte.cle = \"\";\n  porte.vue.setTransform_(PLAT); porte.vue.setBounds_(r); porte.vue.setCenter_([r[0] + r[2] / 2, r[1] + r[3] / 2]);\n}\nconst essayerLoupe = () => { try { loupe(); } catch (e) { noter(\"loupe : \" + e); } };\nfunction guetterDefilement() {\n  if (!porte || pages < 2) return;\n  const d = pose.parent.subviews().find(v => connait(v, \"contentOffset\"));\n  if (!d) return;\n  const x = d.contentOffset()[0];\n  if (glisse !== null && Math.abs(x - glisse) > 1) { const debut = Date.now() - defile > DUREE; defile = Date.now(); if (debut) essayerLoupe(); }\n  glisse = x;\n}\n\n// ======== les icônes d'état du haut ========\n// Sur l'accueil, la barre d'état est masquée : le cercle donne déjà l'heure, le réseau et la batterie. Les apps et l'écran verrouillé gardent la leur.\nlet masquees = [];\nfunction surAccueil() {\n  const a = cls(\"UIApplication\").sharedApplication(), q = [\"sb_frontmostApplication\", \"_accessibilityFrontMostApplication\"].find(x => connait(a, x));\n  const app = q ? a.call(q) : null, L = cls(\"SBLockScreenManager\"), m = L ? lire(L, \"sharedInstanceIfExists\") || lire(L, \"sharedInstance\") : null;\n  return (!app || String(app.bundleIdentifier()) === \"com.apple.springboard\") && !(m && lire(m, \"isUILocked\"));\n}\nconst AILLEURS = /Application|Scene(View|Host)|Switcher|Deck|CoverSheet|^CS|^CCUI|ControlCenter|Notification/;\nfunction barresAccueil() {\n  return views(\"STUIStatusBarForegroundView\").filter(f => {\n    const b = f.bounds();\n    if (!f.window() || b[2] < W * 0.9 || b[2] > W + 2) return false;\n    for (let v = f, i = 0; v && i < 14; v = v.superview(), i++) if (AILLEURS.test(genre(v))) return false;\n    noter(\"barre d'état de l'accueil : \" + lignee(f));\n    return true;\n  });\n}\nfunction rendreBarres() { for (const f of masquees.splice(0)) try { f.layer().setMask_(null); } catch (e) { noter(\"barre d'état : \" + e); } }\nfunction barres() {\n  if (!pose || !actif || !cercleVoulu() || !pref(\"icones\") || !surAccueil()) { rendreBarres(); return; }\n  if (masquees.length && masquees.every(f => f.window() && f.layer().mask())) return;\n  rendreBarres();\n  for (const f of barresAccueil()) {\n    const m = cls(\"CALayer\").layer();                       // un masque vide : rien ne se voit\n    m.setFrame_([0, 0, 0, 0]);\n    const barre = barreDe(f);\n    barre.layer().setMask_(m);\n    masquees.push(barre);\n  }\n  if (!masquees.length) noter(\"barre d'état de l'accueil introuvable : \" + views(\"STUIStatusBarForegroundView\").map(lignee).join(\" | \"));\n}\nconst essayerBarres = () => { try { barres(); } catch (e) { noter(\"barre d'état : \" + e); } };\n\n// ======== la grille de l'accueil ========\nconst marges = {};                                         // les marges d'iOS, par configuration\n// Un grand widget prend toute la largeur : sa page doit être réduite pour laisser la place au dock. Les autres gardent de grandes icônes\nfunction aDesWidgets(l) {\n  const C = cls(\"SBWidgetIcon\"), i = lire(l, \"icons\") || lire(lire(l, \"model\"), \"icons\") || l.subviews().map(v => lire(v, \"icon\")).filter(x => x);\n  return !!C && i.some(x => x.isKindOfClass_(C));\n}\nfunction grille(vraiment) {\n  const m = vraiment ? mesurer() : null;\n  let faites = 0, vues = 0;\n  for (const l of views(\"SBIconListView\")) try {\n    if (!/^SBIconLocationRoot/.test(String(l.iconLocation() || \"\"))) continue;\n    if (![\"setAdditionalLayoutInsets:\", \"additionalLayoutInsets\", \"setIconContentScale:\", \"iconContentScale\", \"layoutIconsNow\"].every(s => connait(l, s))) { noter(\"la grille ne peut pas être resserrée sur cette version d'iOS\"); return; }\n    vues++;\n    let plus = [0, 0, 0, 0], taille = 1;\n    if (vraiment) {\n      const c = lire(lire(l, \"layout\"), \"layoutConfiguration\"), i = c && connait(c, \"portraitLayoutInsets\") ? c.portraitLayoutInsets() : null;\n      if (!i) { noter(\"marges de la grille introuvables\"); return; }\n      const g = i[1], d = i[3], place = MARGE + m.large + BORD;                                  // la place du dock\n      taille = Math.max(0.6, Math.min(1, (W - place - BORD) / (W - g - d)));\n      const choisie = nombre(\"icone\", 75, 100, 100) / 100;\n      taille = aDesWidgets(l) ? Math.min(taille, choisie) : choisie;\n      // « Center » : au milieu de l'ensemble cercle, dock et loupe ; 14 points de plus en bas pour le nom des apps\n      // l'ancien dock, et Recherche si elle est sous le dock, laissent de la place en bas : les icônes peuvent y descendre\n      const jeu = Math.max(0, loupeVoulue() ? i[2] - 70 : Math.min(50, i[2] - 70)), ou = String(pref(\"grille\"));\n      const bas = Math.round(/^Bottom/.test(ou) ? jeu : /^Center/.test(ou) ? Math.max(0, Math.min(jeu, m.milieu - (i[0] + H - i[2] + 14) / 2)) : 0);\n      plus = agauche() ? [bas, place - g, -bas, BORD - d] : [bas, BORD - g, -bas, place - d];\n      noter(\"grille : marges d'iOS \" + i.map(x => x.toFixed(1)) + \" - ajout \" + plus.map(x => x.toFixed(1)) + \" - taille \" + taille.toFixed(3));\n    }\n    if (proche(l.additionalLayoutInsets(), plus) && Math.abs(l.iconContentScale() - taille) < 0.001) continue;\n    l.setAdditionalLayoutInsets_(plus);\n    l.setIconContentScale_(taille);\n    l.layoutIconsNow();\n    faites++;\n  } catch (e) { noter(\"grille : \" + e); }\n  if (vues) pages = vues;\n  if (faites) noter(\"pages resserrées : \" + faites);\n}\n\n// ======== suivi ========\n// iOS pousse le dock sur le côté avec la page Bibliothèque : une fois tourné, il partirait vers le haut ou le bas.\n// Sa place de repos est donc celle qu'il a quand une page d'accueil est bien en face ; ailleurs, il s'efface.\nfunction accueilEnFace() {\n  for (const l of views(\"SBIconListView\")) {\n    if (!/^SBIconLocationRoot/.test(String(l.iconLocation() || \"\")) || !l.window()) continue;\n    const r = l.convertRect_toView_(l.bounds(), pose.parent);\n    if (Math.abs(r[0] + r[2] / 2 - W / 2) < 3) return true;\n  }\n  return false;\n}\nfunction suivreAccueil() {\n  const f = pose.dock.frame();\n  if (f.every((x, i) => Math.abs(x - pose.cadre[i]) < 1) || f[1] + f[3] > H + 2 || !accueilEnFace()) return;\n  log(\"DockDuo : place du dock\", pose.cadre.map(Math.round).join(), \"->\", f.map(Math.round).join());\n  pose.cadre = f; pose.fond = fondDe(pose.dock);\n  placer(); essayerCercle(); essayerLoupe();\n}\nfunction effacer() {\n  if (!actif || !pose) return;\n  try {\n    guetterDefilement(); verifier(); guetterFermeture();\n    const d = Math.abs(pose.dock.frame()[0] - pose.cadre[0]), a = d < 1 ? 1 : Math.max(0, 1 - d / 140);\n    if (Math.abs(pose.support.alpha() - a) > 0.02) pose.support.setAlpha_(a);\n    if (porte && porte.vue.isHidden() !== a < 0.5) porte.vue.setHidden_(a < 0.5);\n  } catch (e) { noter(\"effacement : \" + e); }\n}\nfunction suivre() {\n  if (!actif) return;\n  try {\n    if (pose && !pose.dock.window()) { noter(\"l'accueil a été refait\"); const p = pose; if (porte) { porte.vue.removeFromSuperview(); porte = null; } pose = null; redressees = []; p.support.removeFromSuperview(); }\n    if (!pose) poser();\n    if (!pose) return;\n    const s = pose.dock.superview();\n    if (!s || !s.isEqual_(pose.support)) { noter(\"iOS a repris le dock\"); pose.support.addSubview_(pose.dock); }\n    suivreAccueil();\n    if (porte) eteindreVerre(porte.acces);\n    if (porte) { const q = porte.acces.superview(); if (!porte.cle || !q || !q.isEqual_(porte.vue)) essayerLoupe(); }\n    redresser();\n  } catch (e) { noter(\"suivi : \" + e); }\n}\nfunction demarrer() {\n  // iOS n'agrandit ou ne réduit les icônes d'une page que si cette question répond oui ; à la taille 1 cela ne change rien\n  if (cls(\"SBIconListViewLayoutMetrics\")) echelles = always(\"SBIconListViewLayoutMetrics\", \"adjustedIconContentScaleToFit\", 1);\n  suivre();\n  every(0.5, suivre);\n  every(0.15, effacer);\n  every(0.3, essayerBarres);\n  const h = [\"didMoveToSuperview\", \"didMoveToWindow\"].map(m => !!hook(\"SBIconView\", m, (v, orig) => { orig(); try { changeDePlace(v); } catch (e) { noter(\"déplacement : \" + e); } }));\n  // le doigt se lève sur la loupe ; iOS replace les icônes du dock ; l'accueil passe en modification\n  h.push(!!hook(\"UIControl\", \"sendAction:to:forEvent:\", (c, orig, a, b, e) => { if (porte) try { avantRecherche(c); } catch (x) { noter(\"recherche : \" + x); } return orig(a, b, e); }));\n  h.push(!!hook(\"SBIconListView\", \"layoutIconsNow\", (l, orig) => { orig(); if (actif && pose && l.isEqual_(pose.liste)) try { redresser(); } catch (e) { noter(\"dock replacé : \" + e); } }));\n  h.push(!!hook(\"SBIconView\", \"setEditing:animated:\", (v, orig, oui, anime) => { if (actif && pose && oui) try { const p = v.superview(); if (p && p.isEqual_(pose.liste)) orienter(v, false, true); } catch (e) { noter(\"modification : \" + e); } return orig(oui, anime); }));\n  // les méthodes par lesquelles iOS remontre une icône après un zoom\n  for (const m of [\"setIconImageAlpha:\", \"setIconImageAndAccessoryAlpha:\", \"setIconAccessoryAlpha:\"]) h.push(!!hook(\"SBIconView\", m, (v, orig, a) => { orig(a); if (actif && pose) try { const p = v.superview(); if (p && p.isEqual_(pose.liste)) orienter(v, false); } catch (e) { noter(\"retour d'une icône : \" + e); } }));\n  log(\"DockDuo : crochets\", h.join(\" \"));\n  every(2, () => { if (actif && pose) { grille(true); essayerCercle(); essayerLoupe(); } });\n}\nonPrefs(() => { if (actif && pose) try { placer(); redresser(); grille(true); essayerCercle(); essayerLoupe(); essayerBarres(); } catch (e) { noter(\"réglages : \" + e); } });\nonSwitch(etat => {\n  actif = etat; avertis = {};\n  try { if (etat) { suivre(); if (pose) { grille(true); essayerCercle(); } } else { retirer(); rendreBarres(); grille(false); log(\"DockDuo : dock d'origine remis\"); } } catch (e) { noter(\"interrupteur : \" + e); }\n});\nafter(4, demarrer);                                       // laisse l'injection se terminer\n",
       "iconData": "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"
     },
     {
@@ -2262,7 +2262,7 @@
       "description": "Android-style back gesture for iOS. Swipe in from either screen edge and the Material 3 Expressive cookie follows your finger; let go to go back. Long-press any app on the Home Screen and tap Inject Backdrop to add the gesture to that app through JinSB. / Твик для жестов на iOS 27. / 适用于 iOS 27 手势的插件。",
       "section": "Gestures",
       "file": "https://vityaig1.github.io/VityaRepo/repo/packages/com.vityaig1.backdrop-1.0.json",
-      "sha256": "2456c9b488d91d457e85653a58dd3c9c13669f8e5f98b94e9d3dd08642db8052",
+      "sha256": "b476d800d943f6c8a7f47bea746fa2c49a44cf800913b0e1130a50df9aaaf253",
       "icon": "https://vityaig1.github.io/VityaRepo/repo/icons/com.vityaig1.backdrop.png"
     },
     {
@@ -4452,12 +4452,12 @@
     {
       "id": "com.skylo.dynamicnotch",
       "name": "Dynamic Notch",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "author": "Skylo",
       "description": "A Dynamic Island for iPhones with a notch. The notch grows to show your music, the volume, charging, the silent switch, Face ID, the flashlight, timers and connected headphones, in every app. / Твик для системы на iOS 27. / 适用于 iOS 27 系统的插件。",
       "section": "System",
-      "file": "https://jinsb.mommy.wiki/packages/com.skylo.dynamicnotch-0.4.3.json",
-      "sha256": "0b40d87e0975bcbe4d1d8f439031734aa9f7918b1b4b905fdd43b1950514144c",
+      "file": "https://jinsb.mommy.wiki/packages/com.skylo.dynamicnotch-0.4.4.json",
+      "sha256": "54a93f90894bfdc7a92d50402224d96e71b0734930285b9d5415657d670dbf71",
       "icon": "https://jinsb.mommy.wiki/icons/com.skylo.dynamicnotch.png"
     },
     {
@@ -5198,6 +5198,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.dockshadow.png"
     },
     {
+      "id": "com.exlon360.neonwavedock",
+      "name": "Dock 霓虹波浪 · NeonWaveDock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Neonwavedock tweak for 04 程序坞与多任务 on iOS 27. / Твик Neonwavedock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Neonwavedock 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.neonwavedock-1.0.0-zh1.json?v=62a12857",
+      "sha256": "62a128577f6b75113007b4404ba5adaa22d6e750630459e033332df690f7ddba",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.neonwavedock.png"
+    },
+    {
       "id": "com.cyanide.dockiconcount",
       "name": "Dock图标数量 · Dock Icon Count",
       "version": "1.0.0-zh1",
@@ -5559,6 +5570,18 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.smash.leytv.infinite.png"
     },
     {
+      "id": "com.zoeee1125.linelite",
+      "name": "LINE 去广告精简 · LINE Lite",
+      "version": "1.0-zh1",
+      "author": "zoeee1125 · 007over汉化",
+      "description": "Linelite tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Linelite для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Linelite 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.zoeee1125.linelite-1.0-zh1.json?v=39d1d3a7",
+      "sha256": "39d1d3a7cd0fec9d57c734b3170237591f7b7f5ab0d683bfcada3af109689d61",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.zoeee1125.linelite.png",
+      "app": "jp.naver.line"
+    },
+    {
       "id": "com.xiaofan.milkywayplus",
       "name": "MilkyWay 优化 · MilkyWay Plus",
       "version": "1.0.3",
@@ -5606,6 +5629,18 @@
       "app": "com.tencent.mqq"
     },
     {
+      "id": "com.potato.qqmusicdownload",
+      "name": "QQ音乐下载 · QQ Music Download",
+      "version": "1.0",
+      "author": "potato",
+      "description": "Qqmusicdownload tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Qqmusicdownload для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Qqmusicdownload 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.qqmusicdownload-1.0.json?v=58629cd5",
+      "sha256": "58629cd536d49b293779d98ca30bba07341d56c7309c2eb786803f9a2682bb2d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.potato.qqmusicdownload.png",
+      "app": "com.tencent.freemusic"
+    },
+    {
       "id": "my.source.qqmusiclyrics",
       "name": "QQ音乐歌词源 · QQ Music Lyrics",
       "version": "0.5.0",
@@ -5651,6 +5686,17 @@
       "sha256": "7ea74e838cb14ecdd284e243f3bb1c987c56a36ef68ff56276f6022ac96539b1",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.tiltscrollreader.png",
       "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.safariadblocklite",
+      "name": "Safari 增强 · 广告拦截精简版 · SafariAdBlockLite",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Safariadblocklite tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Safariadblocklite для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Safariadblocklite 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.safariadblocklite-1.0.0-zh1.json?v=7e68a712",
+      "sha256": "7e68a712dbf42c30697dfecf6223c96cdbb9daed6e3a944e34753de3eaa64016",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.safariadblocklite.png"
     },
     {
       "id": "com.exlon360.safaripluslite",
@@ -5874,24 +5920,24 @@
     {
       "id": "com.waplus.whatsapp",
       "name": "WhatsApp 增强 · WAPlus",
-      "version": "1.1.14-zh1",
+      "version": "1.1.17-zh1",
       "author": "mo-mo3ty · 007over汉化",
       "description": "Whatsapp tweak for 99 特殊 · 实验/损坏/慎用 on iOS 27. / Твик Whatsapp для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Whatsapp 插件。",
       "section": "99 特殊 · 实验/损坏/慎用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp-1.1.14-zh1.json?v=88d8f4f5",
-      "sha256": "88d8f4f5f5ac794b6f4fc2dc47ccd85a135c7e19bce7c6d14e602522a063bfe7",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp-1.1.17-zh1.json?v=0299b046",
+      "sha256": "0299b04641d2ab18a0db95a178c0d5ad7c53ec857e4cca04856ee7ab6e3c269a",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.waplus.whatsapp.png",
       "app": "net.whatsapp.WhatsApp"
     },
     {
       "id": "com.waplus.whatsapp.business",
       "name": "WhatsApp 增强 · WAPlus Business",
-      "version": "1.1.14-zh1",
+      "version": "1.1.17-zh1",
       "author": "mo-mo3ty · 007over汉化",
       "description": "Business tweak for 99 特殊 · 实验/损坏/慎用 on iOS 27. / Твик Business для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Business 插件。",
       "section": "99 特殊 · 实验/损坏/慎用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp.business-1.1.14-zh1.json?v=619b1f12",
-      "sha256": "619b1f12a959114cbdf3ab86291ad7e903d9609946de5d7a7caebf98f7ee7bc6",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp.business-1.1.17-zh1.json?v=4e24f90f",
+      "sha256": "4e24f90f01539fec7d8ec614a7e6d317ecd73ff7ea821ef4055397e2240b425c",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.waplus.whatsapp.business.png",
       "app": "net.whatsapp.WhatsAppSMB"
     },
@@ -5983,6 +6029,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/io.github.flori201.youtubeliteplus-0.1.2-zh1.json?v=1da2e32f",
       "sha256": "1da2e32fbba836090b5155249d1acc5d583195f82b57821c2302733588ed957b",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/io.github.flori201.youtubeliteplus.png"
+    },
+    {
+      "id": "com.exlon360.youtubepipforce",
+      "name": "YouTube 增强 · 自动画中画 · YouTubePipForce",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Youtubepipforce tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Youtubepipforce для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Youtubepipforce 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.youtubepipforce-1.0.0-zh1.json?v=58eed330",
+      "sha256": "58eed330411d9d506b3463f6ab9d4b66b69a26c01b8393b8ab0f5338e0b486d7",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.youtubepipforce.png"
     },
     {
       "id": "com.toopa.youtubemenu",
@@ -6374,6 +6431,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.pagefx.png"
     },
     {
+      "id": "com.exlon360.cyberhexwallpaper",
+      "name": "主屏幕蜂窝壁纸 · 赛博蜂窝 · CyberHexWallpaper",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Cyberhexwallpaper tweak for 03 主屏幕 on iOS 27. / Твик Cyberhexwallpaper для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Cyberhexwallpaper 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.cyberhexwallpaper-1.0.0-zh1.json?v=b179c8a8",
+      "sha256": "b179c8a83b1e8b52450f366d5c9c8f12d2fa80b047fa7aa606f26cace3d62191",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.cyberhexwallpaper.png"
+    },
+    {
       "id": "com.custom.homegreeting",
       "name": "主屏幕问候语 · HomeGreeting",
       "version": "2.0-zh1",
@@ -6551,6 +6619,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.lowpowerauto.png"
     },
     {
+      "id": "com.exlon360.batterysaverschedule",
+      "name": "低电量自动省电 · 定时调度 · BatterySaverSchedule",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Batterysaverschedule tweak for 09 系统工具 on iOS 27. / Твик Batterysaverschedule для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Batterysaverschedule 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.batterysaverschedule-1.0.0-zh1.json?v=c3c589f4",
+      "sha256": "c3c589f4e43bc1d1c411549162e134ebbc0d2076247be9f0c8e37deca5dd54ea",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.batterysaverschedule.png"
+    },
+    {
       "id": "com.exlon360.lowbatterydimmer",
       "name": "低电量调暗 · LowBatteryDimmer",
       "version": "1.0.0-zh1",
@@ -6564,12 +6643,12 @@
     {
       "id": "com.leguan.jinsb.edgequickpanel",
       "name": "侧边全能效率面板 · EdgeQuickPanel",
-      "version": "1.8.0",
+      "version": "1.9.3",
       "author": "樂樂觀",
       "description": "Edgequickpanel tweak for 08 效率与手势 on iOS 27. / Твик Edgequickpanel для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Edgequickpanel 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.leguan.jinsb.edgequickpanel-1.8.0.json?v=aeb348c7",
-      "sha256": "aeb348c75dcf882e7fd2b8f7498b3efe38a9e26b0c65aff3285d67d027b28c0d",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.leguan.jinsb.edgequickpanel-1.9.3.json?v=bac64ab6",
+      "sha256": "bac64ab6fd29cd5b70704fda0d08cf6d3ae61f12cfcfec813214145ce665eca1",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.leguan.jinsb.edgequickpanel.png",
       "only": "bar"
     },
@@ -6809,6 +6888,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.houdini27.chargefx.png"
     },
     {
+      "id": "com.exlon360.ghosttrailcursor",
+      "name": "光标拖尾 · GhostTrailCursor",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Ghosttrailcursor tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Ghosttrailcursor для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Ghosttrailcursor 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.ghosttrailcursor-1.0.0-zh1.json?v=982a458d",
+      "sha256": "982a458dfd34f81bb91e619eafc6092cc456a656a2325799f580a620cfae2264",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.ghosttrailcursor.png"
+    },
+    {
       "id": "com.bs.sinavisopegar",
       "name": "免粘贴确认 · Sin Aviso de Pegar",
       "version": "1.0.0-zh1",
@@ -6888,12 +6978,12 @@
     {
       "id": "com.winaero.colorosabout",
       "name": "关于本机 · ColorOS 风格规格面板 · ColorOSAbout",
-      "version": "1.0.0-zh1",
+      "version": "2.2.0-zh1",
       "author": "Winaero · 007over汉化",
       "description": "Colorosabout tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Colorosabout для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Colorosabout 插件。",
       "section": "06 应用增强 · 其他应用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.winaero.colorosabout-1.0.0-zh1.json?v=19e8f665",
-      "sha256": "19e8f6657c64cb911dc73a552e60f7438c4eb64eb1f0bc81307f698bd299e080",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.winaero.colorosabout-2.2.0-zh1.json?v=0ac490cd",
+      "sha256": "0ac490cd9af90832cdac423b3df8b88ef37d1d17d49a0be83df5fb2b957059c9",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.winaero.colorosabout.png",
       "app": "com.apple.Preferences"
     },
@@ -7381,6 +7471,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.ngd.dittolink.png"
     },
     {
+      "id": "com.exlon360.smartclipboardmask",
+      "name": "剪贴板预览打码 · SmartClipboardMask",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Smartclipboardmask tweak for 07 隐私与隐藏 on iOS 27. / Твик Smartclipboardmask для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Smartclipboardmask 插件。",
+      "section": "07 隐私与隐藏",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.smartclipboardmask-1.0.0-zh1.json?v=b2eebf8f",
+      "sha256": "b2eebf8fd08d129f256afb1b87b0aa4488f2f63143f0450f1e93c711e3cdd87c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.smartclipboardmask.png"
+    },
+    {
       "id": "io.github.justaiden9.driftclips",
       "name": "动态壁纸 · Drift 锁屏过渡视频 · Drift Clips",
       "version": "1.1.2-zh1",
@@ -7722,6 +7823,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/io.github.jangcuber.jinsb.onehandios-0.1.0-zh2.json?v=308fa0ef",
       "sha256": "308fa0ef7f2348aef2401272c21bd3a1294b148fb6ef7114e45a415f289a769c",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/io.github.jangcuber.jinsb.onehandios.png"
+    },
+    {
+      "id": "com.exlon360.onehandreachscale",
+      "name": "单手模式缩放 · OneHandReachScale",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Onehandreachscale tweak for 08 效率与手势 on iOS 27. / Твик Onehandreachscale для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Onehandreachscale 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.onehandreachscale-1.0.0-zh1.json?v=162b1486",
+      "sha256": "162b14864e2d522a2645a4ac24f072e4ca9b2934c6ccd4e0fa705674fc825349",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.onehandreachscale.png"
     },
     {
       "id": "com.eilan.lagcheck",
@@ -8152,6 +8264,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/fr.yv5b0.testtheme-1.1.3-zh1.json?v=d80c1973",
       "sha256": "d80c1973376081b2a3c1f8f7190bdb19193fee555f6979101d26bb58f89a0017",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/fr.yv5b0.testtheme.png"
+    },
+    {
+      "id": "com.exlon360.exlonthemestudio",
+      "name": "图标主题 · Exlon 主题工坊 · ExlonThemeStudio",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Exlonthemestudio tweak for 03 主屏幕 on iOS 27. / Твик Exlonthemestudio для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Exlonthemestudio 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.exlonthemestudio-1.0.0-zh1.json?v=5ed918b5",
+      "sha256": "5ed918b5973e5a797405c5d7dc6a862ba21068571e57887070f81a69e233afd6",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.exlonthemestudio.png"
     },
     {
       "id": "my.id.eskaseptian.josjistheme",
@@ -8991,6 +9114,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.minimalisttexticons.png"
     },
     {
+      "id": "com.exlon360.liquidmercuryicons",
+      "name": "图标外观 · 液态水银 · LiquidMercuryIcons",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Liquidmercuryicons tweak for 03 主屏幕 on iOS 27. / Твик Liquidmercuryicons для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Liquidmercuryicons 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.liquidmercuryicons-1.0.0-zh1.json?v=119b5794",
+      "sha256": "119b5794fc3b2bb6d19909b6e6c0fa6302c340c20f4e2bdbe2a85d5a29cef1f2",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.liquidmercuryicons.png"
+    },
+    {
       "id": "com.exlon360.sketchbookicons",
       "name": "图标外观 · 素描本手绘框 · SketchbookIcons",
       "version": "1.0.0-zh1",
@@ -9235,12 +9369,12 @@
     {
       "id": "com.i0czf.themesplus.orig",
       "name": "图标玻璃遮罩 · ThemesPlus（原版）",
-      "version": "1.0.3-zh1",
+      "version": "1.0.4-zh1",
       "author": "i0czf · 007over汉化",
       "description": "Orig tweak for 03 主屏幕 on iOS 27. / Твик Orig для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Orig 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.i0czf.themesplus.orig-1.0.3-zh1.json?v=8b970332",
-      "sha256": "8b970332540b384ddddec11b2ae1759d4af9d98516ce1c642452f055c42d79ab",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.i0czf.themesplus.orig-1.0.4-zh1.json?v=704b9583",
+      "sha256": "704b9583b48a18da99f899849da18bc1528dfd130bb71359fd6d3ef2feb075b0",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.i0czf.themesplus.orig.png"
     },
     {
@@ -9539,12 +9673,12 @@
     {
       "id": "com.fluxxis.noliquidglass",
       "name": "外观 · 去液态玻璃 · NoLiquidGlass",
-      "version": "1.3-zh1",
+      "version": "1.5-zh1",
       "author": "Fluxxis, after meowfox · 007over汉化",
       "description": "Noliquidglass tweak for 10 外观动画 on iOS 27. / Твик Noliquidglass для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Noliquidglass 插件。",
       "section": "10 外观动画",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.noliquidglass-1.3-zh1.json?v=abc9fa9b",
-      "sha256": "abc9fa9b7ad4a1d6b53d9d65c4fe2c834c9d9177f9ac07c82cc541d7a6ba86e5",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.noliquidglass-1.5-zh1.json?v=60376247",
+      "sha256": "6037624772577b8c506094bf15c4144e3868e407eed7a9f5e992aeb35b92bddc",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.fluxxis.noliquidglass.png"
     },
     {
@@ -9682,12 +9816,12 @@
     {
       "id": "com.hjl.swipetowindow",
       "name": "多任务小窗 · Swipe to Window",
-      "version": "2.2",
+      "version": "3.0",
       "author": "HJL",
       "description": "Swipetowindow tweak for 04 程序坞与多任务 on iOS 27. / Твик Swipetowindow для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Swipetowindow 插件。",
       "section": "04 程序坞与多任务",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.hjl.swipetowindow-2.2.json?v=5e02620f",
-      "sha256": "5e02620f6ff7a819ff260ab50611eb686e0d1276d7054774885691b157a7f7f2",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.hjl.swipetowindow-3.0.json?v=94314d97",
+      "sha256": "94314d977aa77ab45904cbca3e2a40868675f27934bc03978f8dabf614ffb465",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.hjl.swipetowindow.png"
     },
     {
@@ -9945,6 +10079,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.sleekcode-1.0-zh1.json?v=78dd8081",
       "sha256": "78dd80818e12ce50c0cd7c75aa6a411f4df16d8ae193dd6a8ef2a3df654d57ae",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.sleekcode.png"
+    },
+    {
+      "id": "com.exlon360.custompasscodedots",
+      "name": "密码页圆点 · 自定义形状 · CustomPasscodeDots",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Custompasscodedots tweak for 02 锁屏与通知 on iOS 27. / Твик Custompasscodedots для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Custompasscodedots 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.custompasscodedots-1.0.0-zh1.json?v=73710893",
+      "sha256": "737108936f4349c781b62094f5a755d7ce3ffcf961b0e42b9eebebf79145c923",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.custompasscodedots.png"
     },
     {
       "id": "com.diditweaks.passcodeemoji",
@@ -10301,6 +10446,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/io.github.strezzy.slipstream.png"
     },
     {
+      "id": "com.exlon360.appcrashguard",
+      "name": "应用崩溃防护 · AppCrashGuard",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Appcrashguard tweak for 09 系统工具 on iOS 27. / Твик Appcrashguard для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Appcrashguard 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.appcrashguard-1.0.0-zh1.json?v=ac4ffe68",
+      "sha256": "ac4ffe68d3d2a08ba8d225104e8f94c77eb42feb162f05cdb906d24fa6d4ac50",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.appcrashguard.png"
+    },
+    {
       "id": "com.shef.appdrawer",
       "name": "应用抽屉 · AppDrawer",
       "version": "0.9-zh1",
@@ -10590,6 +10746,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.badgecolor.png"
     },
     {
+      "id": "com.exlon360.starlightbadges",
+      "name": "彩色角标 · 星光 · StarlightBadges",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Starlightbadges tweak for 03 主屏幕 on iOS 27. / Твик Starlightbadges для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Starlightbadges 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.starlightbadges-1.0.0-zh1.json?v=de768935",
+      "sha256": "de768935ee1dddf82245e8d31ef8fdad2b6890b15d837b44e894411eff542d34",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.starlightbadges.png"
+    },
+    {
       "id": "local.colorbadge.de",
       "name": "彩色角标 · 边框版（德版）· ColorBadge DE",
       "version": "1.4-de3-zh1",
@@ -10823,6 +10990,281 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.main.kiyu4776.neuro.clock.png"
     },
     {
+      "id": "com.exlon360.wifibluetoothorb",
+      "name": "悬浮球 · WiFi 蓝牙 · WiFiBluetoothOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Wifibluetoothorb tweak for 08 效率与手势 on iOS 27. / Твик Wifibluetoothorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Wifibluetoothorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.wifibluetoothorb-1.0.0-zh1.json?v=97cdc79e",
+      "sha256": "97cdc79efe1aa81886310209cd74e2c4f3faa564ec87586f5f4268729a5ab7db",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.wifibluetoothorb.png"
+    },
+    {
+      "id": "com.exlon360.brightnesssunorb",
+      "name": "悬浮球 · 亮度太阳 · BrightnessSunOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Brightnesssunorb tweak for 08 效率与手势 on iOS 27. / Твик Brightnesssunorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Brightnesssunorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.brightnesssunorb-1.0.0-zh1.json?v=351e4439",
+      "sha256": "351e44393734ae1d085a8ba68c1a14b70bac84d0de9773395b6f6cf321086f98",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.brightnesssunorb.png"
+    },
+    {
+      "id": "com.exlon360.clipboardvaultorb",
+      "name": "悬浮球 · 剪贴板保险箱 · ClipboardVaultOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Clipboardvaultorb tweak for 08 效率与手势 on iOS 27. / Твик Clipboardvaultorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Clipboardvaultorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.clipboardvaultorb-1.0.0-zh1.json?v=a834a6de",
+      "sha256": "a834a6deda7d0f3030a06ab22166b2f53d0e6a8be4ed20ecfc9ba4cb5b7df6ae",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.clipboardvaultorb.png"
+    },
+    {
+      "id": "com.exlon360.unitcurrencyorb",
+      "name": "悬浮球 · 单位货币换算 · UnitCurrencyOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Unitcurrencyorb tweak for 08 效率与手势 on iOS 27. / Твик Unitcurrencyorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Unitcurrencyorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.unitcurrencyorb-1.0.0-zh1.json?v=4c239c02",
+      "sha256": "4c239c028929c3884ad350f9047dc478ee810f445213ae9304c02774752b6535",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.unitcurrencyorb.png"
+    },
+    {
+      "id": "com.exlon360.quickswitchorb",
+      "name": "悬浮球 · 双应用快切 · QuickSwitchOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Quickswitchorb tweak for 08 效率与手势 on iOS 27. / Твик Quickswitchorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Quickswitchorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quickswitchorb-1.0.0-zh1.json?v=a222a94a",
+      "sha256": "a222a94a729a3a6d14b09265f2a95afc029ccf922866ba2e2188350c0b9eea0f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.quickswitchorb.png"
+    },
+    {
+      "id": "com.exlon360.pomodorowaterorb",
+      "name": "悬浮球 · 喝水提醒 · PomodoroWaterOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Pomodorowaterorb tweak for 08 效率与手势 on iOS 27. / Твик Pomodorowaterorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pomodorowaterorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pomodorowaterorb-1.0.0-zh1.json?v=3d3f0520",
+      "sha256": "3d3f05203c3a2718bc6ac691c88dbe391cf58567725eeba9ec3f1497aeef1191",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pomodorowaterorb.png"
+    },
+    {
+      "id": "com.exlon360.livefpsmeterorb",
+      "name": "悬浮球 · 实时帧率 · LiveFPSMeterOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Livefpsmeterorb tweak for 08 效率与手势 on iOS 27. / Твик Livefpsmeterorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Livefpsmeterorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.livefpsmeterorb-1.0.0-zh1.json?v=277e3b48",
+      "sha256": "277e3b48602d1eca23e5fd52b8631e60427ff7a4fae2335c03bd2211aebdf7d0",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.livefpsmeterorb.png"
+    },
+    {
+      "id": "com.exlon360.colorswatchesorb",
+      "name": "悬浮球 · 屏幕取色 · ColorSwatchesOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Colorswatchesorb tweak for 08 效率与手势 on iOS 27. / Твик Colorswatchesorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Colorswatchesorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.colorswatchesorb-1.0.0-zh1.json?v=1c5f20d6",
+      "sha256": "1c5f20d61c26f2cd1cd19311d8642246390cda2c565857420fce4e6d658878b1",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.colorswatchesorb.png"
+    },
+    {
+      "id": "com.exlon360.applauncherwheelorb",
+      "name": "悬浮球 · 应用启动轮盘 · AppLauncherWheelOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Applauncherwheelorb tweak for 08 效率与手势 on iOS 27. / Твик Applauncherwheelorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Applauncherwheelorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.applauncherwheelorb-1.0.0-zh1.json?v=f316871f",
+      "sha256": "f316871fd0db9609c2a2c364f503285da99efd158ffaff548a088b6ffc5fe138",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.applauncherwheelorb.png"
+    },
+    {
+      "id": "com.exlon360.screenrecordorb",
+      "name": "悬浮球 · 录屏 · ScreenRecordOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Screenrecordorb tweak for 08 效率与手势 on iOS 27. / Твик Screenrecordorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Screenrecordorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.screenrecordorb-1.0.0-zh1.json?v=a9140c07",
+      "sha256": "a9140c07a931c81eab1ca4277819552eb7ef2b3c888a518f7e64010d84f26709",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.screenrecordorb.png"
+    },
+    {
+      "id": "com.exlon360.screenshotcroporb",
+      "name": "悬浮球 · 截图裁剪 · ScreenshotCropOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Screenshotcroporb tweak for 08 效率与手势 on iOS 27. / Твик Screenshotcroporb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Screenshotcroporb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.screenshotcroporb-1.0.0-zh1.json?v=12236b75",
+      "sha256": "12236b75e666f35910e5bbbe83beba85ff7958f363f2f324492637eb89536a01",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.screenshotcroporb.png"
+    },
+    {
+      "id": "com.exlon360.torchbeamorb",
+      "name": "悬浮球 · 手电筒光束 · TorchBeamOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Torchbeamorb tweak for 08 效率与手势 on iOS 27. / Твик Torchbeamorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Torchbeamorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.torchbeamorb-1.0.0-zh1.json?v=4099ff0a",
+      "sha256": "4099ff0adef69e8cb6e368f01400944c188581335b6c6e55729f67ecc59a0a0c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.torchbeamorb.png"
+    },
+    {
+      "id": "com.exlon360.magnifierloupeorb",
+      "name": "悬浮球 · 放大镜 · MagnifierLoupeOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Magnifierloupeorb tweak for 08 效率与手势 on iOS 27. / Твик Magnifierloupeorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Magnifierloupeorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.magnifierloupeorb-1.0.0-zh1.json?v=42fedb82",
+      "sha256": "42fedb829a19d81c70a5d934d28d7077d0353f5c224a1fa7d0047918383f4cbf",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.magnifierloupeorb.png"
+    },
+    {
+      "id": "com.exlon360.batterydrainorb",
+      "name": "悬浮球 · 电量消耗 · BatteryDrainOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Batterydrainorb tweak for 08 效率与手势 on iOS 27. / Твик Batterydrainorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Batterydrainorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.batterydrainorb-1.0.0-zh1.json?v=0357811f",
+      "sha256": "0357811fba3b9a0aa9ea13aed3dcabcbc2c7a0c2efb72c5ee0de11a50913a7bb",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.batterydrainorb.png"
+    },
+    {
+      "id": "com.exlon360.pomodorofocusorb",
+      "name": "悬浮球 · 番茄专注 · PomodoroFocusOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Pomodorofocusorb tweak for 08 效率与手势 on iOS 27. / Твик Pomodorofocusorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pomodorofocusorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pomodorofocusorb-1.0.0-zh1.json?v=8bc62687",
+      "sha256": "8bc62687fdc5495734a39260776c343cde0e253586f78dffc61247301836ef5b",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pomodorofocusorb.png"
+    },
+    {
+      "id": "com.exlon360.netspeedgaugeorb",
+      "name": "悬浮球 · 网速仪表 · NetSpeedGaugeOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Netspeedgaugeorb tweak for 08 效率与手势 on iOS 27. / Твик Netspeedgaugeorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Netspeedgaugeorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.netspeedgaugeorb-1.0.0-zh1.json?v=00972c98",
+      "sha256": "00972c98f808aa8c077d6d263a05521a6dc992994c742e1a56e20c4a2fd53657",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.netspeedgaugeorb.png"
+    },
+    {
+      "id": "com.exlon360.translatebubbleorb",
+      "name": "悬浮球 · 翻译气泡 · TranslateBubbleOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Translatebubbleorb tweak for 08 效率与手势 on iOS 27. / Твик Translatebubbleorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Translatebubbleorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.translatebubbleorb-1.0.0-zh1.json?v=2a582e50",
+      "sha256": "2a582e5035030a18b9b568bcb24ad0a0a1f03f284698528be89250ae8808bb70",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.translatebubbleorb.png"
+    },
+    {
+      "id": "com.exlon360.scrollpilotorb",
+      "name": "悬浮球 · 自动滚动 · ScrollPilotOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Scrollpilotorb tweak for 08 效率与手势 on iOS 27. / Твик Scrollpilotorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Scrollpilotorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.scrollpilotorb-1.0.0-zh1.json?v=e431f58c",
+      "sha256": "e431f58c789a65af102126db621671b5fb5c4eaefc5608a48f011b2386f3c915",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.scrollpilotorb.png"
+    },
+    {
+      "id": "com.exlon360.autoclickerorb",
+      "name": "悬浮球 · 自动连点 · AutoClickerOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Autoclickerorb tweak for 08 效率与手势 on iOS 27. / Твик Autoclickerorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Autoclickerorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.autoclickerorb-1.0.0-zh1.json?v=14d2b6df",
+      "sha256": "14d2b6df1a93bb8255a242311383a775bfc823bd5e35bb0c7f2dbf44272dd9e1",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.autoclickerorb.png"
+    },
+    {
+      "id": "com.exlon360.metronomepulseorb",
+      "name": "悬浮球 · 节拍器 · MetronomePulseOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Metronomepulseorb tweak for 08 效率与手势 on iOS 27. / Твик Metronomepulseorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Metronomepulseorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.metronomepulseorb-1.0.0-zh1.json?v=1f5ef74b",
+      "sha256": "1f5ef74b541631151dc781aad83dedab7a5d3b76fb4da4782cfa89b8ff58d0cc",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.metronomepulseorb.png"
+    },
+    {
+      "id": "com.exlon360.voicenotetaporb",
+      "name": "悬浮球 · 语音备忘 · VoiceNoteTapOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Voicenotetaporb tweak for 08 效率与手势 on iOS 27. / Твик Voicenotetaporb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Voicenotetaporb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.voicenotetaporb-1.0.0-zh1.json?v=11392b44",
+      "sha256": "11392b447fdbdee95f5538614e3bc0a544278a5b913517138754633a162f01e3",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.voicenotetaporb.png"
+    },
+    {
+      "id": "com.exlon360.locksleeporb",
+      "name": "悬浮球 · 锁屏重启 · LockSleepOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Locksleeporb tweak for 08 效率与手势 on iOS 27. / Твик Locksleeporb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Locksleeporb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.locksleeporb-1.0.0-zh1.json?v=bdc4e658",
+      "sha256": "bdc4e658d3315a034f3bad863414512d97be040bc14135bd8c809ce1aa26909d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.locksleeporb.png"
+    },
+    {
+      "id": "com.exlon360.volumewheelorb",
+      "name": "悬浮球 · 音量轮盘 · VolumeWheelOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Volumewheelorb tweak for 08 效率与手势 on iOS 27. / Твик Volumewheelorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Volumewheelorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.volumewheelorb-1.0.0-zh1.json?v=a3052c91",
+      "sha256": "a3052c911afc432636ce8b59a49eb8ae5ded1fd6f3d05b10c6d57e1bfc39da86",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.volumewheelorb.png"
+    },
+    {
+      "id": "com.exlon360.dicecoinrngorb",
+      "name": "悬浮球 · 骰子硬币随机 · DiceCoinRNGOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Dicecoinrngorb tweak for 08 效率与手势 on iOS 27. / Твик Dicecoinrngorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Dicecoinrngorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.dicecoinrngorb-1.0.0-zh1.json?v=a5118203",
+      "sha256": "a511820397560d8346dbeecd8740f8bc9381bc1af9c6d7d5003be7d9682c69ca",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.dicecoinrngorb.png"
+    },
+    {
+      "id": "com.exlon360.mediavinylorb",
+      "name": "悬浮球 · 黑胶唱片 · MediaVinylOrb",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Mediavinylorb tweak for 08 效率与手势 on iOS 27. / Твик Mediavinylorb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Mediavinylorb 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.mediavinylorb-1.0.0-zh1.json?v=3629feb6",
+      "sha256": "3629feb6453ac334c7be2081f78a402051d28734e4a065a85189a245c9e13ba7",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.mediavinylorb.png"
+    },
+    {
       "id": "com.exlon360.ministopwatch",
       "name": "悬浮秒表 · MiniStopwatch",
       "version": "1.0.0-zh1",
@@ -10903,12 +11345,12 @@
     {
       "id": "com.example.milkywaylandscape",
       "name": "悬浮窗口 · MilkyWay 横屏跟随",
-      "version": "3.9",
+      "version": "4.2",
       "author": "湿趴",
       "description": "Milkywaylandscape tweak for 04 程序坞与多任务 on iOS 27. / Твик Milkywaylandscape для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Milkywaylandscape 插件。",
       "section": "04 程序坞与多任务",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.example.milkywaylandscape-3.9.json?v=b434370c",
-      "sha256": "b434370cf69bec8547049d489014dfd6183136878482c47e642f84e823418aa8",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.example.milkywaylandscape-4.2.json?v=5377ccd8",
+      "sha256": "5377ccd86441b963040b7bf0349bae97a4cc8a684d9467a4862606e4120c3ae2",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.example.milkywaylandscape.png"
     },
     {
@@ -11031,6 +11473,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quickflashlighttimer-1.0.0-zh1.json?v=794af8ca",
       "sha256": "794af8ca6afbda5960bd44a4da2b32743497a263bb692a9baaa08cb77a0d38d1",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.quickflashlighttimer.png"
+    },
+    {
+      "id": "com.exlon360.quickmorseflash",
+      "name": "手电筒摩斯闪光 · QuickMorseFlash",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Quickmorseflash tweak for 09 系统工具 on iOS 27. / Твик Quickmorseflash для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Quickmorseflash 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.quickmorseflash-1.0.0-zh1.json?v=955f62d8",
+      "sha256": "955f62d85b7f3d7f96758d91204eb5a2dd1df4e7c49e75ce32b1c1c6258ba161",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.quickmorseflash.png"
     },
     {
       "id": "dev.licht.noface",
@@ -11612,6 +12065,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.shakebounce.png"
     },
     {
+      "id": "com.exlon360.shaketoclearnotifs",
+      "name": "摇一摇清通知 · ShakeToClearNotifs",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Shaketoclearnotifs tweak for 02 锁屏与通知 on iOS 27. / Твик Shaketoclearnotifs для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Shaketoclearnotifs 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.shaketoclearnotifs-1.0.0-zh1.json?v=fb7d80e0",
+      "sha256": "fb7d80e07f7f3cfbe142873ed7b4bb45fda5682bbbe9c0bdcda1ab81ef2173c8",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.shaketoclearnotifs.png"
+    },
+    {
       "id": "com.yu.actionsilent",
       "name": "操作按钮静默快捷指令 · 操作按钮静默版 · ActionSilent",
       "version": "1.0",
@@ -11688,6 +12152,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.liquidglassfolders-1.0.0-zh1.json?v=a7ece25e",
       "sha256": "a7ece25e5f89a9c755fdad9ce2d9a8996ae966aeb65cfc0fb9c8e500dfbf892e",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.liquidglassfolders.png"
+    },
+    {
+      "id": "com.exlon360.glassmorphfolders",
+      "name": "文件夹外观 · 玻璃拟态 · GlassMorphFolders",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Glassmorphfolders tweak for 03 主屏幕 on iOS 27. / Твик Glassmorphfolders для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Glassmorphfolders 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.glassmorphfolders-1.0.0-zh1.json?v=45d261c6",
+      "sha256": "45d261c6033fd15768aecac95c33f27f229f6a38c41e246b95fd7ff766f3f3f6",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.glassmorphfolders.png"
     },
     {
       "id": "com.lengleng.foldereffect",
@@ -12160,12 +12635,12 @@
     {
       "id": "com.ting.snip",
       "name": "框选截图 · 区域长截图翻译 · Screen Snip",
-      "version": "0.6.10-zh1",
+      "version": "0.6.15-zh1",
       "author": "ting · 007over汉化",
       "description": "Snip tweak for 08 效率与手势 on iOS 27. / Твик Snip для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Snip 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.ting.snip-0.6.10-zh1.json?v=eff52400",
-      "sha256": "eff5240053cd46ecd8fab7e450c211b76d4151d5476c8fdd875cedff9757de51",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.ting.snip-0.6.15-zh1.json?v=2de1f905",
+      "sha256": "2de1f905e218c62b17275ae52bbfb2f70c30953fbfa4f8edbeed77b92ae60182",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.ting.snip.png"
     },
     {
@@ -13256,12 +13731,12 @@
     {
       "id": "my.source.islandlyrics",
       "name": "灵动岛歌词 · Island Lyrics",
-      "version": "0.121.0",
+      "version": "0.123.0",
       "author": "QQ127",
       "description": "Islandlyrics tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Islandlyrics для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Islandlyrics 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/my.source.islandlyrics-0.121.0.json?v=78a4adc9",
-      "sha256": "78a4adc950018a64c8b0c21959ba8892222d47122e101fc147e7120343f30494",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/my.source.islandlyrics-0.123.0.json?v=727439ed",
+      "sha256": "727439edaaf2f908eb5dcf249ae919d2fc7835c0bba838b36f3423266ae084d5",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/my.source.islandlyrics.png"
     },
     {
@@ -13638,12 +14113,12 @@
     {
       "id": "com.manboy.jinsb.duosignalhud",
       "name": "状态栏双卡信号 · 右上角双卡信号 · DuoSignalHUD",
-      "version": "1.4.0",
+      "version": "1.4.5",
       "author": "manboy",
       "description": "Duosignalhud tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Duosignalhud для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Duosignalhud 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.manboy.jinsb.duosignalhud-1.4.0.json?v=41cf4e67",
-      "sha256": "41cf4e677efc91ddef23b3dc6763ebee6dc08877b4281af0af8882f4c831837d",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.manboy.jinsb.duosignalhud-1.4.5.json?v=0c2b29a1",
+      "sha256": "0c2b29a107322412d334018aaaa1dbaf001a57ddf0c8b03099497a7f7aad0784",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.manboy.jinsb.duosignalhud.png",
       "only": "bar"
     },
@@ -13705,12 +14180,12 @@
     {
       "id": "com.muxi.jinsb.secondplus",
       "name": "状态栏时钟 · MUXI 日期农历网速",
-      "version": "1.0",
+      "version": "1.0.3",
       "author": "MUXI（基于 charlesqin7 的 2nd Plus / 007over 汉化修改）",
       "description": "Secondplus tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Secondplus для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Secondplus 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.muxi.jinsb.secondplus-1.0.json?v=61f00e11",
-      "sha256": "61f00e112726f328f5634950e81048a20d892e6e6b6e8952d98e310bcd145005",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.muxi.jinsb.secondplus-1.0.3.json?v=b35b3098",
+      "sha256": "b35b3098b7fa079e2c445891a8269a793604f32bf9eb4e1e729ad5d6b9afd085",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.muxi.jinsb.secondplus.png"
     },
     {
@@ -13816,12 +14291,12 @@
     {
       "id": "com.simplestatusbar.pixel",
       "name": "状态栏样式 · Pixel 极简 · SimpleStatusBar",
-      "version": "1.0.0-zh1",
+      "version": "1.0.1-zh1",
       "author": "SimpleStatusBar · 007over汉化",
       "description": "Pixel tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Pixel для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pixel 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.simplestatusbar.pixel-1.0.0-zh1.json?v=a5778d39",
-      "sha256": "a5778d392374e1384fee292b8762ee43a228543245d94887c63535391f8d215c",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.simplestatusbar.pixel-1.0.1-zh1.json?v=8d26593f",
+      "sha256": "8d26593f56c6c4f3ea03c5529cb8833f650ef277754f16b57b08ceff4ffe9d0a",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.simplestatusbar.pixel.png"
     },
     {
@@ -13872,12 +14347,12 @@
     {
       "id": "com.netzen.nethud",
       "name": "状态栏网速 · Net Zen",
-      "version": "1.1.2-zh1",
+      "version": "1.1.5-zh1",
       "author": "Arsh Nijjar · 007over汉化",
       "description": "Nethud tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Nethud для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Nethud 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.netzen.nethud-1.1.2-zh1.json?v=eba4794c",
-      "sha256": "eba4794c89554f641a7c09d0145482a0b9a8c39384992389aa70271eb5b495dc",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.netzen.nethud-1.1.5-zh1.json?v=a27768b5",
+      "sha256": "a27768b5bd47f163390a23d0f0806dea50aed139a3ad1eb22fd14d9a2a56d662",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.netzen.nethud.png"
     },
     {
@@ -13906,12 +14381,12 @@
     {
       "id": "com.lengleng.duostatus.orig",
       "name": "状态栏胶囊 · Duo状态栏（冷冷版·原版）",
-      "version": "1.0.4-zh1",
+      "version": "1.0.6",
       "author": "冷冷",
       "description": "Orig tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Orig для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Orig 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lengleng.duostatus.orig-1.0.4-zh1.json?v=beba3b02",
-      "sha256": "beba3b02a8d13c4479a34761e170bb968743d1123c6b4fd2c6d00e03e73f6ffc",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lengleng.duostatus.orig-1.0.6.json?v=0701f1e9",
+      "sha256": "0701f1e9bc671cc25cc393725e9d8a0c71b0b5b7bf3697ece95b11cd53eca461",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.lengleng.duostatus.orig.png"
     },
     {
@@ -14117,12 +14592,12 @@
     {
       "id": "io.github.strezzy.voltcapsule.duo",
       "name": "状态栏鱼缸胶囊 · Volt Capsule Duo",
-      "version": "0.1.13-duo3",
+      "version": "0.1.13-duo4",
       "author": "Strezzy (Duo 适配版)",
       "description": "Duo tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Duo для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Duo 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/io.github.strezzy.voltcapsule.duo-0.1.13-duo3.json?v=030804fc",
-      "sha256": "030804fc40e692f8d8cfb5c439aa628d372caea5118ab15dd15c6874bc4e19f1",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/io.github.strezzy.voltcapsule.duo-0.1.13-duo4.json?v=5dccc1bb",
+      "sha256": "5dccc1bbfed0c069ef0c740645ba1ca1b07a36d988e154aaf71fc68e62682374",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/io.github.strezzy.voltcapsule.duo.png"
     },
     {
@@ -15102,12 +15577,12 @@
     {
       "id": "com.potato.neteasemusic",
       "name": "网易云音乐下载 · NetEase Music Download",
-      "version": "1.2",
+      "version": "1.5",
       "author": "potato",
       "description": "Neteasemusic tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Neteasemusic для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Neteasemusic 插件。",
       "section": "06 应用增强 · 其他应用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.neteasemusic-1.2.json?v=a0dbda0a",
-      "sha256": "a0dbda0a1c1b305943ecc378b90be6fa77bbb1387a5f77185529dca2e741e010",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.neteasemusic-1.5.json?v=3dfb88f8",
+      "sha256": "3dfb88f89f55f8d1fe51f7fe40940b18c37baeeaa9e9f8573ea623f4eeac6972",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.potato.neteasemusic.png",
       "app": "com.netease.cloudmusic"
     },
@@ -15183,12 +15658,12 @@
     {
       "id": "com.jinsb.meituan.shield",
       "name": "美团众包风控对抗 · 美团盾",
-      "version": "2.1.1",
+      "version": "2.1.1-zh1",
       "author": "@leaf5740",
       "description": "Shield tweak for 99 特殊 · 实验/损坏/慎用 on iOS 27. / Твик Shield для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Shield 插件。",
       "section": "99 特殊 · 实验/损坏/慎用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.jinsb.meituan.shield-2.1.1.json?v=c3e2093a",
-      "sha256": "c3e2093a291a725a5af4e67017e3e61997fc20a9b17b57736a985168da7c394d",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.jinsb.meituan.shield-2.1.1-zh1.json?v=33a773f5",
+      "sha256": "33a773f56462c06a57af091c00a17abefb9bb9be15de2902aec6ab00d9908a5d",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.jinsb.meituan.shield.png",
       "app": "com.meituan.banma.crowdsource"
     },
@@ -15359,6 +15834,18 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.martinn000.freepip-1.1.0-zh1.json?v=0fb94960",
       "sha256": "0fb9496015c7d4a09010c7c194f9c4296e788733b5d657d22648467a6117611b",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.martinn000.freepip.png"
+    },
+    {
+      "id": "com.local.clock.holidayfix",
+      "name": "节假日闹钟修复 · Clock HolidayFix",
+      "version": "1.0.0",
+      "author": "local",
+      "description": "Holidayfix tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Holidayfix для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Holidayfix 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.local.clock.holidayfix-1.0.0.json?v=13c0a3d2",
+      "sha256": "13c0a3d21ceaaafd903c0c589bcbfd2644b3f9afccad9c16bd6192650b2b9c08",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.local.clock.holidayfix.png",
+      "app": "com.apple.mobiletimer"
     },
     {
       "id": "com.diditweaks.petalfall",
@@ -15550,6 +16037,17 @@
       "only": "bar"
     },
     {
+      "id": "com.exlon360.warpspeedunlock",
+      "name": "解锁动画 · 曲速星流 · WarpSpeedUnlock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Warpspeedunlock tweak for 10 外观动画 on iOS 27. / Твик Warpspeedunlock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Warpspeedunlock 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.warpspeedunlock-1.0.0-zh1.json?v=44c34396",
+      "sha256": "44c34396388d4715f9cff45de8b3c61f2ec385b6ced1207ca683098208bc57ed",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.warpspeedunlock.png"
+    },
+    {
       "id": "dev.0ruka.crt",
       "name": "解锁转场特效 · CRT",
       "version": "0.1.0-zh1",
@@ -15583,6 +16081,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.wgj.touchdot.png"
     },
     {
+      "id": "com.exlon360.touchheatmaphome",
+      "name": "触摸热力图 · TouchHeatmapHome",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Touchheatmaphome tweak for 11 趣味娱乐 on iOS 27. / Твик Touchheatmaphome для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Touchheatmaphome 插件。",
+      "section": "11 趣味娱乐",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.touchheatmaphome-1.0.0-zh1.json?v=b705b4a4",
+      "sha256": "b705b4a4d83813e36a683a399b30531af3e0a21a2ff9555182612727e720e288",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.touchheatmaphome.png"
+    },
+    {
       "id": "com.exlon360.calchistory",
       "name": "计算器历史 · CalcHistory",
       "version": "1.0.0-zh1",
@@ -15597,12 +16106,12 @@
     {
       "id": "com.exlon360.exlonmanager",
       "name": "设备管理 · 三指设备管理器 · ExlonManager",
-      "version": "1.3.0-zh1",
+      "version": "1.4.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Exlonmanager tweak for 09 系统工具 on iOS 27. / Твик Exlonmanager для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Exlonmanager 插件。",
       "section": "09 系统工具",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.exlonmanager-1.3.0-zh1.json?v=cb48f438",
-      "sha256": "cb48f438fac3d78926f320e1576fc25ff15117b0c5b954f4c8250ce68ccada41",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.exlonmanager-1.4.0-zh1.json?v=a6294404",
+      "sha256": "a629440419346773b4afa5e3f31f709bf9bd184761d2109dfc3992bcd823d54b",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.exlonmanager.png"
     },
     {
@@ -15965,6 +16474,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.typewriternotifs.png"
     },
     {
+      "id": "com.exlon360.prismedgenotifs",
+      "name": "通知横幅 · 棱镜光边 · PrismEdgeNotifs",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Prismedgenotifs tweak for 02 锁屏与通知 on iOS 27. / Твик Prismedgenotifs для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Prismedgenotifs 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.prismedgenotifs-1.0.0-zh1.json?v=3fd0206c",
+      "sha256": "3fd0206c3d066da6284973bc19f7ae197cbd4a4d0dc18a32b98bb56b4c250194",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.prismedgenotifs.png"
+    },
+    {
       "id": "com.exlon360.glownotifbanners",
       "name": "通知横幅 · 霓虹光晕描边 · GlowNotifBanners",
       "version": "1.0.0-zh1",
@@ -16155,14 +16675,26 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.rotationinhibitor.png"
     },
     {
+      "id": "com.yves.nextup3.spotify",
+      "name": "锁屏下一首 Spotify 伴侣 · NextUp 3: Spotify",
+      "version": "0.2.0-zh1",
+      "author": "Yves (Yves000), adapted for jinsb · 007over汉化",
+      "description": "Spotify tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Spotify для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Spotify 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.yves.nextup3.spotify-0.2.0-zh1.json?v=1165da33",
+      "sha256": "1165da333a3960a8d8c28b3538a8589cd10263d8918650cd8a5ffeeeaf5727c2",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.yves.nextup3.spotify.png",
+      "app": "com.spotify.client"
+    },
+    {
       "id": "com.yves.nextup3.jinsb",
       "name": "锁屏下一首 · NextUp 3",
-      "version": "0.4.0-zh1",
+      "version": "0.6.0-zh1",
       "author": "Yves (Yves000), adapted for jinsb · 007over汉化",
       "description": "Jinsb tweak for 02 锁屏与通知 on iOS 27. / Твик Jinsb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Jinsb 插件。",
       "section": "02 锁屏与通知",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.yves.nextup3.jinsb-0.4.0-zh1.json?v=c052c289",
-      "sha256": "c052c2890391f3ad18fbae6b59b190863e7bbb585d502e850c52eb8416d49afb",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.yves.nextup3.jinsb-0.6.0-zh1.json?v=24e02d01",
+      "sha256": "24e02d01eaa75c6f4ca45f68e67af431215121b5ea916e2d4c250b7004ce75b9",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.yves.nextup3.jinsb.png"
     },
     {
@@ -16175,6 +16707,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.nextalarm-0.3.0-zh1.json?v=deeffddf",
       "sha256": "deeffddfa3c1ea6dd0d5b5fc3b4e608b69e3f305e4fd694a4d5a6b5dd6ae4775",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.nextalarm.png"
+    },
+    {
+      "id": "com.exlon360.pixelsnowglobelock",
+      "name": "锁屏像素雪景球 · PixelSnowGlobeLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Pixelsnowglobelock tweak for 02 锁屏与通知 on iOS 27. / Твик Pixelsnowglobelock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pixelsnowglobelock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pixelsnowglobelock-1.0.0-zh1.json?v=b032b107",
+      "sha256": "b032b107ef4899a3ee2d6a837e99721d44394530eed30c02fdc3f1fd96c525f3",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pixelsnowglobelock.png"
     },
     {
       "id": "com.luniz7.chargehud",
@@ -16265,6 +16808,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.flashlightdimmer.png"
     },
     {
+      "id": "com.exlon360.retrogameboyhud",
+      "name": "锁屏掌机 HUD · 复古掌机 · RetroGameBoyHUD",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Retrogameboyhud tweak for 02 锁屏与通知 on iOS 27. / Твик Retrogameboyhud для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Retrogameboyhud 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.retrogameboyhud-1.0.0-zh1.json?v=df4e2007",
+      "sha256": "df4e2007487ea8af3922df64e0b162da517a3aa38ddfa4f18ba7803df93354d0",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.retrogameboyhud.png"
+    },
+    {
       "id": "com.houdini27.squarelock",
       "name": "锁屏方角 · SquareLock",
       "version": "0.2-zh1",
@@ -16323,13 +16877,24 @@
     {
       "id": "local.timemover.plus",
       "name": "锁屏时钟 · 位置天气日历 · TimeMover Plus",
-      "version": "2.7-zh1",
+      "version": "2.8-zh1",
       "author": "liquid-me（原作 Mr-P0tat00）· 007over汉化",
       "description": "Plus tweak for 02 锁屏与通知 on iOS 27. / Твик Plus для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Plus 插件。",
       "section": "02 锁屏与通知",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.timemover.plus-2.7-zh1.json?v=c9a3be8a",
-      "sha256": "c9a3be8ab53c1c1a8aa85478a7f4e231a82c8d2939b06aed033cc7aac935ba5c",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.timemover.plus-2.8-zh1.json?v=9750462c",
+      "sha256": "9750462c3c3acff61e193087eceaa303a0db81cc11ca87c33802438c04de6ac3",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.timemover.plus.png"
+    },
+    {
+      "id": "com.exlon360.dualtimezoneclock",
+      "name": "锁屏时钟 · 双时区 · DualTimeZoneClock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Dualtimezoneclock tweak for 02 锁屏与通知 on iOS 27. / Твик Dualtimezoneclock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Dualtimezoneclock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.dualtimezoneclock-1.0.0-zh1.json?v=725112d8",
+      "sha256": "725112d82b0571658089aae08766dc9c04791ed934a60142e2bc47a8b409a55f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.dualtimezoneclock.png"
     },
     {
       "id": "com.jbjfnb666.dualclock",
@@ -16497,6 +17062,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.radesau8.lunarreborn.png"
     },
     {
+      "id": "com.exlon360.moonphaselock",
+      "name": "锁屏月相 · MoonPhaseLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Moonphaselock tweak for 02 锁屏与通知 on iOS 27. / Твик Moonphaselock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Moonphaselock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.moonphaselock-1.0.0-zh1.json?v=1ca63d4b",
+      "sha256": "1ca63d4beccb62db8369514953ee5a68e70405859f2973faa36c32262de7c063",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.moonphaselock.png"
+    },
+    {
       "id": "com.trouplei.conurelocklyrics",
       "name": "锁屏歌词 · Conure LockLyrics",
       "version": "2.8-zh1",
@@ -16638,6 +17214,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.lockbattery-1.0-zh1.json?v=04e384d1",
       "sha256": "04e384d1033079c055cce70aeb239b2e721ca21565ec77c0533d088d40f9cab9",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.lockbattery.png"
+    },
+    {
+      "id": "com.exlon360.cozyrainaudiolock",
+      "name": "锁屏白噪音 · 雨声壁炉 · CozyRainAudioLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Cozyrainaudiolock tweak for 02 锁屏与通知 on iOS 27. / Твик Cozyrainaudiolock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Cozyrainaudiolock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.cozyrainaudiolock-1.0.0-zh1.json?v=e6493861",
+      "sha256": "e6493861d2db7b88285d7820cfd86908b3bc0790165bc25b28a1f1f082a8bc44",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.cozyrainaudiolock.png"
     },
     {
       "id": "local.jinsb.lsseconds",
@@ -17136,6 +17723,17 @@
       "app": "com.apple.mobilenotes"
     },
     {
+      "id": "com.i0czf.bskeyboard",
+      "name": "键盘工具栏 · BSKeyBoard",
+      "version": "1.0.0",
+      "author": "i0czf（基于 BS）",
+      "description": "Bskeyboard tweak for 08 效率与手势 on iOS 27. / Твик Bskeyboard для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Bskeyboard 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.i0czf.bskeyboard-1.0.0.json?v=96d3c4c1",
+      "sha256": "96d3c4c12ca19ff01dbd73b3f95f386cc0e6c9657a7ede6ad8ab97462d657879",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.i0czf.bskeyboard.png"
+    },
+    {
       "id": "com.exlon360.matrixkeys",
       "name": "键盘特效 · 代码雨 · MatrixKeys",
       "version": "1.0.0-zh1",
@@ -17158,6 +17756,17 @@
       "sha256": "b117155841b336988f2ddacb7e4a54cabf031ed46c75bd3c94dc55c872f45eb2",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.keysparks.png",
       "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.exlon360.lasergridkeyboard",
+      "name": "键盘特效 · 激光网格 · LaserGridKeyboard",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Lasergridkeyboard tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Lasergridkeyboard для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Lasergridkeyboard 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.lasergridkeyboard-1.0.0-zh1.json?v=11ad9d73",
+      "sha256": "11ad9d7354446caf53be261809a633237bb979dc4f3e864710ea0ab09c95e1bc",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.lasergridkeyboard.png"
     },
     {
       "id": "com.exlon360.gravitykeys",
@@ -17194,6 +17803,28 @@
       "sha256": "1e67a0c92a46ebb252859fd8a65e08d9f704f88482fd8c1347bf77bb09382d23",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.typewriterkeys.png",
       "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.custom.menu18",
+      "name": "长按菜单 iOS 18 风格 · Menu18",
+      "version": "1.0-zh1",
+      "author": "Custom · 007over汉化",
+      "description": "Menu18 tweak for 03 主屏幕 on iOS 27. / Твик Menu18 для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Menu18 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.custom.menu18-1.0-zh1.json?v=36e49cd4",
+      "sha256": "36e49cd47ce1467df4cef59ac6ae98f132cba37728ff759c28c308f57322aa0e",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.custom.menu18.png"
+    },
+    {
+      "id": "com.exlon360.comicboompopups",
+      "name": "长按菜单 · 漫画拟声弹窗 · ComicBoomPopups",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Comicboompopups tweak for 10 外观动画 on iOS 27. / Твик Comicboompopups для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Comicboompopups 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.comicboompopups-1.0.0-zh1.json?v=ea63e822",
+      "sha256": "ea63e822e1e242393cc89d3f35645cc8d8d5ce539269714b64727389e6cb3e0a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.comicboompopups.png"
     },
     {
       "id": "com.exlon360.appversionspoofer",
@@ -17297,12 +17928,12 @@
     {
       "id": "com.afnas.badgehider.settings",
       "name": "隐藏/玻璃角标 · 仅隐藏设置角标版 · GlassBadge",
-      "version": "2.8-zh1",
+      "version": "3.0-zh1",
       "author": "Afnas · 007over汉化 · 木斯修改",
       "description": "Settings tweak for 03 主屏幕 on iOS 27. / Твик Settings для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Settings 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.afnas.badgehider.settings-2.8-zh1.json?v=011bd398",
-      "sha256": "011bd3988b1f1c85600483cad8b46da29be821f2ef03ab35af3a979acdaa88b7",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.afnas.badgehider.settings-3.0-zh1.json?v=d060bfea",
+      "sha256": "d060bfea10f57a802a36d72cf5829f1b122dc3fa7b9667a4584155304570bfd0",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.afnas.badgehider.settings.png"
     },
     {
