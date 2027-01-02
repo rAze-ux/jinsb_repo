@@ -1,5 +1,5 @@
-# Auto-update JINSB merged repo from 26 sources
-# Runs every 15 minutes and commits updated repo.json
+# Auto-update JINSB merged repo from 43 sources
+# Runs every 15 minutes and commits updated repo.json + en_desc.json
 
 name: Update Merged JINSB Repo
 
@@ -33,5 +33,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add repo.json
-          git diff --cached --exit-code repo.json || (git commit -m "chore: update merged repo" && git push)
+          git add repo.json en_desc.json
+          git diff --cached --exit-code repo.json en_desc.json || (git commit -m "chore: update merged repo" && git push)
