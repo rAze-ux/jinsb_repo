@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "1633 unique packages from 43 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 17:45 UTC",
+  "description": "1633 unique packages from 43 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 18:01 UTC",
   "packages": [
     {
       "id": "com.johndie.edgelauncher",
@@ -4632,13 +4632,13 @@
     {
       "id": "com.alaaya.snapperlite",
       "name": "Frame selection screenshot lightweight version - SnapperLite",
-      "version": "2.1.3",
+      "version": "3.0.0",
       "author": "Alaaaya",
       "description": "Use the system screenshot button, tap the back or the operation button to take a screenshot and then use your finger to frame and crop: drag within the frame to move, drag corners to zoom, drag outside the frame to create a new selection; the bottom bar can be copied, saved/shared, textured, OCR text and QR recognition. / Твик для утилит на iOS 27. / 适用于 iOS 27 工具的插件。",
       "section": "Utilities",
       "iconData": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAADsElEQVR4nO2du24TQRSGz6J9BCBR7DgCEUEoEC0d0IFERZOEAkLPC1BR8Q40OC4gNLSmQzwDRS6IgHwh4vIOHgp7k429l9nZuZzZ+T/JkrXr2T1zfp85M8djbbT+6A1pQui6kCdEOi4S1/RbaE5Pk+67shgxiUmdG4MpymJUjQA4vxxBFUSIhZDyKRxfjcRfpULEVC4AnK9OaTSUDUFwfn0KRShKwnC+PnJFyIsAOF8/mSJkJWE43xwLItRdiIGazM+CoIZ5zkVBTDRJnwB2OBVBZh0ADIIc4JhkFgQV7COIKMIQ5BgMQY6JSUyggDsEIsAxsr8HAEMgAhxjbBb04/Mr5bZX76u3LYKjTelSBCPCsYnnOiAgm2LBMAeEZBMiQBZTEWBzFnTl7ktr96pz/59fXmccNRYBFhOezXvpxpDtdocgjkOLLE0Ygvxe9JmaBVn8Vvpc9jBlOyJAGiRhtxhLwogASZqwEPM4BzSiFMGxxCCLKdujzp0X/nqlATAtR4cDz2KcBIO3+wvH1p7fdGBJPbwTYNA9yD83E2VtZ8OWObXx5jfhQfewwmenIq3t3DBljja82BUx3D1SajfoHlLn2XXN1ujFmwhQh3f/7JYiFBj2vueeW334+/T9qL+c3X73G3WeXtNuly68jIC04+ePZQvBt48XSAji+hr2jrV0ctg7dt6XvBfLXRFFZH37589nRQHXfnq3DlCGaT8DKkXw7Kd3ETDqLxcOQ3mzIa79ZC3A6pM2jd6NtVyH60zIuyRMdPYtl1kHEPFNwEREUev2Nl/rZozfnyi3bW+vaLREPwEkYd79Y50DEtpbSzTe+6PUjuvYn+BNKaK9dZmIiMZ7f6U/60PfvIiANO3NS0RENP7wL/ecD45P8HIWRETU2ryYcdS/vhgrR//6+nHhWOvWYyP30o1N27EzThrsjHOLsd3REEAObE10i8F/SWJ7uhTYnu4a5AC34C9KrmlABJzs96U+t7LxwMz9Dz6pN27CLEiWkGziuTMuIJuYlqPDsYlnOTogmyCALIZsipbW7zHsbTjwTMIBwTQJhwPPHBAQMZGICGHgisiLP+k1mQB2xvEmyQEYhuwze4gP/O4UzIIckxYAw5A9zh7kJs4nYYhgnrlnSWIIckpWEkYUmGPxcbY5EQAR9FPpgc5JA4igh/xHmovicjREqE+u84nkFmIQQZ1C5xPJz4KSC0EIOUodn1C1FIFoKEfa+URq64D0DSDGlEpOT1O3GBeyGMpOT/MfIRIp5QNotdMAAAAASUVORK5CYII=",
-      "file": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/packages/com.alaaya.snapperlite-2.1.3.json",
-      "sha256": "028d383650cd41226cc17480900bba7dedcac0fb01fc8d091ce5472183a13f0e"
+      "file": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/packages/com.alaaya.snapperlite-3.0.0.json",
+      "sha256": "658a6ce591bd2d0509b06d8595652b32b8f8dd67a8a4bec88fad7a818c298eb2"
     },
     {
       "id": "com.xandergreer.camremap",
