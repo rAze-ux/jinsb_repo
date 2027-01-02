@@ -35,6 +35,37 @@ def _load(path):
 CACHE = _load(CACHE_FILE)
 PKG_CACHE = _load(PKG_CACHE_FILE)
 _tl = threading.local()  # per-thread count of failed translations
+
+# Google Translate blocks fast clients ("too many requests"), so: one request at a time-ish,
+# a pause between requests, and a circuit breaker that stops translating for this run when blocked.
+TR_DELAY = float(os.environ.get("TR_DELAY", "1.2"))      # seconds between requests (all threads)
+TR_WORKERS = int(os.environ.get("TR_WORKERS", "2"))
+TR_PAUSE = float(os.environ.get("TR_PAUSE", "180"))      # pause when Google says "too many requests"
+_tr_lock = threading.Lock()
+_tr_next = [0.0]
+_tr_state = {"streak": 0, "pauses": 0, "off": False}
+
+
+def _wait_turn():
+    with _tr_lock:
+        wait = _tr_next[0] - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _tr_next[0] = time.time() + TR_DELAY
+
+
+def _backoff():
+    with _tr_lock:  # everybody waits while we pause
+        if _tr_state["off"] or _tr_state["streak"] < 6:
+            return
+        _tr_state["pauses"] += 1
+        if _tr_state["pauses"] > 3:
+            _tr_state["off"] = True
+            print("Translator is rate-limited: translation stopped for this run, the next run continues.")
+            return
+        print(f"Rate limited: pausing {TR_PAUSE:.0f}s ({_tr_state['pauses']}/3)")
+        time.sleep(TR_PAUSE)
+        _tr_state["streak"] = 0
 # Time budget: after it is over, the remaining tweaks are passed through untranslated and the
 # next scheduled run continues (everything translated so far is cached). Protects the first,
 # long run from being killed by the CI time limit before anything is saved.
@@ -63,17 +94,21 @@ def tr(text, target):
     key = f"{target}|{text}"
     if key in CACHE:
         return CACHE[key]
-    if GoogleTranslator is not None:
-        for attempt in range(3):
+    if GoogleTranslator is not None and not _tr_state["off"]:
+        for attempt in range(2):
+            _wait_turn()
             try:
                 out = GoogleTranslator(source="auto", target=target).translate(text[:4900]) or text
                 CACHE[key] = out
-                time.sleep(0.1)
+                _tr_state["streak"] = 0
                 return out
             except Exception as e:
-                last = str(e)[:60]
-                time.sleep(1 + attempt)
-        print(f"  translate fail: {last}")
+                _tr_state["streak"] += 1
+                if _tr_state["streak"] <= 3:
+                    print(f"  translate fail: {str(e)[:70]}")
+                _backoff()
+                if _tr_state["off"]:
+                    break
     _tl.fails = getattr(_tl, "fails", 0) + 1
     return text
 
@@ -470,8 +505,8 @@ def process(pkg):
     f0 = getattr(_tl, "fails", 0)
     alts = p.pop("_alts", [])
     p["section"] = norm_section(p.get("section", ""))
-    if time.time() > DEADLINE:
-        return p  # out of time: keep the source texts, translate on the next run
+    if time.time() > DEADLINE or _tr_state["off"]:
+        return p  # out of time / rate-limited: keep the source texts, translate on the next run
     names = [p.get("name", "")] + [a[0] for a in alts]
     name_src = min((n for n in names if n and n.strip()), key=text_rank, default="")
     p["name"] = tr(name_src, "en") if has_foreign(name_src) else name_src  # name: English only
@@ -487,7 +522,7 @@ def process(pkg):
 
 
 def build(raw_packages):
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    with ThreadPoolExecutor(max_workers=TR_WORKERS) as ex:
         final = list(ex.map(process, raw_packages))
     final.sort(key=cat_key)
     return final
