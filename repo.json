@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "485 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 01:30 UTC",
+  "description": "505 unique packages from 28 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 01:45 UTC",
   "packages": [
     {
       "id": "com.jinsb.perf120app",
@@ -339,13 +339,13 @@
     {
       "id": "com.jq.qimaolite",
       "name": "Lọc\nQimao Clean · 七猫净化",
-      "version": "1.2-zh1",
+      "version": "1.5.11-zh1",
       "author": "JQ · 007over汉化",
       "description": "Qimaolite tweak for Apps on iOS 27. / Твик Qimaolite для приложений на iOS 27. / 适用于 iOS 27 应用的 Qimaolite 插件。",
       "section": "Apps",
       "app": "com.yueyou.cyreader",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.qimaolite-1.2-zh1.json",
-      "sha256": "0253988d0f68b49730b55501ebcf5755b7eee2657ee5fabbeed76d5e4909501a",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.qimaolite-1.5.11-zh1.json",
+      "sha256": "6f549c185b87008fdb7f4ff0d96c45a121b4b2504dd3432339205a967ffb967c",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.jq.qimaolite.png"
     },
     {
@@ -363,13 +363,13 @@
     {
       "id": "com.jq.fanqielite",
       "name": "Lọc\nTomato Clean · 番茄净化",
-      "version": "1.5-zh1",
+      "version": "1.6-zh1",
       "author": "JQ · 007over汉化",
       "description": "Fanqielite tweak for Apps on iOS 27. / Твик Fanqielite для приложений на iOS 27. / 适用于 iOS 27 应用的 Fanqielite 插件。",
       "section": "Apps",
       "app": "com.dragon.read",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.fanqielite-1.5-zh1.json",
-      "sha256": "d571091297493870303606fc380ac4ea88c2ef83bc5c03d5e95ac17e4695faad",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.fanqielite-1.6-zh1.json",
+      "sha256": "be1c50dc9ba88695e00c223540b5047a127f92e82187ddaab1651ad66030fa94",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.jq.fanqielite.png"
     },
     {
@@ -704,7 +704,7 @@
       "section": "Apps",
       "app": "com.tencent.xin",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.boshao.wechatlite-1.0.json",
-      "sha256": "a762a3658047896bca5d7250696f7f670b13d1ee61ad24317e413882995ad482",
+      "sha256": "3ad47af8f657bfa591f5ffa0a9a3a0ec28f28ebde6dc8ead27b16c6d38162030",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.boshao.wechatlite.png"
     },
     {
@@ -1422,7 +1422,8 @@
       "description": "Dynamicislanddemonslayer tweak for Dynamic Island on iOS 27. / Твик Dynamicislanddemonslayer для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Dynamicislanddemonslayer 插件。",
       "section": "Dynamic Island",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.dynamicislanddemonslayer-1.0.0.json",
-      "sha256": "2aaca3020000078c1ca60cf03e3f6acdaa72fcaebec78fec113b62855bef81d0"
+      "sha256": "2aaca3020000078c1ca60cf03e3f6acdaa72fcaebec78fec113b62855bef81d0",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.adnan120hz.dynamicislanddemonslayer.png"
     },
     {
       "id": "my.source.islandlyrics",
@@ -1432,7 +1433,7 @@
       "description": "Islandlyrics tweak for Dynamic Island on iOS 27. / Твик Islandlyrics для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Islandlyrics 插件。",
       "section": "Dynamic Island",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.islandlyrics-0.46.0.json",
-      "sha256": "4a2e8145917cee8085a0f28307205c037318253324f3b8db1f5d0a853b23db2c",
+      "sha256": "2de3aee34aae0be453e2c4e96be2d9dea5fe8946b970d4a99a4905d534078db6",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/my.source.islandlyrics.png"
     },
     {
@@ -1465,7 +1466,8 @@
       "description": "Dynamicislandpokemon tweak for Dynamic Island on iOS 27. / Твик Dynamicislandpokemon для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Dynamicislandpokemon 插件。",
       "section": "Dynamic Island",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.dynamicislandpokemon-1.0.0.json",
-      "sha256": "fcb68b2bb2c4ae100329148a89108b35001882c2204e95c51f435f7af53c8a51"
+      "sha256": "fcb68b2bb2c4ae100329148a89108b35001882c2204e95c51f435f7af53c8a51",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.adnan120hz.dynamicislandpokemon.png"
     },
     {
       "id": "com.adnan120hz.dynamicislanddetectiveconan",
@@ -1475,7 +1477,8 @@
       "description": "Dynamicislanddetectiveconan tweak for Dynamic Island on iOS 27. / Твик Dynamicislanddetectiveconan для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Dynamicislanddetectiveconan 插件。",
       "section": "Dynamic Island",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.dynamicislanddetectiveconan-1.0.0.json",
-      "sha256": "198e8e05e646181c40333b33dba12a5b93a956214ac2060cf35d8242eea32520"
+      "sha256": "198e8e05e646181c40333b33dba12a5b93a956214ac2060cf35d8242eea32520",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.adnan120hz.dynamicislanddetectiveconan.png"
     },
     {
       "id": "com.adnan120hz.dynamicislanddragonball",
@@ -1485,7 +1488,8 @@
       "description": "Dynamicislanddragonball tweak for Dynamic Island on iOS 27. / Твик Dynamicislanddragonball для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Dynamicislanddragonball 插件。",
       "section": "Dynamic Island",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.dynamicislanddragonball-1.0.0.json",
-      "sha256": "4e55f5cd8c35df7175edda571db0e2b7e5620205a6dcbfd29788d5fdd0d93644"
+      "sha256": "4e55f5cd8c35df7175edda571db0e2b7e5620205a6dcbfd29788d5fdd0d93644",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.adnan120hz.dynamicislanddragonball.png"
     },
     {
       "id": "com.adnan120hz.dynamicislandjujutsukaisen",
@@ -1495,7 +1499,8 @@
       "description": "Dynamicislandjujutsukaisen tweak for Dynamic Island on iOS 27. / Твик Dynamicislandjujutsukaisen для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Dynamicislandjujutsukaisen 插件。",
       "section": "Dynamic Island",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.dynamicislandjujutsukaisen-1.0.0.json",
-      "sha256": "d20b9f61e9f5bc623ac56df6dd5fc34edc4571d0171f9a75f9d4787f460b4525"
+      "sha256": "d20b9f61e9f5bc623ac56df6dd5fc34edc4571d0171f9a75f9d4787f460b4525",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.adnan120hz.dynamicislandjujutsukaisen.png"
     },
     {
       "id": "com.adnan120hz.dynamicislandshinchan",
@@ -1505,7 +1510,8 @@
       "description": "Dynamicislandshinchan tweak for Dynamic Island on iOS 27. / Твик Dynamicislandshinchan для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Dynamicislandshinchan 插件。",
       "section": "Dynamic Island",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.dynamicislandshinchan-1.0.0.json",
-      "sha256": "f029ce40f53ecfffb85586c181ce45a918ef8d8a22cd2fc0fa2b942c8650756f"
+      "sha256": "f029ce40f53ecfffb85586c181ce45a918ef8d8a22cd2fc0fa2b942c8650756f",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.adnan120hz.dynamicislandshinchan.png"
     },
     {
       "id": "com.adnan120hz.dynamicislandupinipin",
@@ -1515,7 +1521,8 @@
       "description": "Dynamicislandupinipin tweak for Dynamic Island on iOS 27. / Твик Dynamicislandupinipin для Dynamic Island на iOS 27. / 适用于 iOS 27 灵动岛的 Dynamicislandupinipin 插件。",
       "section": "Dynamic Island",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.dynamicislandupinipin-1.0.0.json",
-      "sha256": "90dbe8b56dca8cabebcfe20ed8a1ff40f55a9bd3ec55d0fdc05fd6841a230707"
+      "sha256": "90dbe8b56dca8cabebcfe20ed8a1ff40f55a9bd3ec55d0fdc05fd6841a230707",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.adnan120hz.dynamicislandupinipin.png"
     },
     {
       "id": "vn.thinh.ngayamduong",
@@ -1721,13 +1728,13 @@
     },
     {
       "id": "com.bvn.jinsb.batterydetails",
-      "name": "Chi tiết pin\nBVN • Chi tiết pin · 电池详情",
+      "name": "Chi tiết pin\nBVN • Battery Details · 电池详情",
       "version": "1.0.1-zh2",
       "author": "BVN · 007over汉化",
       "description": "Batterydetails tweak for Status Bar on iOS 27. / Твик Batterydetails для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Batterydetails 插件。",
       "section": "Status Bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.bvn.jinsb.batterydetails-1.0.1-zh2.json",
-      "sha256": "2ccf5fbaf69f123df0ad2652d0dff625aa23ca398e301c455ab484cbffbfee40",
+      "sha256": "359c683eed6baf5cf7cb7cb9ce476def31786b486dc9bb236e00d1a1e5ec66de",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.bvn.jinsb.batterydetails.png"
     },
     {
@@ -2319,12 +2326,12 @@
     {
       "id": "ch.xxtou.trollspeed.jinsb",
       "name": "Tốc độ mạng nổi\nTrollSpeed · TrollSpeed 网速",
-      "version": "1.0.0",
+      "version": "1.0.1-zh1",
       "author": "Arsh Nijjar",
       "description": "Jinsb tweak for Status Bar on iOS 27. / Твик Jinsb для статус-бара на iOS 27. / 适用于 iOS 27 状态栏的 Jinsb 插件。",
       "section": "Status Bar",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/ch.xxtou.trollspeed.jinsb-1.0.0.json",
-      "sha256": "2555d1627ad71b3550ea52f60f54e22327b90f7d5808927a8c7a2e22d84636b4",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/ch.xxtou.trollspeed.jinsb-1.0.1-zh1.json",
+      "sha256": "347391626acbb4c64f72a752b001923a7a1c4926d07128cc8965484bfe6c7a01",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/ch.xxtou.trollspeed.jinsb.png"
     },
     {
@@ -3616,12 +3623,12 @@
     {
       "id": "io.github.justaiden9.drift",
       "name": "Hình nền động\nDrift · 动态壁纸",
-      "version": "1.0.8-zh1",
+      "version": "1.2.1-zh1",
       "author": "Aiden · 007over汉化",
       "description": "Drift tweak for Lock Screen on iOS 27. / Твик Drift для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Drift 插件。",
       "section": "Lock Screen",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.drift-1.0.8-zh1.json",
-      "sha256": "ecc4fca48050378fcc21556ce38c47ba562422569e3dd7cddffbc8b89626579a",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.drift-1.2.1-zh1.json",
+      "sha256": "44228499022d0364571540b99f8819b50a77a0f1f5b03d5db50e89edae789c1a",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.justaiden9.drift.png"
     },
     {
@@ -4027,12 +4034,12 @@
     {
       "id": "io.github.justaiden9.driftclips",
       "name": "Video chuyển cảnh khoá\nDrift Clips · Drift 锁屏过渡视频",
-      "version": "1.0.1-zh1",
+      "version": "1.1.1-zh1",
       "author": "Aiden · 007over汉化",
       "description": "Driftclips tweak for Lock Screen on iOS 27. / Твик Driftclips для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的 Driftclips 插件。",
       "section": "Lock Screen",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.driftclips-1.0.1-zh1.json",
-      "sha256": "f74fe3ded9b7da0daad2f2ab91a5b27bf19f09011c868cf19606193a65912aab",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.driftclips-1.1.1-zh1.json",
+      "sha256": "fae1fe8cd6a6baadee4729159b4419263a8e6f76daa019d7a78ce04d6e8d0400",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.justaiden9.driftclips.png"
     },
     {
@@ -4328,7 +4335,7 @@
       "description": "Sidedock tweak for Dock on iOS 27. / Твик Sidedock для Dock на iOS 27. / 适用于 iOS 27 程序坞的 Sidedock 插件。",
       "section": "Dock",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.custom.sidedock-2.4-zh1.json",
-      "sha256": "482abda59f2175a5f71bc71c0bb2f035d6024c0862438e73312e8bb3c62047cc",
+      "sha256": "97c629af80a9f4cd34d98274f2704ae787b606447784e49bca50f0d7dc6e8095",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.custom.sidedock.png"
     },
     {
@@ -4624,12 +4631,12 @@
     {
       "id": "com.ginsu.killcontrol",
       "name": "Tắt hết app nền\nKillControl · 一键杀后台",
-      "version": "1.0-zh1",
+      "version": "2.1.0-zh1",
       "author": "Ginsu、jbjfnb666 · 007over汉化",
       "description": "Killcontrol tweak for Dock on iOS 27. / Твик Killcontrol для Dock на iOS 27. / 适用于 iOS 27 程序坞的 Killcontrol 插件。",
       "section": "Dock",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ginsu.killcontrol-1.0-zh1.json",
-      "sha256": "61259d02f0f94d17a22d362548f756bfca2fecd139eeb05aac6652ba84ec381b",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ginsu.killcontrol-2.1.0-zh1.json",
+      "sha256": "0480dc4478a589695ecf1298b57965a9da43e856c681e63210f2edffc3147514",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ginsu.killcontrol.png"
     },
     {
@@ -4734,12 +4741,12 @@
     {
       "id": "com.lxrenz.legacycc",
       "name": "Control Center kiểu cũ\nLegacyCC · 旧版控制中心",
-      "version": "1.7-zh1",
+      "version": "3.0-zh1",
       "author": "lxrenz、lxreeeeeeeeenz · 007over汉化",
       "description": "Legacycc tweak for Control Center on iOS 27. / Твик Legacycc для Пункта управления на iOS 27. / 适用于 iOS 27 控制中心的 Legacycc 插件。",
       "section": "Control Center",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.lxrenz.legacycc-1.7-zh1.json",
-      "sha256": "b47abb46f4bb66865b95f2c1b238465dd94b9c88bde8ffc6e7ca5ddf7ea541a0",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.lxrenz.legacycc-3.0-zh1.json",
+      "sha256": "e73c89e8997098d72b43495d16c2b8e1109a3253f407aafc8a0dcd06f4a42e99",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.lxrenz.legacycc.png"
     },
     {
@@ -4838,7 +4845,7 @@
       "section": "Gestures",
       "only": "bar",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.edgequickpanel-1.5.0.json",
-      "sha256": "982c0bdb924e4bfeabce79a7ad96d20760ac35c0c3400c60ab900043cc75b220",
+      "sha256": "ddbc0bfb087e5a688d4e3d7078ea90d1662eba1ca0a80304e35b7c0ecb850482",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.leguan.jinsb.edgequickpanel.png"
     },
     {
@@ -5222,12 +5229,12 @@
     {
       "id": "io.github.strezzy.pulse",
       "name": "Huy hiệu nảy sáng\nPulse · 角标脉冲",
-      "version": "0.1.22",
+      "version": "0.1.23-zh1",
       "author": "Strezzy",
       "description": "Pulse tweak for Themes / UI on iOS 27. / Твик Pulse для тем и интерфейса на iOS 27. / 适用于 iOS 27 主题与界面的 Pulse 插件。",
       "section": "Themes / UI",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.pulse-0.1.22.json",
-      "sha256": "5ab19ce14c4496315044e9425ecd6e1c56f019fca78c722b44827a50ccc19b63",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.pulse-0.1.23-zh1.json",
+      "sha256": "2d22a7ce9a864c1c90e744fa86f9df485510409636e9e3a0db7d0a2928e8c4bd",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.strezzy.pulse.png"
     },
     {
@@ -5293,7 +5300,7 @@
       "description": "Chroma tweak for Themes / UI on iOS 27. / Твик Chroma для тем и интерфейса на iOS 27. / 适用于 iOS 27 主题与界面的 Chroma 插件。",
       "section": "Themes / UI",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.chroma-0.1.3-zh1.json",
-      "sha256": "03ec89ec50f73f1f860f2c71622dad73f9732474e9ec05ebe922bb130b8f7bd3",
+      "sha256": "b9e7fa5a95131d0e102063576adb08434641e9bb1c71c59f04da113aa918c919",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.chroma.png"
     },
     {
@@ -5386,7 +5393,7 @@
       "description": "Goose tweak for Entertainment on iOS 27. / Твик Goose для развлечений на iOS 27. / 适用于 iOS 27 娱乐的 Goose 插件。",
       "section": "Entertainment",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.goose-0.1.2-zh1.json",
-      "sha256": "1df39cf7c0d3a000494a954af3faa0c6bd15acb0f7f249d8b8d00de58a5b8a9b",
+      "sha256": "010c535ce3e054bcd4a93780da407c7fd8185c1e0732e52a6ff6f2faa5947fa3",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.0ruka.goose.png"
     },
     {
@@ -5408,7 +5415,7 @@
       "description": "Live2Dpet tweak for Entertainment on iOS 27. / Твик Live2Dpet для развлечений на iOS 27. / 适用于 iOS 27 娱乐的 Live2Dpet 插件。",
       "section": "Entertainment",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ting.live2dpet-0.5.2-zh1.json",
-      "sha256": "bd7fb22b74f882085dbf887b583c067ad82b20176d1ab0c9cb2245e521da96b4",
+      "sha256": "fc9f4f0525d3e2f019a050c46a1495332a78435bbef16b7e31670a3d7430ea99",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ting.live2dpet.png"
     },
     {
@@ -5648,12 +5655,12 @@
     {
       "id": "com.8dcool.blurtune",
       "name": "BlurTune\nBlurTune · 模糊调节",
-      "version": "0.1.29",
+      "version": "0.1.31",
       "author": "8DCool",
       "description": "Blurtune tweak for System on iOS 27. / Твик Blurtune для системы на iOS 27. / 适用于 iOS 27 系统的 Blurtune 插件。",
       "section": "System",
-      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.8dcool.blurtune-0.1.29.json",
-      "sha256": "438eda1084751e12b3b3e79341e7f946bb768515475ac5c1b7f6adba239005df",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.8dcool.blurtune-0.1.31.json",
+      "sha256": "f78345073c57ba4da0ea192da96feecc0361ee3052a50d028cda443cab188667",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.8dcool.blurtune.png"
     },
     {
@@ -7408,6 +7415,17 @@
       "iconData": "iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAIAAADTED8xAAAdUUlEQVR4Xu2dC4xV1dXH9+Pcc9/zZAYECygWEVAEtValhsRiQbRGaRtabdJ8fZAY1PioNm38mta2tqn90Eqttk3bpNUYU0stHwhaLaWgH2mKUECQCvXBjDDjzNyZ+zz3nLP3l7XPvXcuMwMM994Zz9y9fpkoDHDuunPXf++19mMtSsYdRgmj1BVSlr10Y4idN8mc0WzMmxKMm+ziaUFHyClxY1qj4QhJx91IpHokIQajHf3OsaRjMLq7w0rmxf5j1jt9zlsf5PtzovQSlBDOqJBSlPvEuDB+rkXB74kQ8HPxOLvRuGhq8PLpoflTgrNaA5NjPBSgBqOSEMeVhBLHJTZ6/0RGEhJg1OCESGJwSglxhMzZ8njKPdxj7ztm7Xw3969O62i/471LSghjREhywug4loyHADiFd+YWBX9+m7l0duS6C6LzJgdbI4wz6ghpOTLvwgAA75wWzKLFXyATF0kK3gwDnyyMgyanQQMGO1fInozYf9zadCD90qHMm915751yBn/ZHfsJYWwFwCkRxfc/tcG46cLYdXOiC6cFm8I874qcLW2XSCIppYzAjwbRBCk9x5CU0AAnoQA1OUtk3dc7rE0H0+v3pjoHYE6AqIGMrQzGyuk4BcV7Id2SWeHPXRxfNjs6pYHnXZLJC0dIRikO8IiaFZQepDQYjZjM5OTYgLv5UPrZ3cmth7OEQORMx0wGtRcAU48suf6axc3XnBcxOUlaIu+C33t/AUGGI5QSTE7jQZZ3yctvZdZt7yvJoORXNaSWzuhlMF6sv2RWwfU5IwM5IaVkDGMcZFRA7CAgMG4IMVecIAPOTlhHqZ6aCYDTQqx2frv5nWtbl8+JUkIGLFjshIQGQc4cV0Aa0BBkkpAXDqa//WLPm12QJZecrXpqIwBDreTEg+z2xU1rrmqKBZka9dH1kRpQkEGIpSyxbkfise2JpCU8l6v+6dUKwEtkhYSY50cr2hZMDfZmXFeg6yM1xnOqlgjf02ndv7F76+EsUwstVe4YVCUAXoz4713S/M1rWomUSUsEYNkfQcYE24VAg1D6g5d7Ht7a5+0YlLaYKqByZ/VeuD3GH7up/dPzYr1p2LXAFR5krBFwSIC0RPmf96duX9/VlXKr0UCFAvAisMs+Evrtqikzmo3etIDtbgQZLxyXtETZO33Ol5459o/3chWnBGcsgNJa5y2L4o/e2E4IydiQkYzXG0eQAo6QkQCsMN75fNdTu5KVrZCe2QolpLzqVM/qjzf+7ObJjpBZGzbw8DNBxh+D0awtHSF/dvPk1R9v9BaLznSz6Qx81zvO6Qry8A1tdyxu6kq5cMjtDB6AILVHSlgLao/xn25P3LuhG+aBMzlMaozSInWgs+D9a65qOjbgcHW6FUE+XDwvPDbgrLmqiRBy74ZuLyIZ5R7BqEKg4n0F8uPr226/qqkr5XhnuxHED1AClw26Us7tVzX9+Po2ATuwo/XPUQmAM0g4vnp5452faDqegts9fnjbCFKOwejxlHPnJ5q+enmjI+QoD+Cc3pW9RdYvLIw/vnJyyhJ4hhnxLd7GcCzIbnvu+NOvw7rQaffITiMA7xGLpgVfXH2240ov0UYQ3+KdQDM4vfbJo7s6rNNq4FQhkHeFty3Kf/+Fs6Qktovej/gdSsFRpSS//8JZbVEuxGlOJ5xKAN5gv+7m9unNRtYebVCFIB8unJGsLac3G+tuho3aU8csJxWAurBM7rq6+cZ5sd6Ma4wqW0YQX2Aw0ptxb5wXu+vqZleAM5/MrJH/wIucFp8T3vBf0zJ5SHwRZMIhJYmY7IZfd2z/T/ZkycAIAzul8C/jQfaTG9rkh1GrCEFqgtoSlj+5oS0eZFJVZBnOCAJglApJbruyacHUYNISo1xPRRC/wRmUYlgwNXjblU1CgmMPt3Dot6AulyCzWgPb13ykyrs2COITKCWL1713uMf23LucYTOAOkLx4LJJMRMu5CPIRMcVJGayB5dNgjcy7ITQCQLwTtJdOTO84oJofw6DH6Qe4Iz058SKC6JXzgyrY0InnwG8mOeuq5u8PBhB6gMvA77rajguOsSxB+VQGv6Xzo4O4PCP1BFedbals0eYBAYFUBr+odoEDv9IfSFhFWiESaAgABz+kfrmZJNAcQZQTVhuWRQPqEYd9f2zQPRESBlg9JZFcbUcVNgAAAHAPXcp22N82Zwo7HzhyQekHuGUJi2xbE60PcZdKT03BwF4Hr/ywvhZcSPv4skfpD6hlORdcVbcWHkhTAKe24MAhFLDdXMjtgsdO+rz3SOIar5lu/K6uRFKwe1BAF5PsnNbAoumhTJ53PxC6hnOoEHRommhc1sCcDqIwRcM+Z86P9oc5nYt6k0jiJ+xhWwO80+dH1XxD2VCSkbJigsw/kG0wIuCVlwQgRu/UjIhSXsM2lNnbVACgtQ3jMKFyXlTgu0xA6IgQsiCqcHWCMQ/uP6J1D1wa17I1ghfMDVYWAW6YkYI+rPj/heiB1K1ZL1iRkj1YKXkwrOCMPzjAiiiB5AGCHnhWUGo9xwPslmtRt7BBADRBUZJ3pGzWo14kLFzWwPtMQO2wDADRvRAFc+S7THj3NYAO7clEA5Q6O+FINrgShIO0HNbAmxOm6kyYG3eOoKoe2EGo3PaTNYUhpIpCKIbUpKmMGMXTws5xaOhCKIJlBJHyounhZjlCMx+EQ2hhFiOYNMaDVvgFgCiF5QQW5BpjQY7uzGAa6CIbngroWc3BpjaA0YQ7VCTAO7/IhpDvSuRCKItKABEa1AAiNagABCtQQEgWoMCQLQGBYBoDQoA0RoUAKI1KABEa1AAiNagABCtQQEgWoMCQLQGBYBoDQoA0RoUAKI1KABEa1AAiNagABCtQQEgWoMCQLQGBYBojaH1uz8ptegXBTW3a1V322/21A8ogDIoJVRNia5DhFvth0wZYQb8Vwr4qgC/2VOPoAAUytWknZP5DKGMhRtZsLHKj1u6eZHqkcKmRoiaEXja6GXgN3vqFxQAIYxLO0fsHG+bFZ673JxxqdE+m8XaCsKoANVxROYzTtchu2NPbv8L+Y49oLJgnAjn9M/zmz11De3873Pr+g2eDsZlJsFbpseX3h+et5wGY6f7B2eOcK0jO5J/+Yl1ZDuLtEBicIqePH6zp97RWwCMyUwiNHdZ08r/KQz5XugPHTNrUTPbi3kYh/8Kd2DL91Pbfk7NsEoMRsqP/WaPBmgsAGbITG/0yq803viQclBHeWot/H44wvXC+sw/n0k8dzekBMMF4Dd79EDXfQDlbaG5y8D7pQtDNTNO8H6pApVqvsphHATg2pFLVjVc+w2R7lUvV4bf7NEGLQUA7UGyvGVG02fWqpG4uPrp4a1awoBd3ReRJ66lUsINIpzYktvD81fIbKIQGnkRl6/s0QktV4FgxTPbsOxbLDpJRT5lPwRwfRgUZC4pPRlUhhQs3KRcXAmsgNeQgTZc/13ryGvw0l4y4Dd7dEI/Aajh1mg7LzR3mXI+laGWxn7KrCOvpnf8yu7Yrf60os1cSqUQRuuMyGW3RhZ9tvgIJQPGiHSN1nNCc67J7l5PI02ECH/ZI6veAZxQaCgALvKZ6PzraSB8wvCvxv7kK2uTLz4kCWGBSEW+X4Lm3zluvbUt98bm5s8/QWGSkYX5BKYEGVm4MrvnT+rXPrNHM/QTgAo5zBmXqg+6GJwIlzCef3tncstDNBQHf4V1myp8QRJqmDTUlN31rDn9ktjVt6kHqtlGrbEaUy9ikWbpWISb/rKH8VNtU9QdmiXBlBLh8HCT0T676ItFIUiZ2v4k/EalqoXtqopXgbwMWDgs2pJ+7Tcilxx0LMgxJIu28paZxM0T4frIHidfedozMdFMAJDeujTUwOLtgzOAygREPmUf3Q27VNUfgytPKrjpJjqcY2+oly4eiZOS8gBrmCwFrMD6yR57rHZC/Ip+AvAccfiZHG+wHxPkyJllyQYf2VNN2Dch0VIA5dH/ODGiY5V/c5w977T26IK2AkAQAAWAaA0KANEaFACiNSgARGtQAIjWoAAQrUEBIFqDAkC0BgWAaA0KANEaFACiNSgARGtQAIjWoAAQrUEBIFqDAkC0RlsBjHj7cZyvZZXb4Dd7dEFLAUDNw7J6WAW8m7tjoQE5cmuMkg1+s0cn9BMApdK2pJUa/JQphdIMZpS3ngOFerwuSTUBqrC4LNzMJ82C5w0+Gb4vrSR8x2/2aEbtPuwJgZSEBUS6x+k6BPaW1ylhRvTyL0KrGKoqOdcASrgpMn3hi27gDVMKFdLhRaFEnMgNuN2HKTcJ4z6yxwieQR+nukAzAahhWLp5u3Ov+viKkTeUQxPhBTeFF94sEkela6uxubovIsTA+4Epc+KfvM9z+mKoJQiRTve/3fQHhAegTqKv7Bmr2jA+Rb/SiETQQCi3b1N08WpaHu1AIESaVz1hTluQ3vk7t7+jOleQLNIcveLLDUvvY7FJXj3GMheg2b0bpJOHrmF+s2f0nfzqAi07xFAmrdSk1c+bMz/mVQUd8lHKfNru3KdcocLy0FK6xqRZEPkUY57i8C8h8LKS3WuXiEwvzABeeXRf2aMTGs4AyqspGdj8vUlfW1+oAToY9EsiICE2Z15eAzeAgriQ5g4+SjiEB1KvPOL2vUejrYXicH6zRyf0ywGgHZigwQbryI6BF38I3TFOKJNIC10toLRtdV+QcJ+YT7t5wgO5A1tS2x6nkebB1/WbPTqh5QygWuKxSEvqb+uMtlmRS1aVmtgVP3pPBrVDqmLR3LQ79yb+cDcNhIY+2m/2aIOWM0AxHqdmOPHcPcm/PqKGalYY8lWYXhsHgIK7oqAubuT2bez59SqR6ycjrzb6zR4t0DIJLqGic5HuDc9f0bD8gULTAI/qF0PKmg2L9AfJrY+lt/+CGCastZ+sArvf7NEAvQXgwQyZTdBQQ/CjSyILVwamzucNZ9UkBBLpHvv4m7l9G3L7NzuJo9A2bzTS8ps9dQ0KwNMAJ64j8ynYJ4s085bphcbxFR4NUm3A8mmn+7BI90g3z8wIhD2jb73hN3vqFxTAYDwELRwJIa4NO8HDO2icKZTBSQce8M4anfm2mt/sqU90XQUaAZWwUk64SRknotjOqGKot5RUmferYxr+sqc+QQEo4EAyk3ZO5jOEMhZuZOHGKj9w6eZFqkcKmxohakZGFf0PzkY+s6d+QQFAAgCHQO0cb5sVnrvcnHGp0T67kANUdixUnSeT+YzTdcju2JPb/0K+Yw+oLBgfVWTlN3vqGu1zAMZlJsFbpseX3h+et5wGY7X/uIVrHdmR/MtPrCPbWaSlcPjiZPjNnnpHbwEwJjOJ0NxlTSv/pzDkews1ZUv4VeFtJnibysId2PL91LafQydWykbOif1mjwZoLABmyExv9MqvNN74kHJQp5CzjgVwKg7C+sw/n0k8dzekBMOP3fvNHj3Q9SiE8rbQ3GXg/RK6VcOpuPJV/4p7xJf+YTneqTjXjlyyquHab4h0r3q5MvxmjzZoKQBKiZ3lLTOaPrNWjcQwNg9+4rBmL9SAXd0XnKxWAVUBSjicPI0tuT08f4XMJgY3m/1mj05ouQoEK57ZhmXfYtFJKvIp+yGA64MYZC4pPRlUhhRw8AGifyWwkgZgxKEN13/XOvIavLSXDPjNHp3QTwBquDXazgvNXaacr+zYs/J+68ir6R2/sjt2qz+t6GAopVIIo3VG5LJbI4s+W3yEkgFjRLpG6zmhOddkd6+nkSZChL/sgdowGqGhALjIZ6Lzr6eB8AnDv/L+5Ctrky8+JAlhgUhFvj8Y8OTfOW69tS33xubmzz9BYZIp3otXB4UiC1dm9/xJ/dpn9miGfgJQIYc541L1QReDE3UzOP/2zuSWh2goDv4K6zZV+IIk1DBpqCm761lz+iWxq29TD1SzjVpjNaZexCLNUIaIm/6yBwpk1Og6xERAsyQYKlU5PNxUOPpfCvEh1JGp7U/CR6ZS1cJ2VcVrQV4GLBwWbUm/9huRSw46FuQYkkVbectMuCQpXB/Z4+QrT3smJpoJANJbl4YaWLx9cAZQmYDIp+yju2GXavSHlk+LFISbbqLDOfaGeuniATspKQ+whslSwAqsn+yxKz0BPlHRTwCeIw4/7ewN9mOCV3V0GCUbfGRPNWHfhERLAZRH/+PEiI5V/s1x9rzT2qML2goAQQAUAKI1KABEa1AAiNagABCtQQEgWoMCQLQGBYBoDQoA0RoUAKI1KABEa1AAiNagABCtQQEgWoMCQLQGBYBoDQoA0RptBTDi7cdxvpZVboPf7NEFLQUANQ+HtwH2bu6OhQZUr5fhlGzwmz06oZ8AKJW2Ja3U4KesenhRM8pbz4FCPeV1QqsEqrC4LNzMJ82CJw0+Gb4vrSR8x2/2aIZmApCSsIBI9zhdh+CDLq9Twozo5V+EVjFUVXKuAZRwU2T6whfdwBumFCqkw4tCiTiRG3C7D0MXPcZ9ZM/IHbzrGc0EoIZh6ebtzr3qUy1G3lAOTYQX3BReeLNIHIUukTA2V/dFhBh4PzBlTvyT93lOX/AjUJ10uv/tpj+AHpKE+suesaoN41P0K41IBA2Ecvs2RRevpuXRDgRCpHnVE+a0Bemdv3P7O6pzBckizdErvtyw9D4Wm+TVYyxzAZrdu0E6eega5jd7RkxX6hctO8RQJq3UpNXPmzM/5lUFHfL5ynza7tynXKHC8tBSusakWRD5FGOe4vAvIfCykt1rl4hML8wAXnl0X9mjExrOAMqrKRnY/L1JX1tfqAE6GPRLIiAhNmdeXgM3gIK4kOYOPko4hAdSrzzi9r1Ho62F4nB+s0cn9MsBoB2YoMEG68iOgRd/CN0xTiiT6HW39krbVvcFCfeJ+bSbJzyQO7Alte1xGmkefF2/2aMTWs4AqiUei7Sk/rbOaJsVuWRVqYld8aP3ZFA7pFIUN+3OvYk/3E0DoaGP9ps92qDlDFCMx6kZTjx3T/Kvj6ihmhWGfBWm18YBoOCuKKiLG7l9G3t+vUrk+snIq41+s0cLtEyCS6joXKR7w/NXNCx/oNA0wKP6xZCyZsMi/UFy62Pp7b8ghglr7SerwO43ezRAbwF4MENmEzTUEPzoksjClYGp83nDWTUJgUS6xz7+Zm7fhtz+zU7iKLTNG420/GZPXYMC8DTAievIfAr2ySLNvGV6oXF8hUeDVBuwfNrpPizSPdLNMzMCYc/oW2/4zZ76BQUwGA9BC0dCiGtLJz9CB40zhTKIdnjAO2t05ttqfrOnPtF1FWgEin2tKadmpAbHgQr9xUSlGbXf7KlPUADDUb2SarQOVAv8Zk9dofMyKIKgABC9wRkA0RoUAKI1KABEa1AAiNagABCtQQEgWoMCQLQGBYBoDQoA0RoUAKI1KABEa1AAiNagABCtQQEgWoMCQLQGBYBoDQoA0RoUAKI1KABEa1AAiNagABCtYT6qf4Mg44skhAUYRQ0gGiIJCTDKjvbbAU41aw2I6I6UJMDp0X6bdfQ7AeanQoAIMvao4Z909DssaGAagOiIJCRoMLa7I2dQDIEQvZCSGJTu7sixRFaUt/FEEE2glCSygh3szjtCogYQraCUOEIe7M6zI7121pa8rJczgtQ9nJKsLY/02uxIj92VcnAlFNEHbw20K+Uc6bFZ0hKHexzToAL3wxA9EJKYBj3c4yQtwaQke9+31H4wKgDRAklkgNG971tSqsNwr72TU3kw5gGIFlBKHSFfeycHDXIJIXs6rZ6MC5MAzgFIvQMJAKM9GXdPpwUCYJR0pZz9x6xwANMApP4RkoQDdP8xqyvlMOjFTMHvNx7IwEIQpgFIvQMJAKcbD2SEJIxS5vVx3vJmui8LUVC9v31EdwKM9mXdLW+mCSGCSCYEYZQc6bV3deQiJnOF7j8gpI5xBYmYbFdHDrbAKAHnhzxAHYbb9AZGQUid48U/m97IwAKoWvYEAbhq9ee5vcn3k47JYWcAQeoPKYnJ2ftJ57m9yZLbgwCkJJzSrpS7+WA6HmSeHhCkznCljAfZ5oPprpTLi1cAilUh1MXgp3YlbSG9qQFB6gxGqS3kU7tg+PccvhACwXSgUuFX386+dCjdEMJUGKk3XEEaQuylQ+lX384yCr89QQAgCTXur92WELLwawSpGyiFLbC12xIlVx8qAJwEkHrlZMP/YAjkUZoEJE4CSB1BKaz0DB/+hwqgNAlsPJBuxEwAqQtcQRpDbOOBodH/0BCoOAvA/x/Y/EEqLzgWDkUmPpyRVF48sPkDFeQMfT9DfVwIwhk93GM/si3REuG2i3sCyATGdmVLhD+yLXG4x+aMimEnfUYY5IWUjJLHX03s6bRgX2zYv0GQCYErSDzI9nRaj7+agJM/I+3wjiAALwNOWuKeDd2UUjwhikxQGIXLX/ds6E5aUPxqxBMOI4f5riAGo9v/k33wpZ7WKHfwwjwy0XCEbI3yB1/q2f6frMHoyQKZk+a5jpCckbXb+p7fn2qJcAcDIWTi4AjSEuHP70+t3dbHGTjzyWw/1UKPN2Ws+WPXu31OOHBSDSGIr3AFXHp8t89Z88cu76znKTiVAODOGCPdaffWp9+nlAT4aZ6FIB86qugVJLG3Pv1+d9plDNy4QgF4h+Q4I7s6rDvWd4UCUEgdl0UR3+L5ZyjA7ljftavD4mzw0FslIZCHSojJ068nv76huz3GXUyIEb/iCtke41/f0P3060ljFN4/9CjEyfAWhX65s//RvycmxwxcFEJ8iCPk5Jjx6N8Tv9zZf4plnyGM9u4LVUflhCQP39C25qqmrqTDOV6cQXyBJMR1ZXvcWLcjce+GbqaW/EcZqxujfAfe4zgj927oJoTcsbipK+UOOVqNIOOP5+tTGoyfbgfv5yrrHaX3j3Q46JRQClOBkGT1xxt/dH1bzha2C6pAkA8FV8CaTyjA7v/f7if/rx/G/tOte1YYApWgUE4RXviWRfFHb2wnhGRsYeB5CWTccYSMBGD0vfP5rqd2JWHs98q8nQmjzQGGYDCor3vZR0K/XTVlRrPRmxYGP5OXRZDqcFzSEmXv9DlfeubYP97LeQ5ZwSMrFICXD7iCtMf4Yze1f3perDcNJ6dxJkDGGrizTkhLlP95f+r29V1Q42R0K54jUrkAShoghNy7pPmb17QSKZOWCGC/MWTMsF2o7UMo/cHLPQ9v7St3wsqoSgDeKpCXFi+ZFf7RirYFU4O9GdfbP0aQGuI5VUuE7+m07t/YvfUwVDc505R3ONUKwMOLwOJBdvvipjVXNcWCbCAH1w9QBkj1uALG2YYQS1li3Y7EY9sTSQvWXSoL+odQGwHATESJd33y/HbzO9e2Lp8TpYQMWCgDpHIKrh+EQ2gvHEx/+8WeN7vy5c5WPTUTgLen4K2QEgIR0ZrFzdecF+GMqNlAQiuO6u1FNEASIlTTOq9I4ctvZdZt79t6OOtF/BWsdZ6C2vuktxDkLUmVZGByuGOZd6HwKK4UISdDSLi5a3IaD7K8e4Lrl/tVDam9ADy4SlBKMvjcxfFls6NTGnjeJZm8cFQJXi+BRjTHS2SFlAajEZOZnBwbcDcfSj+7O+mN+nC1F4r4j8nPaWw9kFMiilvTUxuMmy6MXTcnunBasCnM867I2dJ2oWcBXL0v1qVDdAA8HhxDUkLVWQZqcpbIuq93WJsOptfvTXUOON4aIxsz1/cYWwGUZgNSVo/3/DZz6ezIdRdE500OtkYYV+m85ci8K+EYk4S/7JmFU0QdUFqphBFcFRxhlJicBg2qDi3LnozYf9zadCD90qHMm92Q43qxPpFjNeqXMx4CKEhNvfPyDObsRuOiqcHLp4fmTwnOag1MjvFQAH4okhDHhe0+xyW2kONnIlJrJIGmdHBMRhJDnZ93hMzZ8njKPdxj7ztm7Xw3969O62g/jPeldZTCODgufAjeBc1ZKUi/PKhrDLHzJpkzmo15U4Jxk108LegIOSVuTGuE+zcfgpVI1Ui1QdTR7xxLOgajuzusZF7sP2a90+e89UG+PzdYaITCkE+FhBBgnPl/IZ+ACJvsB+gAAAAASUVORK5CYII="
     },
     {
+      "id": "com.abs571.clippa",
+      "name": "Bản đồ chọn khung · Clippa\nFrame selection map · Clippa · 框选贴图 · Clippa",
+      "version": "1.0.0",
+      "author": "Muse",
+      "description": "Clippa tweak for System on iOS 27. / Твик Clippa для системы на iOS 27. / 适用于 iOS 27 系统的 Clippa 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.abs571.clippa-1.0.0.json",
+      "sha256": "b9e38063362a146546e896f3993533f5e5f4d42729fafb68bc638692bed5ce84",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.abs571.clippa.png"
+    },
+    {
       "id": "com.yaryk007.tweakinstaller",
       "name": "Bảng quản lý tweak\nTweak Installer · 插件管理面板",
       "version": "1.1-zh1",
@@ -7500,6 +7518,51 @@
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/eu.midkin.smartvolumecontrol3.jinsb.png"
     },
     {
+      "id": "local.classichomebar",
+      "name": "Classic Home Bar",
+      "version": "0.1",
+      "author": "Lumid",
+      "description": "The home bar stays at the bottom of apps, as in iOS 18, instead of fading after a second. Full-screen video can still hide it. / Твик для системы на iOS 27. / 适用于 iOS 27 系统的插件。",
+      "section": "System",
+      "file": "https://repo.ya-ebal.mom/jinsb/packages/local.classichomebar-0.1.json",
+      "sha256": "17b34614e3f2fb61f5443a2f5e4f1c899598ce3309eb9840b8c0739048f3f7d6",
+      "icon": "https://repo.ya-ebal.mom/jinsb/icons/local.classichomebar.png"
+    },
+    {
+      "id": "io.github.strezzy.bannerflux",
+      "name": "Dòng biểu ngữ (Alpha)\nBanner Flux (Alpha) · 横幅通量（Alpha）",
+      "version": "0.1.6",
+      "author": "Strezzy",
+      "description": "Bannerflux tweak for System on iOS 27. / Твик Bannerflux для системы на iOS 27. / 适用于 iOS 27 系统的 Bannerflux 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.bannerflux-0.1.6.json",
+      "sha256": "ae9fb2c297cab394e433c43f67d3ee1431c9b110067732cc1fe98ed51b5648d1",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.strezzy.bannerflux.png"
+    },
+    {
+      "id": "com.ajie.nojump",
+      "name": "Dấu trang máy tính để bàn không nhảy · NoJump\nDesktop bookmark zero jump · NoJump · 桌面书签零跳转 · NoJump",
+      "version": "1.0.1",
+      "author": "Muse 为阿杰制作",
+      "description": "Nojump tweak for System on iOS 27. / Твик Nojump для системы на iOS 27. / 适用于 iOS 27 系统的 Nojump 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.nojump-1.0.1.json",
+      "sha256": "d832a5ac1eb61f99b93ac6aaee650d56bcb0612e8e991a850c27e6e9a3b04a89",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.nojump.png"
+    },
+    {
+      "id": "com.mingzi.jinsb.escanu-noad",
+      "name": "Dễ dàng xem quảng cáo\nEasy to see ads · 易视看去广告",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "Escanu Noad tweak for System on iOS 27. / Твик Escanu Noad для системы на iOS 27. / 适用于 iOS 27 系统的 Escanu Noad 插件。",
+      "section": "System",
+      "app": "com.lieju.escanu",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.escanu-noad-1.0.json",
+      "sha256": "c42279d32b4ca275763fe608ef7028ade815e1c76242ff34f123291bfd16e9de",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.mingzi.jinsb.escanu-noad.png"
+    },
+    {
       "id": "com.jxyytf.edgeglow",
       "name": "Edge Glow",
       "version": "1.1",
@@ -7577,6 +7640,17 @@
       "icon": "https://repo.ya-ebal.mom/jinsb/icons/local.ipaddock.png"
     },
     {
+      "id": "com.adnan120hz.controlcenterv2",
+      "name": "Kiểu trung tâm điều khiển · Trung tâm điều khiển góc tròn iOS 18 V2 · Trung tâm điều khiển V2.0\nControl Center Style · iOS 18 Rounded Corner Control Center V2 · Control Center V2.0 · 控制中心样式 · iOS 18 圆角控制中心 V2 · Control Center V2.0",
+      "version": "2.0.0-zh1",
+      "author": "Adnan (adnan120hz) · 007over汉化",
+      "description": "Controlcenterv2 tweak for System on iOS 27. / Твик Controlcenterv2 для системы на iOS 27. / 适用于 iOS 27 系统的 Controlcenterv2 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.controlcenterv2-2.0.0-zh1.json",
+      "sha256": "bf8a55b244c4205d380b2ad6b808e4b58d7d44015e21b2b0e2a702125401a366",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.adnan120hz.controlcenterv2.png"
+    },
+    {
       "id": "com.jxyytf.lagoon",
       "name": "Lagoon",
       "version": "1.1",
@@ -7588,6 +7662,39 @@
       "icon": "https://jayybg.github.io/jinsb-cooltweaks/icons/com.jxyytf.lagoon.png"
     },
     {
+      "id": "com.mingzi.jinsb.foldergrid",
+      "name": "Lưới biểu tượng thư mục\nFolder icon grid · 文件夹图标网格",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "Foldergrid tweak for System on iOS 27. / Твик Foldergrid для системы на iOS 27. / 适用于 iOS 27 系统的 Foldergrid 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.foldergrid-1.0.json",
+      "sha256": "89e6a212671c89655b9920e29273ef28d7c78bdbe3993cc0cc834bd593618aa2",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.mingzi.jinsb.foldergrid.png"
+    },
+    {
+      "id": "com.mingzi.jinsb.wb-menu",
+      "name": "Menu văn bản được sắp xếp hợp lý\nText menu streamlined · 文本菜单精简",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "Wb Menu tweak for System on iOS 27. / Твик Wb Menu для системы на iOS 27. / 适用于 iOS 27 系统的 Wb Menu 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.wb-menu-1.0.json",
+      "sha256": "2884149fbbd9479df71151f911b087ef0c4c570adf1dbfe920aec6e65d19c501",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.mingzi.jinsb.wb-menu.png"
+    },
+    {
+      "id": "com.mingzi.jinsb.atria-home",
+      "name": "Màn hình chính Atria được sắp xếp hợp lý\nAtria home screen streamlined · Atria 主屏幕精简",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "Atria Home tweak for System on iOS 27. / Твик Atria Home для системы на iOS 27. / 适用于 iOS 27 系统的 Atria Home 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.atria-home-1.0.json",
+      "sha256": "754a317696ce479c6ea00df98125b84bb919f1e4474a85b2c4a87db783206fb0",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.mingzi.jinsb.atria-home.png"
+    },
+    {
       "id": "com.shef.extdisplay",
       "name": "Màn hình ngoài\nExtDisplay · 外接显示",
       "version": "0.7-zh1",
@@ -7597,6 +7704,29 @@
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.shef.extdisplay-0.7-zh1.json",
       "sha256": "b1e0314387c088104116493f15492ae749512633fd89f467c58b326c0ef1a6a1",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.shef.extdisplay.png"
+    },
+    {
+      "id": "dev.licht.noface",
+      "name": "Mở khóa đồng hồ để tránh vô tình mở · NoFace\nWatch unlocking to prevent accidental opening · NoFace · 手表解锁防误开 · NoFace",
+      "version": "0.1.0-zh1",
+      "author": "Licht · 007over汉化",
+      "description": "Noface tweak for System on iOS 27. / Твик Noface для системы на iOS 27. / 适用于 iOS 27 系统的 Noface 插件。",
+      "section": "System",
+      "only": "bar",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.licht.noface-0.1.0-zh1.json",
+      "sha256": "aed9bb3210f478e880c86f16aabb12573dbdb6293f5c5c9454fc158b8aacfa76",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/dev.licht.noface.png"
+    },
+    {
+      "id": "com.mingzi.jinsb.wbnetlog",
+      "name": "Nhật ký yêu cầu mạng\nNetwork request log · 网络请求日志",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "Wbnetlog tweak for System on iOS 27. / Твик Wbnetlog для системы на iOS 27. / 适用于 iOS 27 系统的 Wbnetlog 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.wbnetlog-1.0.json",
+      "sha256": "63ca239299970266117b7b04a3014f07b4807838a98196163c26b4ebfc1cea81",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.mingzi.jinsb.wbnetlog.png"
     },
     {
       "id": "me.meowfox.noglass",
@@ -7747,6 +7877,18 @@
       "iconData": "iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAIAAADTED8xAAAXy0lEQVR42u2d329d2VXH19p7nx/3nHvuvbZjJ3YcZ5IOmrY8UcQEqUINL1A0bUVRQe1MKUI8QekL/0vpIw+UgRcQtOUBJNoiVKlUUFUqqLTTJmmcxHF+2L4/zu+z9+LhXN940iR2nMR3n+P1VTJKnGRsn7M+69dee288d24dWKzTKsGPgMUAsFgMAIvFALBYDACLxQCwWAwAi8UAsFgMAIvFALBYDACLxQCwWAwAi8UAsFgMAIvFALBYDACLxQCwWAwAi8UAsFgMAIvFALBYDACLxQCwWAwAi8UAsFgMAIvFALBYDACLxQCwWAwAi8UAsFgMAIvFALBYDACLxQCwWAwAi8UAsFgMAIvFALBYDACLxQCwWAwAi8UAsFgMAIt1mBQ/glcsRJz+ioge+8WT/ioC0Oxf0YGfLAagGeZOtY0TEdG+tdO+cQMiKqUet2gCRNBaG6P3ITH7GGCtR1QQ88AAWObh9w3eEBEiIAopleu6QkjP94WQjuM4jkdEQkrXdR/z6bXPr6qyKgtEoXWV5xkQpVlKxhRFrnVljJ79z/eRYBgYgPnZPREQGaM1AQghlHI8z/c7ge93HMd1XFdKNXPeBAREdYbzNKuVUvl+sI8D7mMFWldVVZZFkedplqVZmlRVWVUVAAiBNQ9MwjHf47lz6/wUntPuicgYQ4joup7fCYIg7HRCx/WUUjUYs5Bw0EnvFwP4rE9ABAgzY94vIHBfQERa67IssjRJkkmWJnmeGWMQUQgmgQF41f7eGCGE5/lBGAVhNwy60nHwUQo0NfpHle9LFBFNKZpaOwBorbM0ieNxHE+yNNZac0xgAF6+yzdaA4Ljer3+QtTt+51ASkkExhgi86os/nAcYOb4jTF5nsWT0Wi4m6YpkRFCCCEYAwbg+KZvjDHGSKXCMBoMFoOgqxxnmgAR4YG0Zr4iIsSaBaF1laXJcLgzHg/Loqg/ut9dZTEARzN9rTURua43WFjq9Rc8zwfA2t/XSYidX3lNQh0TiqKYjIe7uw+yNAEArhAYgCN6fW0MdTrB4tJK1Osr5RhDdXseEZvyjRBRnQIZo+N4svPg3mQyqjEAPFBl8xtnAB5LeGrT7/UXpJR1HGiQ3T8tIADAZDKaYSCl5FDAALyvzNW68v1g6czZdpj+MzB4+GB7Mh5xiVxLdru9U27/WldSqjPL51bPb4RhVNe4s6XW1qxVG2MAwPM6/f6C63pFnhVFXhcGDMApXtIyuj9YXF9/rT9Yap/pPw2DIOz2+guIIkljo7WQkgE4ddJau56/uraxfHZNCKm1bqvpPxEDRBH1BmHYLcsiy9LZyhoDcEpmGWhpaeX8hUtBEBpdNavD8/Iw0K7nDRaWlHLSZKK1rusEBqDNL76qKsdx1i9cXlo+C0Bam1ObBCMikSGCsBtFUT/L0jzPhJAMQJvTnqjXv7DxehCEVVXtD12e6h5AnREpxx0MFsmYJJlAvVzAALTpNddpz8rZtbXzF4UQdcYPrEe7eAwA9PoDz/PjeHx60qH2A1Av7iql1jcuLy4u120Qtv6nhYIgCKNokGZJnmfyFHSHWg5AnfQHQXfj4utB2K2qik3/0OVwx3H6/QVdVUkybn0caDcAaEwVRf0LG5cd1+W056iVsTEoRK8/IDJJPGn3Q2stAIiodbm4tLJ+4VLd7mDrP/qzAwAi6vcXpFTj0V6LH11rAaiqaunMyuraRp30WzvADHY3zcJuTzlqNNyt9xswAM2QMWbl7NrZc+v71s86fv8gDCPP8+PJmMi0j4EWAmCMWV3bWF5Z1VqzEb+UsjgIukEQjsZ7ZNqWSYr29XyWV1aXzqyUZcnm+/KeahmE3fPrr7VvfLpNEQC1LpfOrJw9t84Nn1cRB3w/UI7Tspq4JQAgojHV4uLK6vkNzvtf3eBQGPaUalVfqA0A1JlPFPXXNy6x9b/idRXdjXpENB4N27FO3AIA0BgdBN0LG5c57TmZXKjb7emqiuNJC0ZHRfM3vBqp1PkLr0ml6jOqWCfwzM+tXQi7kTG66QssLQCAzq+/5nm+1ppXu07yULr19UvKcZrudETTj69aXlmNoj5PuZ34eLlRjrt2/mLTG6PNrQGmg25r5y+apqzOIEJ9LtWhPxpgVVifoQQAk/GouQWxam4a6jje6vmNxnggRCxKKMojpGlIHQ+sR3oWgdMknkxGQsgmHj/aXABodW3DcTxjqgak/ohYlNUbl6o3LkNRPMu4EbEs3e98H4oShLA/FBDR6vmL16/9n25mFqoaepTV0pmVqNfXumpG4YsIRVG+cSn7zG/jOIan7TIhAikxjp3v/RDzAhoyeeW67tmz67duXZcoGhcEVBPLL8/vLK+sNaztg4hFieMYJ4cCkDTo8FpE1LoaDBbH473h3o5SqlllcfO6QIZoZWW1cQ/6URF8lB/NeymmoS9FNK3vWfX7C/3+gtbc9+SwfMoAICKlnOWVVcNHe9tYmOmFxaUg7DZreVg0a9lrcWnZ9zvGGF70tdBBIYqVldX9i48ZgJe97OL7ncWlZZ71t3kqMez2+oOFBr0j0ZRTm4wxS2fOKuXwnQ6W68yZcw26gUY0w7Vo3ekEvf4Cu3/7KwG/UW9KNML9E9Hi0grfbNWITm+zXpZg9886ze+rGTUAu/9mHbO7HwQasC4mGjD16bpRb2AMn23YoHaQ6XSCsBvZ37AW9u9AHQyWlFK82x0aNq1LCwtn7F8TEPbv9+31F4wx7P0bFwTCsOt3AsuDgLD7IVI3jDzPJyJe+m1cCBBS9vsLRGSz87IZAAKA3mCxWUvrrIPpa683UI5jc/oqbHYhjuuGQZfdf3ODgON6lr9BYbf/WLDcf7AOjeF9u2O4sNZ5oBBR1Lc8g2QdejlnEHQd17V2QUBYu+3L93z7ewisQ3cMK8fphj1rl3GEtfe0hWHEq7/tGA0Ko2h2nhwDcLT8B7ETdjn/aUcWVF8swAC0qnvAOvrbdC1+m8JOn9Gx2Gew2hTPhZ1ZYycMrc0aWcd5oZ1ACGHhCxU2LqEL0emEXAC0qQzw3I6dzVAbAVCO47keFwBtyoKkkp5r40yXsNJb+LKJB7+xnlkG+J3AwqguLMwX/U6AiAxAy8oAO1+rsM5VAHh+hwuANpYBvoUrm/Z1gYRwHZdNpn2SSknlcBF8aLWkHMflCriFdbCUrn1vVtgWKF3H4wq4rXVwvbnPquTWuhRICMGnP7RVwr679IRtvQLP97kF1NZGkOdZ93ItjACSzYUjwGkEgAgQsZ6B4ySohefFASiphGUXQAnbtpC6rsfG0to98o4rLFsKEBZuomNbaTEDtu2Ot20UAqXkGqDNhwXZVuMJ21bBXIfnQFs8E2rd+xX8YlinWQwAiwFgsRgAFosBYLEYABaLAYD5tYr5rUCrlwIYgGcdiV5WJTPQ4iszbHu/dkUAo3VZFgBg43HyiNAUMm39Oi18vzZuiLEyVRRYlKC17QwgAgDmha1fJ3IKdIh0Vdlo/XFaXVwz/QjzAoSw1/q1AcTyg5cxy0GgfZOOmk+FeOa1AER5niGiRU9JCkzS6tL5+EtfSP7k9ynwsShtZAARiLAo09/7rfgv/rj46EdwnIC05+skRCzKXFcV1wCHTszaZP1xWl26EP/550EK/dpa/MXPk+9Zx0Bt/XmRvPPJ4mNv4jhO3vlUcfVNHMU2MQB8NujhO8LyLK1PELDA+iVO0urShfiLb5PvQVVhnFWX1uvfWsTAzPrf/mRx9U2cxHUZMP2tHQxY93J5Q8zhvn88qT5wIf6zA+Y+Cwj2MPCY9Y9iEOL9H7yCw4klLSwLdzvZtSXSljRRCBzHxUd/Nf7SHz5u6FYx8IvWP3P2sz/63FvpZ9/CvKid8JwLvCy1q8Cz8HRoXVVlVc7b98fFx95M/ujTIAWW1eMmbgkDz7D+9/+F/OO/kXzuE/NlYLoKVhbcBj3knR54TDQf3z+Ki6tvJm9/ErMctHlyM/EgAx0PyvKke44IR0r0EQERh5PpdzRXBg64Nt4Ub2egFIjjuPjYrx3JVmoGLl+I//RtUAoqc6KGhQKTNP3sW8XVK4eXuXJG9Scwy4HoxDckzpJbzRHg8F5BNpdegUBM8/w3ryRf+DSm+ZE8pRQ4SarXL6Z/8DtYnKBzlQLHk/zqlfzqFRxPjtTkkQJHk+Lqrydf+F0sqxPeknvgtRoG4HBXkWWJ1ifuKghACnl/F4djcBQcMQBJWZfLyTufOqEEY+rOr6SffQuTFFAc1QalhLKUt++d/H50RCSANI5tq4At3Q9QleX+yNRJ32er/vcn4V/+DeQ5uQ4csWcnBU7iE0qy5YESJS9mxcBRPDB5bvC33/D+5T/IceBkzRARjNZFkc2ttGvWMJzWOk2TOdyqaQxFobp+K/zyu5g9DwPi/Xb5ihiQx/osM+t/9+vut79H/S7MwQljUeRFkQNviDmismQyn0+sDYUddX3zuRmQr5iBl2L9vRD0SS9F1ffeZmmitbZw1NfSe4LTOT4vCxlorPXPlMzLozUxAiBinmdpGs8tZbSKgYZbvxCiLMs4HvNN8c+3apjEk3k2DZ7AAM2Bgcb7/mlbrywKO3e6CisPkQRETOIJmbm2jWsGrm2GX34X0xyUPHJv9CUx8AK1NblO8O435p75TF/lZGzbEKjlRXBdBsRZns35qWlD3UD99Ebwd/9MnlNP1xyrX/n8DIh66er5rV8bikLvm991v/Xd+Vp/Hcy11pPJyMIVAKu7QPWDiyej+SeOWlOv6/zX/wRf/Rp57jEZyJ4zDtTjqFevHMf6e6H7rf/s/MO/UjRn668dWZYmWZ4JIWw86MBaAOrQORzuzmFJ+Cm5kPvt7wXvfv34DOQFGHOkdSsUOJ4UV99M3jmW9ddfp+tY4siGwx0yxtrz7mW327M2CJRV0e32XM8jmvcTJIKOp358Q4zj8lc+jNoc1S4FYlboD10mz8Wyqj70ASzKZ/1DJcUkASnSz3wci/KY1v9clL7CNyh0VW1v37b50jd7AQBAY4wQotcbGGPBENULMvD6RbO6DPDMnVmIYIhcp/rQ61hVjbb++mr40Whvd/eBzbf+2AxAHQTKfm/Blid4bAbqA0s870h2iTg9gKix1j89AAjx3t3bZVEgCgbgmGsoVVl6nh+E3flnQS/OgDnyIP7Rw52V1g9AQsgsTe7d3xJ2HyVmNQAACEBVVQ76ixZVUcdn4BVU5zZafz18Le/f20riieU3n1sOACBiWRZB2PU835Yg8CIMnALrn4Xu7e3bYP2d57YDAIBEpKuqP1i0ayVlvgxYbP11+fvwwfZ4tGf/pbf2AzCdjesEoV1BYI4MWGz9M/e/tXUT7Fz7bRwA9gaBuTBgt/U3y/03BQCLg8AJM2C39TfO/TcGgDoIVFXZ7y+CnZMbJ8CA9dZfu/8H9++OR8NGuP8GAQBCiCxLXdcLwq4VC8MnzICx3foBSEqZZ+nWnZtCNObyxcYAUF+vVuRZr79g6criYwxUGgBfTrKmDUWh++82W/90+Gf77q00SZri/psFAAghiqJAFFGvb2MQeMTAdYzT8iO/jMXLuKpIa4q67nf+O/jrfyLfs9X6SUo1GQ/vbd9pkPU3DICagSSNwzCyYkT0aQz4nnrvBkVh9cEPvOhVRfWOnJ/dDP7q70EIEMLW4hKN0bc3bxijbZ78aTwAAEjGlEUxWFiyuM1A4DjOD35kolC/cQmz4pgMzPYlf+VdKEpwpJ3WT0RKqfv37o6Gu1JKOze+tAYAQBR5nirlhN2IjLH0OkREkNL9wY9M1D0mA+/flQ9H35U/j9o3TeKtrc0G1b4NBqAuh9NkEkV96bhAtu42ehEGjn0uy3wGFuHWreuWjz23DABhjM7ydDBYtP3W3mMw0BzrJyAl1fbWreFwV0rVrOSnwQDsJ0IZGdPrDwwZtHXL6XMz0CDrJ1JKDfd2tu/eblbnpw0AQN0RSiae5wdBaGlX9MkM5E/d7VVpioKGZD4khCjyfHPzGth65k/LAagVT8ZRb+A4DpG9Rw8cYCDUH/4lLEp4rHw3Boho0FPv/Tz8iv3WP93zeOvmtSLPLN/y0mYA6mIgTZL+YMH2Cqxm4Ic/hizXl9YpCrHS07YmIvkeSuF+5/udr35NpBm5rt3WD1LKrTs3R8NdqRqZ+rcnAggh8jzTuur1BlYHgbpfIqXzw5+on92kKDRRSEEHlMTKqJt3/H/8N/8b3wQhQCmbRynr1H/n4b1721vNTf0fvZNz59Yb/z0gVlV5Zvnc6tpGWZa256NSYFaA1vrsGbO8CABiPBG3ttEY6vhAZL31O8O9h5ub16RovPUDgGrB90BEUqqHD+65rr+4tKJ1aXUc0IZcB9ARO3ty+2GNBLkOIVie9tS+P0nGW3c2RQNb/u1MgQ7GgfFoTzkqDCOrm0KP7uST4CpwFEgJRJYn0vWsf5rGN2/8rHEDP6cCgJqB0XDX8/wg6BqjG9Cbo2YUkLX1F0X+8+vv7Vs/tcNmBLRKKITYurOZxGOlHCIC1kuyfq2r25vXta6sPeeZI8C0MUrGjMZ7nu/7fmB7X6g5vv/WzetpEkulWuZW2gbAjIHh3o5SThj2mpELWVz1pmn88+vvFUXePutvJwCzk1nHoz2lVDfqGbu7KzZ3PJNkUle9UspWppTtBOBgX4iIut3efr3JoeCoqgfdDmzyamdB1WYA9hkYal11oz4iUpPHtk6wM4VSyp2H9+7cvlGnlG21/vYDUE+txPEkSSZRt6+U04AlgnnfUo6IW3du1pMOrX9W7QcAAISQRZGPRrue73c6AbdHn1HyFnl+6+a10XSDS/t1KgCYzY0O93YAoP6WOR06aPqIWCf9m5vXijxTDZ/xZACe2hqajEdZloRhz/YtBCfb6QeA7a1b23dvA1FbGz6nHYBZSZBn6Wi0q6QKgu5pDgX7jt9J08mtm9frfb2n7UmcOgDqksBoPRru5nnW8Tuu6xHR6cOAlFLG6Pv3trbubJZlcXrSntMOwDQdEjJN49FwF1F0glAIYe8pQ68g50EUk/Hw9uaN0d6OEKLdvU4G4KnpEBGNRntJPHYc1/M7iNjiPmnd5ayTwO27t+5t3zFGS6XgFOtUAzDDoCjy4d5OUWSe67ueB4BErcJgZvpVVT64f3frzs36DGfug7VhSyS8tCP4tRCy119YXFrpdAJjyBiNCI3uFNWmL4Qoy2J358HuzoOyLGrT5/UQBuDxwoCItNZSTjHw/QCAjDGNK5HrL7he1i2LYnd3avo1DGz6DMBRMFBhN1pYOBN2IyGEMYbIEIHdJFD9FdblTZYmu7sPJuNhUbDpMwDPj4ExGgD9TtDvL0S9Bdf1AMCQIWOmV9ZYZvdCCEDUVTkZj4Z7O0ky0Vqz6TMAL4iBISLlOEHQHQwWg6CrHIcAaN4xobbpaaKDqLXO0mQ43JmMR2WZz/6ETZ8BeBkkGGPIAKDjumEYdaO+73dc15tBMnXD9SFwr9TT7y9kCIEAUJZlliVxPI7HozzPjDFTl19fV8NiAF5qQAAiY4xBAOk4YdANwq7fCT3P32+tAJGpne7UQx/4+Zxz+bOjE2ejTFh/CmN0UeRZmiTJJIknRZETkRCIyC6fATiZCyun7SFDBEIIx3Fdz+90gk4ncD1fSrXfZccDMDyi4mk7UWbZVH3wTv27OsJoXRVFnmdpksRFnhVFbrQmgP0MiO2eAZgXCVOZWQdGKeU4nuf7Qsj6v0oppdzaTz9t1N4Yo7VGRKN1UeZAlGWpMSbP07IoqqrUWtfBB/ed/TOJYjEAJ07DzN/XAqDal9cLsUQkpHRd7wlzNwhVWVZViYjGkNbVoyQKpwnQLESw0QOfDQo2tuAP7j0QswSm/mBVVQCgtS7y7EklQb3WNs336wvnpuZ+oJxl02cAGgjEgXwJABDVkw9P/wXjZnNnANp68sKRPsYCPhuUxWIAWCwGgMViAFgsBoDFYgBYLAaAxWIAWCwGgMViAFgsBoDFYgBYLAaAxWIAWCwGgMViAFgsBoDFYgBYLAaAxWIAWAwAi8UAsFgMAIvFALBYDACLxQCwWAwAi8UAsFgMAIvFALBYDACLxQCwWAwAi8UAsFgMAIvFALBYDACLxQCwWAwAi8UAsFgMAIvFALBYDACLxQCwWFbo/wGqzIDcvvO3vwAAAABJRU5ErkJggg=="
     },
     {
+      "id": "com.mingzi.jinsb.pear-noad",
+      "name": "Skyworth Smart Cloud loại bỏ quảng cáo\nSkyworth Smart Cloud removes advertising · 创维智慧云去广告",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "Pear Noad tweak for System on iOS 27. / Твик Pear Noad для системы на iOS 27. / 适用于 iOS 27 系统的 Pear Noad 插件。",
+      "section": "System",
+      "app": "com.skyworthdigital.picamera",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.pear-noad-1.0.json",
+      "sha256": "458b6eb3c22850a03c1c450b3074b00d0fb8c8a4f11a06228e81dc9ab2a63730",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.mingzi.jinsb.pear-noad.png"
+    },
+    {
       "id": "local.statuscolors",
       "name": "Status Colors",
       "version": "0.1",
@@ -7813,6 +7955,17 @@
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/xyz.skitty.ersatz.png"
     },
     {
+      "id": "com.ajie.islandexit",
+      "name": "Thoát và vào Đảo thông minh · IslandExit\nExit and enter Smart Island · IslandExit · 退出收进灵动岛 · IslandExit",
+      "version": "1.0.8",
+      "author": "Muse 为阿杰制作",
+      "description": "Islandexit tweak for System on iOS 27. / Твик Islandexit для системы на iOS 27. / 适用于 iOS 27 系统的 Islandexit 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.islandexit-1.0.8.json",
+      "sha256": "883664f06b2f2ad2c43f25303c16e1c35f8df61eab789dfaee5cbf388ec25aac",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.ajie.islandexit.png"
+    },
+    {
       "id": "com.jbjfnb666.yourdismissed",
       "name": "Thêm nút huỷ cho popup\nYourDismissedTY · 弹窗补取消键",
       "version": "1.0-zh1",
@@ -7833,6 +7986,18 @@
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.appinfo-0.2.1-zh1.json",
       "sha256": "792e4581402b6524c57a69d0c470497ca8bd447da98f427375e1b2b5df762a56",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.mattisklein.appinfo.png"
+    },
+    {
+      "id": "com.mingzi.jinsb.powerappzh",
+      "name": "Tiếng Trung giản thể của PowerApp\nPowerApp Simplified Chinese · PowerApp 简体中文化",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "Powerappzh tweak for System on iOS 27. / Твик Powerappzh для системы на iOS 27. / 适用于 iOS 27 系统的 Powerappzh 插件。",
+      "section": "System",
+      "app": "com.dave1482.PowerApp",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.powerappzh-1.0.json",
+      "sha256": "2d20cb94c8ec8d920ea17fd529278b65a4fdfb960293aabf04c3e52427a97180",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.mingzi.jinsb.powerappzh.png"
     },
     {
       "id": "com.johndie.triggrlite",
@@ -7901,6 +8066,29 @@
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.jbjfnb666.autoalerts.png"
     },
     {
+      "id": "com.mingzi.jinsb.notify-autoallow",
+      "name": "Tự động cho phép thông báo\nNotifications automatically allowed · 通知自动允许",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "Notify Autoallow tweak for System on iOS 27. / Твик Notify Autoallow для системы на iOS 27. / 适用于 iOS 27 系统的 Notify Autoallow 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.notify-autoallow-1.0.json",
+      "sha256": "d75030425a1109095f2ae8e3eab2e4c543397bfa84cbb32dcd4bede0df41b91b",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.mingzi.jinsb.notify-autoallow.png"
+    },
+    {
+      "id": "io.github.strezzy.voltcapsule",
+      "name": "Viên nang thanh trạng thái · Viên nang tín hiệu pin · Viên nang Volt\nStatus Bar Capsule · Battery Signal Capsule · Volt Capsule · 状态栏胶囊 · 电量信号胶囊 · Volt Capsule",
+      "version": "0.1.11-zh1",
+      "author": "Strezzy · 007over汉化",
+      "description": "Voltcapsule tweak for System on iOS 27. / Твик Voltcapsule для системы на iOS 27. / 适用于 iOS 27 系统的 Voltcapsule 插件。",
+      "section": "System",
+      "only": "bar",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.voltcapsule-0.1.11-zh1.json",
+      "sha256": "4cbe368e5ecf550ee9825aaf0f3a37588559771e904bd15924e7ef701954edcb",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/io.github.strezzy.voltcapsule.png"
+    },
+    {
       "id": "com.jxyytf.volumebar",
       "name": "Volume Bar",
       "version": "1.0",
@@ -7912,6 +8100,18 @@
       "icon": "https://jayybg.github.io/jinsb-cooltweaks/icons/com.jxyytf.volumebar.png"
     },
     {
+      "id": "com.mingzi.jinsb.weifeng-noad",
+      "name": "Weifeng đi quảng cáo\nWeifeng goes to advertising · 威锋去广告",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "Weifeng Noad tweak for System on iOS 27. / Твик Weifeng Noad для системы на iOS 27. / 适用于 iOS 27 系统的 Weifeng Noad 插件。",
+      "section": "System",
+      "app": "com.feng.New.WPForumClient",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.weifeng-noad-1.0.json",
+      "sha256": "dc91005355e631de6e07d845cbd3754b205eca6ba802c8278d322834bba50f53",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.mingzi.jinsb.weifeng-noad.png"
+    },
+    {
       "id": "com.blueskycrb.appdata",
       "name": "Xem dữ liệu ứng dụng\nAppData · 应用数据查看",
       "version": "1.1-zh2",
@@ -7921,6 +8121,17 @@
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.blueskycrb.appdata-1.1-zh2.json",
       "sha256": "4a6abd8a263b095a64898bdcbffb633c6c71f68d29e4819c5ea901c424015a7f",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.blueskycrb.appdata.png"
+    },
+    {
+      "id": "com.mingzi.jinsb.xxt-longpress",
+      "name": "XXTouch nhấn và giữ nút kích hoạt\nXXTouch long press trigger · XXTouch 长按触发",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "Xxt Longpress tweak for System on iOS 27. / Твик Xxt Longpress для системы на iOS 27. / 适用于 iOS 27 系统的 Xxt Longpress 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.xxt-longpress-1.0.json",
+      "sha256": "b021dbedda347c16ec4bb7529494c7e5d0889b9a3bfd16aa11d35d5b492e59e7",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.mingzi.jinsb.xxt-longpress.png"
     },
     {
       "id": "com.jxyytf.zeppelin",
@@ -7955,6 +8166,28 @@
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.cyanide.fastwake-1.0.0.json",
       "sha256": "a4cbaf5c74309b8c25e3ee98f7a041e3381db7cb6b67ac9cf05302da27f0ecf3",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.cyanide.fastwake.png"
+    },
+    {
+      "id": "com.abs571.iconisland",
+      "name": "Đảo biểu tượng · Đảo biểu tượng\nIcon Island · IconIsland · 图标岛 · IconIsland",
+      "version": "2.0.2",
+      "author": "Muse",
+      "description": "Iconisland tweak for System on iOS 27. / Твик Iconisland для системы на iOS 27. / 适用于 iOS 27 系统的 Iconisland 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.abs571.iconisland-2.0.2.json",
+      "sha256": "371d5f11c9900b3cda09a7da70dbc48d461d352c219b20f0c87e483f8288441c",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.abs571.iconisland.png"
+    },
+    {
+      "id": "com.abs571.fanhuadate",
+      "name": "Đồng hồ màn hình khóa ·Ngày thịnh vượng\nLock screen clock·Prosperous date · 锁屏时钟 · 繁华日期",
+      "version": "2.0.0-zh1",
+      "author": "Muse · 007over汉化",
+      "description": "Fanhuadate tweak for System on iOS 27. / Твик Fanhuadate для системы на iOS 27. / 适用于 iOS 27 系统的 Fanhuadate 插件。",
+      "section": "System",
+      "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.abs571.fanhuadate-2.0.0-zh1.json",
+      "sha256": "c02450f6fc2bb4424114d27f5454166c14746be82f7a5840984d7cb0b1f7bc00",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.abs571.fanhuadate.png"
     },
     {
       "id": "com.cyanide.hidehomebar",
@@ -8021,7 +8254,8 @@
       "description": "Notificationfrosted tweak for Notifications on iOS 27. / Твик Notificationfrosted для уведомлений на iOS 27. / 适用于 iOS 27 通知的 Notificationfrosted 插件。",
       "section": "Notifications",
       "file": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.notificationfrosted-1.0.2.json",
-      "sha256": "cba747455225b157684350fd0e354eb3258d75c7e83fa3497ee4af4ee07044dc"
+      "sha256": "cba747455225b157684350fd0e354eb3258d75c7e83fa3497ee4af4ee07044dc",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.adnan120hz.notificationfrosted.png"
     },
     {
       "id": "com.nightvibes33.appdata",
