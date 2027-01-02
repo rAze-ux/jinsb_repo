@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "1220 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 12:30 UTC",
+  "description": "1336 unique packages from 41 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 12:45 UTC",
   "packages": [
     {
       "id": "com.alaaya.autoarabic",
@@ -2241,10 +2241,10 @@
       "name": "Backdrop",
       "version": "1.0",
       "author": "VityaIG1",
-      "description": "Android-style back gesture for iOS. Swipe in from either screen edge and the Material 3 Expressive cookie follows your finger; let go to go back. Long-press any app on the Home Screen and tap Apply Backdrop to add the gesture to that app through JinSB. / Твик для жестов на iOS 27. / 适用于 iOS 27 手势的插件。",
+      "description": "Android-style back gesture for iOS. Swipe in from either screen edge and the Material 3 Expressive cookie follows your finger; let go to go back. Long-press any app on the Home Screen and tap Inject Backdrop to add the gesture to that app through JinSB. / Твик для жестов на iOS 27. / 适用于 iOS 27 手势的插件。",
       "section": "Gestures",
       "file": "https://vityaig1.github.io/VityaRepo/repo/packages/com.vityaig1.backdrop-1.0.json",
-      "sha256": "52c435a9a0b1b521f28d8f654548b9af3353a4adffa8b8d7f3bb77485c243c0a",
+      "sha256": "1af039e4f67b08e6f2f1033f83373e61c96b005593acb1078fc27481ad7d648a",
       "icon": "https://vityaig1.github.io/VityaRepo/repo/icons/com.vityaig1.backdrop.png"
     },
     {
@@ -5237,6 +5237,18 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.john.duobar.png"
     },
     {
+      "id": "com.long.fbplus27",
+      "name": "Facebook 增强下载 · Facebook Plus 27",
+      "version": "0.2.0-zh1",
+      "author": "S. SHAJON (Facebook Plus), 34306 (Lite), port: Long - GPL-3.0 · 007over汉化",
+      "description": "Fbplus27 tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Fbplus27 для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Fbplus27 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.long.fbplus27-0.2.0-zh1.json?v=8d8a0e96",
+      "sha256": "8d8a0e9667b017c2db61a95bbd58503b34925131f361836e93e6fff966075ee7",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.long.fbplus27.png",
+      "app": "com.facebook.Facebook"
+    },
+    {
       "id": "com.34306.fbpluslite",
       "name": "Facebook 增强精简版 · Facebook Plus Lite",
       "version": "1.1-zh1",
@@ -5588,6 +5600,18 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/noads-for-reddit.png"
     },
     {
+      "id": "com.exlon360.tiltscrollreader",
+      "name": "Safari 增强 · 倾斜滚动阅读 · TiltScrollReader",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Tiltscrollreader tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Tiltscrollreader для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Tiltscrollreader 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.tiltscrollreader-1.0.0-zh1.json?v=7ea74e83",
+      "sha256": "7ea74e838cb14ecdd284e243f3bb1c987c56a36ef68ff56276f6022ac96539b1",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.tiltscrollreader.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
       "id": "com.exlon360.safaripluslite",
       "name": "Safari 增强 · 悬浮胶囊 · SafariPlusLite",
       "version": "1.0.0-zh1",
@@ -5645,6 +5669,18 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.linkcleaner-1.0.0-zh1.json?v=746b0108",
       "sha256": "746b0108cb0b6f9c32cd4b72c3d0d3e747bc113f8c2f192b914fdf5ade5b5347",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.linkcleaner.png",
+      "app": "com.apple.mobilesafari"
+    },
+    {
+      "id": "com.exlon360.safarineonreader",
+      "name": "Safari 外观 · 霓虹阅读 · SafariNeonReader",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Safarineonreader tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Safarineonreader для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Safarineonreader 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.safarineonreader-1.0.0-zh1.json?v=80a45a5f",
+      "sha256": "80a45a5fb586a29dee067f048f4bd83880c89796c0ca0865104964b358a177e9",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.safarineonreader.png",
       "app": "com.apple.mobilesafari"
     },
     {
@@ -5725,6 +5761,18 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.fluxxis.hidetelegramplaque.png"
     },
     {
+      "id": "com.long.tiktoktai27",
+      "name": "TikTok 无水印下载 · TikTokTai 27",
+      "version": "0.1.0-zh1",
+      "author": "Long · 007over汉化",
+      "description": "Tiktoktai27 tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Tiktoktai27 для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Tiktoktai27 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.long.tiktoktai27-0.1.0-zh1.json?v=5641a78f",
+      "sha256": "5641a78f477b2abde6b45de7f75e98a7e5b490a9c068f187e54d114139966511",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.long.tiktoktai27.png",
+      "app": "com.ss.iphone.ugc.Ame"
+    },
+    {
       "id": "com.rkyy.tiktokcustomview",
       "name": "TikTok 自定义界面（演示） · TikTok Custom View",
       "version": "1.0.5-zh1",
@@ -5746,6 +5794,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.ug404.ugfloat-0.5.0-zh1.json?v=3c05a173",
       "sha256": "3c05a17367362111f40d31a83d6711b0bfd2d432a6d0e6d82b17ee060bfa83e5",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.ug404.ugfloat.png"
+    },
+    {
+      "id": "com.long.awcallfix27",
+      "name": "Watch 来电震动 · AWCallFix 27",
+      "version": "0.2.0-zh1",
+      "author": "Long · 007over汉化",
+      "description": "Awcallfix27 tweak for 02 锁屏与通知 on iOS 27. / Твик Awcallfix27 для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Awcallfix27 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.long.awcallfix27-0.2.0-zh1.json?v=8dbd68dd",
+      "sha256": "8dbd68ddeb68a6194fe813b8001fa3ebe497bbb1e9167397715a1f695f34c2b4",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.long.awcallfix27.png"
     },
     {
       "id": "com.julien.wazehud",
@@ -5774,24 +5833,24 @@
     {
       "id": "com.waplus.whatsapp",
       "name": "WhatsApp 增强 · WAPlus",
-      "version": "1.1.10-zh1",
+      "version": "1.1.13-zh1",
       "author": "mo-mo3ty · 007over汉化",
       "description": "Whatsapp tweak for 99 特殊 · 实验/损坏/慎用 on iOS 27. / Твик Whatsapp для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Whatsapp 插件。",
       "section": "99 特殊 · 实验/损坏/慎用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp-1.1.10-zh1.json?v=8f6d71ae",
-      "sha256": "8f6d71ae143b6d8118f001d9c47eaea48fc594b093c31d4da0eb11f8c9c21e18",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp-1.1.13-zh1.json?v=bfb9d9fe",
+      "sha256": "bfb9d9fe132facb8ef532c5302c4eee2a3b57b5fa0f3739a0505f7dc9a9ca860",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.waplus.whatsapp.png",
       "app": "net.whatsapp.WhatsApp"
     },
     {
       "id": "com.waplus.whatsapp.business",
       "name": "WhatsApp 增强 · WAPlus Business",
-      "version": "1.1.10-zh1",
+      "version": "1.1.13-zh1",
       "author": "mo-mo3ty · 007over汉化",
       "description": "Business tweak for 99 特殊 · 实验/损坏/慎用 on iOS 27. / Твик Business для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Business 插件。",
       "section": "99 特殊 · 实验/损坏/慎用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp.business-1.1.10-zh1.json?v=5e5b8f49",
-      "sha256": "5e5b8f4989fb6414c645465996d2ce57c1bbef8c3ee48131609182a2bc8ff24a",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp.business-1.1.13-zh1.json?v=f752e4bb",
+      "sha256": "f752e4bbb278a17ac28c9b909be53212c0122ee3a4e06a0895112ed603299e7c",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.waplus.whatsapp.business.png",
       "app": "net.whatsapp.WhatsAppSMB"
     },
@@ -6053,6 +6112,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/dk.hlvm.swipelaunch.png"
     },
     {
+      "id": "com.custom.focusdock",
+      "name": "专注计时环 · FocusDock",
+      "version": "1.0-zh1",
+      "author": "Custom · 007over汉化",
+      "description": "Focusdock tweak for 04 程序坞与多任务 on iOS 27. / Твик Focusdock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Focusdock 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.custom.focusdock-1.0-zh1.json?v=9a928686",
+      "sha256": "9a928686767d4842ac05c90b86d6db187106016f77bdcfd0df28a640a01be630",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.custom.focusdock.png"
+    },
+    {
       "id": "com.nmt3325.coverflow",
       "name": "专辑封面流 · CoverFlow",
       "version": "1.0.1-zh1",
@@ -6099,12 +6169,12 @@
     {
       "id": "com.fuping.ezswipe27",
       "name": "主屏幕下拉手势 · EZSwipe 27",
-      "version": "1.0.6",
+      "version": "1.0.11",
       "author": "Fu / Muse",
       "description": "Ezswipe27 tweak for 08 效率与手势 on iOS 27. / Твик Ezswipe27 для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Ezswipe27 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fuping.ezswipe27-1.0.6.json?v=ca9ed3a7",
-      "sha256": "ca9ed3a7812f4a1a16dbac3f49c44e388c9fb50acb1e4bb121acd80e8aca9bd6",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fuping.ezswipe27-1.0.11.json?v=53081ea2",
+      "sha256": "53081ea205037e211b84a868e60022eabf84c9feb8ea76455f194152aa2405e9",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.fuping.ezswipe27.png"
     },
     {
@@ -6177,12 +6247,12 @@
     {
       "id": "com.pomona.atlas",
       "name": "主屏幕应用地图 · Atlas",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Atlas tweak for 03 主屏幕 on iOS 27. / Твик Atlas для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Atlas 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.atlas-0.2.0-zh1.json?v=80a9e49c",
-      "sha256": "80a9e49cf48db78b84b898dffe09872d547453f1359da6e1892a7e02e9ed887b",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.atlas-0.3.0-zh1.json?v=21b487ea",
+      "sha256": "21b487eada991355b5dfa00cd1c64d2331f8fc9d0fb7d901ddd0fa7dbbca8377",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.atlas.png"
     },
     {
@@ -6254,12 +6324,12 @@
     {
       "id": "com.pomona.pagefx",
       "name": "主屏幕翻页特效 · PageFX",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Pagefx tweak for 03 主屏幕 on iOS 27. / Твик Pagefx для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pagefx 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.pagefx-0.2.0-zh1.json?v=d352b6d8",
-      "sha256": "d352b6d89449d8d5002d05bc83649ec68581b385ecf7d0466f332cd6ee00797d",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.pagefx-0.3.0-zh1.json?v=47d50e00",
+      "sha256": "47d50e00969826ccc374d1804fccbcfc993271370fc9be6d42bff73426a59c6e",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.pagefx.png"
     },
     {
@@ -6272,6 +6342,105 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.custom.homegreeting-2.0-zh1.json?v=f8ad46c3",
       "sha256": "f8ad46c3e53d6c8ee414dcf2721d20d48edf4c1e73f5b6917242d1e1303e54e1",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.custom.homegreeting.png"
+    },
+    {
+      "id": "com.exlon360.parallaxdepth3d",
+      "name": "主屏特效 · 三层视差景深 · ParallaxDepth3D",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Parallaxdepth3D tweak for 03 主屏幕 on iOS 27. / Твик Parallaxdepth3D для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Parallaxdepth3D 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.parallaxdepth3d-1.0.0-zh1.json?v=448b2c89",
+      "sha256": "448b2c892ed0ee46d34f56f5132559d57adc951eb3f69a587cafbf65f7abc202",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.parallaxdepth3d.png"
+    },
+    {
+      "id": "com.exlon360.portalpageflip",
+      "name": "主屏特效 · 传送门翻页光环 · PortalPageFlip",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Portalpageflip tweak for 03 主屏幕 on iOS 27. / Твик Portalpageflip для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Portalpageflip 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.portalpageflip-1.0.0-zh1.json?v=7ec51500",
+      "sha256": "7ec515000c52dac1f67e3acd7040b1e0bf34f792e44e554d9b7d384e9a26bd28",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.portalpageflip.png"
+    },
+    {
+      "id": "com.exlon360.breathingwallpaper",
+      "name": "主屏特效 · 呼吸壁纸 · BreathingWallpaper",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Breathingwallpaper tweak for 03 主屏幕 on iOS 27. / Твик Breathingwallpaper для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Breathingwallpaper 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.breathingwallpaper-1.0.0-zh1.json?v=db80e0d9",
+      "sha256": "db80e0d96eae058baad99b53e27943e5d741c768c20fb28e14f49d701fa07424",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.breathingwallpaper.png"
+    },
+    {
+      "id": "com.exlon360.polaroidwidgets",
+      "name": "主屏特效 · 拍立得小组件相框 · PolaroidWidgets",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Polaroidwidgets tweak for 03 主屏幕 on iOS 27. / Твик Polaroidwidgets для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Polaroidwidgets 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.polaroidwidgets-1.0.0-zh1.json?v=17d14e57",
+      "sha256": "17d14e5716a27da43da340d012337187a631c1d580897dd15d9327e9925c2799",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.polaroidwidgets.png"
+    },
+    {
+      "id": "com.exlon360.starfieldwarp",
+      "name": "主屏特效 · 星场跃迁 · StarfieldWarp",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Starfieldwarp tweak for 03 主屏幕 on iOS 27. / Твик Starfieldwarp для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Starfieldwarp 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.starfieldwarp-1.0.0-zh1.json?v=c56d9396",
+      "sha256": "c56d9396171fe50ecff694697b8ada6bc36f8453fc2e40934d9d221b845c89ac",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.starfieldwarp.png"
+    },
+    {
+      "id": "com.exlon360.hauntedeyeswallpaper",
+      "name": "主屏特效 · 暗处幽眼 · HauntedEyesWallpaper",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Hauntedeyeswallpaper tweak for 03 主屏幕 on iOS 27. / Твик Hauntedeyeswallpaper для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Hauntedeyeswallpaper 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.hauntedeyeswallpaper-1.0.0-zh1.json?v=78ac4439",
+      "sha256": "78ac4439e072c11a067a0c3f15241d488dedb971fb442859a1fe3d7746387728",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.hauntedeyeswallpaper.png"
+    },
+    {
+      "id": "com.exlon360.aurorawallpaperfx",
+      "name": "主屏特效 · 极光壁纸 · AuroraWallpaperFX",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Aurorawallpaperfx tweak for 03 主屏幕 on iOS 27. / Твик Aurorawallpaperfx для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Aurorawallpaperfx 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.aurorawallpaperfx-1.0.0-zh1.json?v=59a8a255",
+      "sha256": "59a8a2550a5a9c351cc48b211149a7b0617e456557ad0abd5ee99feb1cb460c7",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.aurorawallpaperfx.png"
+    },
+    {
+      "id": "com.exlon360.sakurabreeze",
+      "name": "主屏特效 · 樱花微风 · SakuraBreeze",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Sakurabreeze tweak for 03 主屏幕 on iOS 27. / Твик Sakurabreeze для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sakurabreeze 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.sakurabreeze-1.0.0-zh1.json?v=fc092a23",
+      "sha256": "fc092a2350b55d2ef71a999aa4e9231e100198316d26d0a5495f6d97e30cde29",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.sakurabreeze.png"
+    },
+    {
+      "id": "com.exlon360.inksplashtap",
+      "name": "主屏特效 · 水彩墨迹点按 · InkSplashTap",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Inksplashtap tweak for 03 主屏幕 on iOS 27. / Твик Inksplashtap для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Inksplashtap 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.inksplashtap-1.0.0-zh1.json?v=9aeace50",
+      "sha256": "9aeace504c68eb7b30bf16ab563c029cc183178816cf84e9f37c3eeadc726586",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.inksplashtap.png"
     },
     {
       "id": "com.spark.snowboard",
@@ -6446,12 +6615,12 @@
     {
       "id": "com.pomona.reachdeck",
       "name": "便捷访问面板 · ReachDeck",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Reachdeck tweak for 08 效率与手势 on iOS 27. / Твик Reachdeck для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Reachdeck 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.reachdeck-0.2.0-zh1.json?v=f14e5094",
-      "sha256": "f14e50945f0b470578e8b93a9bd729249777b670ae2f600d9751c0ff475f3283",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.reachdeck-0.3.0-zh1.json?v=597d17ee",
+      "sha256": "597d17eeea88d35422dd55f2273e3d8263bc7522ac0221532e39a1a1aa065dd0",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.reachdeck.png"
     },
     {
@@ -6475,6 +6644,18 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.ajie.cask3.messages-1.0.6.json?v=ca000266",
       "sha256": "ca000266fc16a4f1477519b4c4163212aab5dc832cf8b5049fdd73077cdf9679",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.ajie.cask3.messages.png"
+    },
+    {
+      "id": "com.exlon360.messagesbubblethemes",
+      "name": "信息外观 · 气泡渐变主题 · MessagesBubbleThemes",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Messagesbubblethemes tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Messagesbubblethemes для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Messagesbubblethemes 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.messagesbubblethemes-1.0.0-zh1.json?v=5ee4a161",
+      "sha256": "5ee4a161a84b0cda29567bc3657a8f98f364b106912e3e2c854d226013fc6aec",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.messagesbubblethemes.png",
+      "app": "com.apple.MobileSMS"
     },
     {
       "id": "com.fluxxis.pixelpet",
@@ -6611,12 +6792,12 @@
     {
       "id": "com.xqf.grabberex.jinsb",
       "name": "全屏小白条时钟电量 · GrabberEx",
-      "version": "1.0.0-zh1",
+      "version": "1.0.1-zh1",
       "author": "xqf, adapted for jinsb · 007over汉化",
       "description": "Jinsb tweak for 09 系统工具 on iOS 27. / Твик Jinsb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Jinsb 插件。",
       "section": "09 系统工具",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.xqf.grabberex.jinsb-1.0.0-zh1.json?v=98f502d6",
-      "sha256": "98f502d636716151375e069d10841af99aac8d5233c11dc61c00238c184f8fbb",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.xqf.grabberex.jinsb-1.0.1-zh1.json?v=cfeb2031",
+      "sha256": "cfeb2031b9ddb4d9f4b60b2ee73cbc28f5522087e60270849e766a5dfa3a1cad",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.xqf.grabberex.jinsb.png"
     },
     {
@@ -7460,12 +7641,12 @@
     {
       "id": "com.bsxhb.hbshot",
       "name": "区域截图 · HBShot",
-      "version": "1.2",
+      "version": "1.3",
       "author": "bsxhb",
       "description": "Hbshot tweak for 08 效率与手势 on iOS 27. / Твик Hbshot для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Hbshot 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.bsxhb.hbshot-1.2.json?v=4648611e",
-      "sha256": "4648611e30116b8d66db3728f537868c5cdac48abd97b2a69f114aba5ff3bc59",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.bsxhb.hbshot-1.3.json?v=c188e905",
+      "sha256": "c188e905f7c450da1993554007958e8b60f77dd21d8b2ad6a56f9fbc1fdd2ab4",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.bsxhb.hbshot.png"
     },
     {
@@ -7690,6 +7871,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.doubletaplock.png"
     },
     {
+      "id": "com.manboy.jinsb.doubletaplock",
+      "name": "双击锁屏 · DoubleTapLock",
+      "version": "1.0.0",
+      "author": "manboy",
+      "description": "Doubletaplock tweak for 08 效率与手势 on iOS 27. / Твик Doubletaplock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Doubletaplock 插件。",
+      "section": "08 效率与手势",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.manboy.jinsb.doubletaplock-1.0.0.json?v=c4f4627a",
+      "sha256": "c4f4627a97490c24826d3dd336f63c507c25e827f5045e5d7986d06118390e69",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.manboy.jinsb.doubletaplock.png"
+    },
+    {
       "id": "io.github.jangcuber.jinsb.doubletaptolock",
       "name": "双击锁屏 · DoubleTapToLock",
       "version": "0.1.0-zh2",
@@ -7725,12 +7917,12 @@
     {
       "id": "com.pomona.glyph",
       "name": "双指画字手势 · Glyph",
-      "version": "0.2.0-zh1",
+      "version": "0.5.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Glyph tweak for 08 效率与手势 on iOS 27. / Твик Glyph для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Glyph 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.glyph-0.2.0-zh1.json?v=5c90785f",
-      "sha256": "5c90785fb75b60dd1f0cc6ea5a0cd8bf6787d62c0f9bdf520c6081c26e2e08b0",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.glyph-0.5.0-zh1.json?v=3f74f51d",
+      "sha256": "3f74f51d5bc65a3e1eb12468f6cdf41763b2b8c41bb78f35293d5825b1a93b74",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.glyph.png"
     },
     {
@@ -7747,12 +7939,12 @@
     {
       "id": "com.pomona.flipside",
       "name": "双面主屏幕 · Flipside",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Flipside tweak for 03 主屏幕 on iOS 27. / Твик Flipside для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Flipside 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.flipside-0.2.0-zh1.json?v=eb51ccc0",
-      "sha256": "eb51ccc090c62c37b46a6f9b83662beced80fec19de165d6ad921aece1571cd5",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.flipside-0.3.0-zh1.json?v=358b1096",
+      "sha256": "358b10964b4b56ce0be62f3f74e56a6dd37b6a91ac607269137b73cc07ad733d",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.flipside.png"
     },
     {
@@ -7954,6 +8146,556 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiendz2k.icontheme.png"
     },
     {
+      "id": "com.exlon360.theme.teal-desktop",
+      "name": "图标主题 · ★ 青绿桌面 Teal Desktop",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Teal Desktop tweak for 10 外观动画 on iOS 27. / Твик Teal Desktop для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Teal Desktop 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.teal-desktop-1.0.0-zh1.json",
+      "sha256": "a5251d4eea88d09b310849d39361c64a181c6405ad1a48c6ca6b25e59d5fbb32",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.teal-desktop.png"
+    },
+    {
+      "id": "com.exlon360.theme.harvest-quilt",
+      "name": "图标主题 · 丰收拼布 Harvest Quilt",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Harvest Quilt tweak for 10 外观动画 on iOS 27. / Твик Harvest Quilt для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Harvest Quilt 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.harvest-quilt-1.0.0-zh1.json",
+      "sha256": "303f9b191a58a41b4d66ee87cb3af998a8653ef1acda0f2d5b78369740c0798b",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.harvest-quilt.png"
+    },
+    {
+      "id": "com.exlon360.theme.bassline-club",
+      "name": "图标主题 · 低音俱乐部 Bassline Club",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Bassline Club tweak for 10 外观动画 on iOS 27. / Твик Bassline Club для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Bassline Club 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.bassline-club-1.0.0-zh1.json",
+      "sha256": "c22b052e74ccbc22f9bafeadd1463f42b989189248d9bc5a1e925f6def2489de",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.bassline-club.png"
+    },
+    {
+      "id": "com.exlon360.theme.ember-gate",
+      "name": "图标主题 · 余烬之门 Ember Gate",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Ember Gate tweak for 10 外观动画 on iOS 27. / Твик Ember Gate для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Ember Gate 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.ember-gate-1.0.0-zh1.json",
+      "sha256": "ffea0b509dd712154d41c354bd2ea70150d069afc1c7100b3b049f5c37970219",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.ember-gate.png"
+    },
+    {
+      "id": "com.exlon360.theme.ember-lodge",
+      "name": "图标主题 · 余烬小屋 Ember Lodge",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Ember Lodge tweak for 10 外观动画 on iOS 27. / Твик Ember Lodge для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Ember Lodge 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.ember-lodge-1.0.0-zh1.json",
+      "sha256": "2ee08acc70203cd2bacf1da33ede25f708c907af8c46e77d903ac2019a064751",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.ember-lodge.png"
+    },
+    {
+      "id": "com.exlon360.theme.signal-lost",
+      "name": "图标主题 · 信号丢失 Signal Lost",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Signal Lost tweak for 10 外观动画 on iOS 27. / Твик Signal Lost для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Signal Lost 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.signal-lost-1.0.0-zh1.json",
+      "sha256": "4f8fb064dc1f49a8919c23753de180846518d3233bdb8501ced4dba339108eae",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.signal-lost.png"
+    },
+    {
+      "id": "com.exlon360.theme.spectrum-loop",
+      "name": "图标主题 · 光谱回环 Spectrum Loop",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Spectrum Loop tweak for 10 外观动画 on iOS 27. / Твик Spectrum Loop для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Spectrum Loop 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.spectrum-loop-1.0.0-zh1.json",
+      "sha256": "a36daf064d024432173aa3c3db510e59fed859ebcda7f6958369a867243b1a37",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.spectrum-loop.png"
+    },
+    {
+      "id": "com.exlon360.theme.glacier-crest",
+      "name": "图标主题 · 冰川之巅 Glacier Crest",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Glacier Crest tweak for 10 外观动画 on iOS 27. / Твик Glacier Crest для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Glacier Crest 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.glacier-crest-1.0.0-zh1.json",
+      "sha256": "437def26474687e27a4f4a91145fc11fc2f0cb470acc89c6b915aa72a702d6ab",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.glacier-crest.png"
+    },
+    {
+      "id": "com.exlon360.theme.glacier-split",
+      "name": "图标主题 · 冰川裂隙 Glacier Split",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Glacier Split tweak for 10 外观动画 on iOS 27. / Твик Glacier Split для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Glacier Split 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.glacier-split-1.0.0-zh1.json",
+      "sha256": "2ada84b6c83d3e43a8ab4b14238fe5ce1584cc484ee2cf1b85833609c95af4e5",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.glacier-split.png"
+    },
+    {
+      "id": "com.exlon360.theme.midnight-maze",
+      "name": "图标主题 · 午夜迷宫 Midnight Maze",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Midnight Maze tweak for 10 外观动画 on iOS 27. / Твик Midnight Maze для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Midnight Maze 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.midnight-maze-1.0.0-zh1.json",
+      "sha256": "a13e7c8400f4cff094f7788003b484d48e34feb379bfb72b6b00dc50e6f82ba1",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.midnight-maze.png"
+    },
+    {
+      "id": "com.exlon360.theme.carrara-vein",
+      "name": "图标主题 · 卡拉拉石纹 Carrara Vein",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Carrara Vein tweak for 10 外观动画 on iOS 27. / Твик Carrara Vein для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Carrara Vein 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.carrara-vein-1.0.0-zh1.json",
+      "sha256": "9fbe531ab0fcd0c8fb3867e84daf4ea6d8b5ae5ec5b5e0b97ccade8d89cdedd9",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.carrara-vein.png"
+    },
+    {
+      "id": "com.exlon360.theme.instant-dusk",
+      "name": "图标主题 · 即时黄昏 Instant Dusk",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Instant Dusk tweak for 10 外观动画 on iOS 27. / Твик Instant Dusk для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Instant Dusk 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.instant-dusk-1.0.0-zh1.json",
+      "sha256": "d6c02812d8092a57fba2d129dbdfac73a6729ae7790b6bf91b21202f2c760b1e",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.instant-dusk.png"
+    },
+    {
+      "id": "com.exlon360.theme.vector-field",
+      "name": "图标主题 · 向量场 Vector Field",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Vector Field tweak for 10 外观动画 on iOS 27. / Твик Vector Field для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Vector Field 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.vector-field-1.0.0-zh1.json",
+      "sha256": "55b91666d617b8240dc03f41fd816cdead62b014a25b42cc9db46c91b1b47c49",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.vector-field.png"
+    },
+    {
+      "id": "com.exlon360.theme.sunday-comics",
+      "name": "图标主题 · 周日漫画 Sunday Comics",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Sunday Comics tweak for 10 外观动画 on iOS 27. / Твик Sunday Comics для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sunday Comics 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.sunday-comics-1.0.0-zh1.json",
+      "sha256": "11044ac5894c1c0238a86d373fb0cbd9a6e6cf919089c7615f8960e47905a11f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.sunday-comics.png"
+    },
+    {
+      "id": "com.exlon360.theme.sonar-drift",
+      "name": "图标主题 · 声呐漂移 Sonar Drift",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Sonar Drift tweak for 10 外观动画 on iOS 27. / Твик Sonar Drift для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sonar Drift 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.sonar-drift-1.0.0-zh1.json",
+      "sha256": "0de4734c65c0d875163a1c04da44e6239cf3f8185bdf70ff1929d0b6c45adbb3",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.sonar-drift.png"
+    },
+    {
+      "id": "com.exlon360.theme.magma-rift",
+      "name": "图标主题 · 岩浆裂谷 Magma Rift",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Magma Rift tweak for 10 外观动画 on iOS 27. / Твик Magma Rift для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Magma Rift 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.magma-rift-1.0.0-zh1.json",
+      "sha256": "0c952c335f550bcdd5a60011afb7ac3f2cc76ab8a1a00497da20fd6ea3027f39",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.magma-rift.png"
+    },
+    {
+      "id": "com.exlon360.theme.quarter-rush",
+      "name": "图标主题 · 投币冲刺 Quarter Rush",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Quarter Rush tweak for 10 外观动画 on iOS 27. / Твик Quarter Rush для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Quarter Rush 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.quarter-rush-1.0.0-zh1.json",
+      "sha256": "32d1929d9e8769adc5afe906e726f0f5f96d749e289acf176be579e71057b5ce",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.quarter-rush.png"
+    },
+    {
+      "id": "com.exlon360.theme.cathedral-light",
+      "name": "图标主题 · 教堂光影 Cathedral Light",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Cathedral Light tweak for 10 外观动画 on iOS 27. / Твик Cathedral Light для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Cathedral Light 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.cathedral-light-1.0.0-zh1.json",
+      "sha256": "0c0d8227c6b50aaa42dabe2c041c8e2cadd6e39170c87793af18b517fa45e84c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.cathedral-light.png"
+    },
+    {
+      "id": "com.exlon360.theme.evening-edition",
+      "name": "图标主题 · 晚报版 Evening Edition",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Evening Edition tweak for 10 外观动画 on iOS 27. / Твик Evening Edition для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Evening Edition 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.evening-edition-1.0.0-zh1.json",
+      "sha256": "a5d2719527a7795dc194751c1eb8445252add2297702758d15be3a920b5435f0",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.evening-edition.png"
+    },
+    {
+      "id": "com.exlon360.theme.boreal-veil",
+      "name": "图标主题 · 极光面纱 Boreal Veil",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Boreal Veil tweak for 10 外观动画 on iOS 27. / Твик Boreal Veil для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Boreal Veil 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.boreal-veil-1.0.0-zh1.json",
+      "sha256": "763c150ea35d8c2fd3d1bbcfbe69d0540d4d06e3be210c96160f18b2522a4dd8",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.boreal-veil.png"
+    },
+    {
+      "id": "com.exlon360.theme.canopy-trail",
+      "name": "图标主题 · 林冠小径 Canopy Trail",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Canopy Trail tweak for 10 外观动画 on iOS 27. / Твик Canopy Trail для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Canopy Trail 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.canopy-trail-1.0.0-zh1.json",
+      "sha256": "e4a7008756c667ddf06045946b524970bc174104c452519174bf3a06a0869738",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.canopy-trail.png"
+    },
+    {
+      "id": "com.exlon360.theme.watercolor-bloom",
+      "name": "图标主题 · 水彩绽放 Watercolor Bloom",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Watercolor Bloom tweak for 10 外观动画 on iOS 27. / Твик Watercolor Bloom для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Watercolor Bloom 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.watercolor-bloom-1.0.0-zh1.json",
+      "sha256": "571376ff37325511f9b7b883625d4f89287587df526adb758f374a26bee08c0d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.watercolor-bloom.png"
+    },
+    {
+      "id": "com.exlon360.theme.mercury-mirror",
+      "name": "图标主题 · 水银之镜 Mercury Mirror",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Mercury Mirror tweak for 10 外观动画 on iOS 27. / Твик Mercury Mirror для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Mercury Mirror 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.mercury-mirror-1.0.0-zh1.json",
+      "sha256": "e3cbd17f645310ced9a2ad387f4067a88676c4e5307e777730c12a72fc4ea165",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.mercury-mirror.png"
+    },
+    {
+      "id": "com.exlon360.theme.foam-chorus",
+      "name": "图标主题 · 泡沫合唱 Foam Chorus",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Foam Chorus tweak for 10 外观动画 on iOS 27. / Твик Foam Chorus для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Foam Chorus 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.foam-chorus-1.0.0-zh1.json",
+      "sha256": "f84159c63ae34c637bcdd36a30e782687f16e5a0f550cddb79f126d4a9e2dbe7",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.foam-chorus.png"
+    },
+    {
+      "id": "com.exlon360.theme.crimson-groove",
+      "name": "图标主题 · 深红律动 Crimson Groove",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Crimson Groove tweak for 10 外观动画 on iOS 27. / Твик Crimson Groove для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Crimson Groove 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.crimson-groove-1.0.0-zh1.json",
+      "sha256": "a267f6bc7098fd763156f51cfbfa6ca2d30c0430a96a5ee55ce714c304f773d9",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.crimson-groove.png"
+    },
+    {
+      "id": "com.exlon360.theme.harbor-watch",
+      "name": "图标主题 · 港湾守望 Harbor Watch",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Harbor Watch tweak for 10 外观动画 on iOS 27. / Твик Harbor Watch для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Harbor Watch 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.harbor-watch-1.0.0-zh1.json",
+      "sha256": "a0591705cdb87d631204f505a9455c6fcaff1ed6df7adc483ebe4e074aea0e12",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.harbor-watch.png"
+    },
+    {
+      "id": "com.exlon360.theme.lagoon-lens",
+      "name": "图标主题 · 潟湖透镜 Lagoon Lens",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Lagoon Lens tweak for 10 外观动画 on iOS 27. / Твик Lagoon Lens для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Lagoon Lens 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.lagoon-lens-1.0.0-zh1.json",
+      "sha256": "041d9643ab59b9b41b7a66857bfe445af058b3a0cf04c2e9aabe4f3b2fdf486d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.lagoon-lens.png"
+    },
+    {
+      "id": "com.exlon360.theme.lava-fountain",
+      "name": "图标主题 · 熔岩喷泉 Lava Fountain",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Lava Fountain tweak for 10 外观动画 on iOS 27. / Твик Lava Fountain для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Lava Fountain 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.lava-fountain-1.0.0-zh1.json",
+      "sha256": "27248332afc5e888807defcc2ff5f9901705f8a35b0db4b8e8874f493af12198",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.lava-fountain.png"
+    },
+    {
+      "id": "com.exlon360.theme.jade-origami",
+      "name": "图标主题 · 玉石折纸 Jade Origami",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Jade Origami tweak for 10 外观动画 on iOS 27. / Твик Jade Origami для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Jade Origami 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.jade-origami-1.0.0-zh1.json",
+      "sha256": "6eda99f85998f11e8d0eb811e56efecb7a4c97165966fff4b7c109bde9fdf246",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.jade-origami.png"
+    },
+    {
+      "id": "com.exlon360.theme.rose-alloy",
+      "name": "图标主题 · 玫瑰合金 Rose Alloy",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Rose Alloy tweak for 10 外观动画 on iOS 27. / Твик Rose Alloy для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Rose Alloy 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.rose-alloy-1.0.0-zh1.json",
+      "sha256": "81ab98520ed0dbc6addbca688b733ce043aff3a422e080277a4b1b5d397caa07",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.rose-alloy.png"
+    },
+    {
+      "id": "com.exlon360.theme.pearl-tide",
+      "name": "图标主题 · 珍珠潮汐 Pearl Tide",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Pearl Tide tweak for 10 外观动画 on iOS 27. / Твик Pearl Tide для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pearl Tide 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.pearl-tide-1.0.0-zh1.json",
+      "sha256": "2e89704dc86a6601dedd78c04de61f9c99879735a967c610cb2c8fdfe7912bbb",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.pearl-tide.png"
+    },
+    {
+      "id": "com.exlon360.theme.circuit-city",
+      "name": "图标主题 · 电路之城 Circuit City",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Circuit City tweak for 10 外观动画 on iOS 27. / Твик Circuit City для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Circuit City 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.circuit-city-1.0.0-zh1.json",
+      "sha256": "d61a0198955857ae02590947abbd78a0c649058d74a4c28bfdc41ff23aaefad9",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.circuit-city.png"
+    },
+    {
+      "id": "com.exlon360.theme.graphite-study",
+      "name": "图标主题 · 石墨习作 Graphite Study",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Graphite Study tweak for 10 外观动画 on iOS 27. / Твик Graphite Study для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Graphite Study 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.graphite-study-1.0.0-zh1.json",
+      "sha256": "60854018a2c9c72fe5701e2d3c93322ee547d804ec88c37369e13ffd5521b106",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.graphite-study.png"
+    },
+    {
+      "id": "com.exlon360.theme.phosphor-echo",
+      "name": "图标主题 · 磷光回声 Phosphor Echo",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Phosphor Echo tweak for 10 外观动画 on iOS 27. / Твик Phosphor Echo для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Phosphor Echo 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.phosphor-echo-1.0.0-zh1.json",
+      "sha256": "1d3730b601693299a593c875a06166b13e1685383e35f62a4e9725c0d212ac07",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.phosphor-echo.png"
+    },
+    {
+      "id": "com.exlon360.theme.emerald-cut",
+      "name": "图标主题 · 祖母绿切面 Emerald Cut",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Emerald Cut tweak for 10 外观动画 on iOS 27. / Твик Emerald Cut для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Emerald Cut 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.emerald-cut-1.0.0-zh1.json",
+      "sha256": "a7a49c068c90d7acb32dc7c6ceea33a116c647dd8a1126e71ab37b5235bd2d31",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.emerald-cut.png"
+    },
+    {
+      "id": "com.exlon360.theme.stereo-club",
+      "name": "图标主题 · 立体声俱乐部 Stereo Club",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Stereo Club tweak for 10 外观动画 on iOS 27. / Твик Stereo Club для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Stereo Club 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.stereo-club-1.0.0-zh1.json",
+      "sha256": "7ac34c9e67385c2cc7b3a34031da2f6c6f4fd333d69647abaf485131adfa5a43",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.stereo-club.png"
+    },
+    {
+      "id": "com.exlon360.theme.plasma-float",
+      "name": "图标主题 · 等离子浮游 Plasma Float",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Plasma Float tweak for 10 外观动画 on iOS 27. / Твик Plasma Float для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Plasma Float 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.plasma-float-1.0.0-zh1.json",
+      "sha256": "a59692ddd0e4b51ced443245e382c8a8c1b49be6571042db081c4505e2c1c3b7",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.plasma-float.png"
+    },
+    {
+      "id": "com.exlon360.theme.air-mail",
+      "name": "图标主题 · 航空邮简 Air Mail",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Air Mail tweak for 10 外观动画 on iOS 27. / Твик Air Mail для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Air Mail 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.air-mail-1.0.0-zh1.json",
+      "sha256": "98bce3e8bdc4f53ed4f81c7c193eab6b1cc4135d46a7ece287a5b4f7df945341",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.air-mail.png"
+    },
+    {
+      "id": "com.exlon360.theme.petal-diary",
+      "name": "图标主题 · 花瓣日记 Petal Diary",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Petal Diary tweak for 10 外观动画 on iOS 27. / Твик Petal Diary для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Petal Diary 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.petal-diary-1.0.0-zh1.json",
+      "sha256": "eadf19ab4e5a247fc1d86646457b27a5edd21b4d36c89e7998ec0a2f7b3bd35e",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.petal-diary.png"
+    },
+    {
+      "id": "com.exlon360.theme.mint-highlands",
+      "name": "图标主题 · 薄荷高地 Mint Highlands",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Mint Highlands tweak for 10 外观动画 on iOS 27. / Твик Mint Highlands для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Mint Highlands 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.mint-highlands-1.0.0-zh1.json",
+      "sha256": "d1640f98546643c572fd55b9d0aa695f5c094b03ba0ff42e660f363cc4999a90",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.mint-highlands.png"
+    },
+    {
+      "id": "com.exlon360.theme.peach-boulevard",
+      "name": "图标主题 · 蜜桃大道 Peach Boulevard",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Peach Boulevard tweak for 10 外观动画 on iOS 27. / Твик Peach Boulevard для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Peach Boulevard 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.peach-boulevard-1.0.0-zh1.json",
+      "sha256": "723805f7b08bf8413da1a203b05efb1fbce97a752f2a31bdc73ca44f1bdb3a03",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.peach-boulevard.png"
+    },
+    {
+      "id": "com.exlon360.theme.ochre-passage",
+      "name": "图标主题 · 赭石通道 Ochre Passage",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Ochre Passage tweak for 10 外观动画 on iOS 27. / Твик Ochre Passage для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Ochre Passage 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.ochre-passage-1.0.0-zh1.json",
+      "sha256": "b8be2afcfde625bf2352e44846f1b8766207a709482f59ff2a3399c8fe196431",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.ochre-passage.png"
+    },
+    {
+      "id": "com.exlon360.theme.warp-tunnel",
+      "name": "图标主题 · 跃迁隧道 Warp Tunnel",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Warp Tunnel tweak for 10 外观动画 on iOS 27. / Твик Warp Tunnel для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Warp Tunnel 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.warp-tunnel-1.0.0-zh1.json",
+      "sha256": "a03dd344b69fc2b8098af0106f0f672d4e014eb779865934f44196266dcc820a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.warp-tunnel.png"
+    },
+    {
+      "id": "com.exlon360.theme.orbit-atlas",
+      "name": "图标主题 · 轨道图谱 Orbit Atlas",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Orbit Atlas tweak for 10 外观动画 on iOS 27. / Твик Orbit Atlas для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Orbit Atlas 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.orbit-atlas-1.0.0-zh1.json",
+      "sha256": "2d13a9e23eeabc38136cc24cc38b33d6d86795f5a66cb30ece1ca63d771d9675",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.orbit-atlas.png"
+    },
+    {
+      "id": "com.exlon360.theme.gilded-deco",
+      "name": "图标主题 · 鎏金装饰 Gilded Deco",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Gilded Deco tweak for 10 外观动画 on iOS 27. / Твик Gilded Deco для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Gilded Deco 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.gilded-deco-1.0.0-zh1.json",
+      "sha256": "a60f1241033648bcd52a258894736091eb5def568d97e82e570011d5269050eb",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.gilded-deco.png"
+    },
+    {
+      "id": "com.exlon360.theme.cobalt-draft",
+      "name": "图标主题 · 钴蓝草图 Cobalt Draft",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Cobalt Draft tweak for 10 外观动画 on iOS 27. / Твик Cobalt Draft для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Cobalt Draft 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.cobalt-draft-1.0.0-zh1.json",
+      "sha256": "8171394f48d02cbd980dc1748f716662e07e2022ed38947cf4257b9f3e996531",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.cobalt-draft.png"
+    },
+    {
+      "id": "com.exlon360.theme.neon-meridian",
+      "name": "图标主题 · 霓虹子午线 Neon Meridian",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Neon Meridian tweak for 10 外观动画 on iOS 27. / Твик Neon Meridian для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Neon Meridian 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.neon-meridian-1.0.0-zh1.json",
+      "sha256": "4f39aef2db7c40e037feb1273f6e034c94519535f13bbd26b6b2f934cedae490",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.neon-meridian.png"
+    },
+    {
+      "id": "com.exlon360.theme.quiet-pines",
+      "name": "图标主题 · 静谧松林 Quiet Pines",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Quiet Pines tweak for 10 外观动画 on iOS 27. / Твик Quiet Pines для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Quiet Pines 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.quiet-pines-1.0.0-zh1.json",
+      "sha256": "2d094718407a29cc32c71d54b623e3ded7c20229261b586d9c482f36a65afe59",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.quiet-pines.png"
+    },
+    {
+      "id": "com.exlon360.theme.indigo-backup",
+      "name": "图标主题 · 靛蓝备份 Indigo Backup",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Indigo Backup tweak for 10 外观动画 on iOS 27. / Твик Indigo Backup для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Indigo Backup 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.indigo-backup-1.0.0-zh1.json",
+      "sha256": "8017df6732b2c61d8c4bb20b15a62a1574b2da573062a44ee41abe3436f18f52",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.indigo-backup.png"
+    },
+    {
+      "id": "com.exlon360.theme.obsidian-flint",
+      "name": "图标主题 · 黑曜燧石 Obsidian Flint",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 Themes · 007over汉化",
+      "description": "Obsidian Flint tweak for 10 外观动画 on iOS 27. / Твик Obsidian Flint для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Obsidian Flint 插件。",
+      "section": "10 外观动画",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.theme.obsidian-flint-1.0.0-zh1.json",
+      "sha256": "f8e8ca69c352db7baa7382d00571b5a4082f8e59139719e528a44e018d78d023",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.theme.obsidian-flint.png"
+    },
+    {
       "id": "com.johnherry.snowboard",
       "name": "图标主题引擎 · SnowBoard",
       "version": "1.0-zh1",
@@ -7978,12 +8720,12 @@
     {
       "id": "com.pomona.director",
       "name": "图标动画工作室 · Director",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Director tweak for 10 外观动画 on iOS 27. / Твик Director для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Director 插件。",
       "section": "10 外观动画",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.director-0.2.0-zh1.json?v=6afd423b",
-      "sha256": "6afd423b7b4fbbfe37cf6d7d5a298221cdb1ab451cea3884d4d2225007d215fe",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.director-0.3.0-zh1.json?v=00f6983c",
+      "sha256": "00f6983ce80845f3d124f91f1d7addb8d096d7f818c7c4dba46995d5a73caff4",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.director.png"
     },
     {
@@ -8153,14 +8895,80 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.user.icon18.png"
     },
     {
+      "id": "com.exlon360.hologramicons",
+      "name": "图标外观 · 全息彩虹膜 · HologramIcons",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Hologramicons tweak for 03 主屏幕 on iOS 27. / Твик Hologramicons для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Hologramicons 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.hologramicons-1.0.0-zh1.json?v=53bd0e32",
+      "sha256": "53bd0e321d0e2744ac026e6b02c9c17c8221c38894ff5e2ead250fcc5711ee63",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.hologramicons.png"
+    },
+    {
+      "id": "com.exlon360.iconlevitate",
+      "name": "图标外观 · 悬浮漂移 · IconLevitate",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Iconlevitate tweak for 03 主屏幕 on iOS 27. / Твик Iconlevitate для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Iconlevitate 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.iconlevitate-1.0.0-zh1.json?v=efcbae4f",
+      "sha256": "efcbae4f2c69652e2f44c7876ae434c5f1c813eb6978d7d48d373ce0283a8dff",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.iconlevitate.png"
+    },
+    {
+      "id": "com.exlon360.iconshadowdrop",
+      "name": "图标外观 · 投影 · IconShadowDrop",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Iconshadowdrop tweak for 03 主屏幕 on iOS 27. / Твик Iconshadowdrop для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Iconshadowdrop 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.iconshadowdrop-1.0.0-zh1.json?v=e4ed8c5a",
+      "sha256": "e4ed8c5aa3c304a97162cd200e3f7c42fea65f2c49115638d8baedf09232c3cc",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.iconshadowdrop.png"
+    },
+    {
+      "id": "com.exlon360.minimalisttexticons",
+      "name": "图标外观 · 极简文字图标 · MinimalistTextIcons",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Minimalisttexticons tweak for 03 主屏幕 on iOS 27. / Твик Minimalisttexticons для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Minimalisttexticons 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.minimalisttexticons-1.0.0-zh1.json?v=ae7b1284",
+      "sha256": "ae7b1284c0b3ac51a10fea728c09fca7e5031f5df86d0e465ec2f0fdd1773102",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.minimalisttexticons.png"
+    },
+    {
+      "id": "com.exlon360.sketchbookicons",
+      "name": "图标外观 · 素描本手绘框 · SketchbookIcons",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Sketchbookicons tweak for 03 主屏幕 on iOS 27. / Твик Sketchbookicons для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sketchbookicons 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.sketchbookicons-1.0.0-zh1.json?v=83dcb542",
+      "sha256": "83dcb54299ef793ebe9a06b5efd10b273cf336c594150cfb2f7505168dc5fe73",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.sketchbookicons.png"
+    },
+    {
+      "id": "com.exlon360.neoniconframes",
+      "name": "图标外观 · 霓虹边框 · NeonIconFrames",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Neoniconframes tweak for 03 主屏幕 on iOS 27. / Твик Neoniconframes для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Neoniconframes 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.neoniconframes-1.0.0-zh1.json?v=e3bffbe4",
+      "sha256": "e3bffbe47d94fb5b4c1abee940db3f7b3a04e37c8d78c802edc071bb9f22888f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.neoniconframes.png"
+    },
+    {
       "id": "com.pomona.patina",
       "name": "图标岁月痕迹 · Patina",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Patina tweak for 03 主屏幕 on iOS 27. / Твик Patina для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Patina 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.patina-0.2.0-zh1.json?v=96c71dab",
-      "sha256": "96c71dab14f38221c38dac7a0dd4e420ae3d6bf5ddca9e866d521d96ac41534a",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.patina-0.3.0-zh1.json?v=8c86ede7",
+      "sha256": "8c86ede72670402c1fa72bd432cbaf8162ed3e8d621949a30c7870cc6940a4c5",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.patina.png"
     },
     {
@@ -8353,12 +9161,12 @@
     {
       "id": "com.pomona.peek",
       "name": "图标滑动预览卡 · Peek",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Peek tweak for 03 主屏幕 on iOS 27. / Твик Peek для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Peek 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.peek-0.2.0-zh1.json?v=a24f5577",
-      "sha256": "a24f55778de09e9034ecb6e63c35273b938d58bb7cceb573cff3f46074d863f0",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.peek-0.3.0-zh1.json?v=edd4c7e1",
+      "sha256": "edd4c7e12fa0019ec9686060b69c5e36792ec799a980a88d0f75e9349a5a3944",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.peek.png"
     },
     {
@@ -8426,6 +9234,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.freeplace-1.1.0-zh1.json?v=85bd2c46",
       "sha256": "85bd2c46a70713839aebbdaefe4b5c2c645f7631ad10585f426fa40d57b5b84e",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.freeplace.png"
+    },
+    {
+      "id": "com.exlon360.heartbeatpulsebadge",
+      "name": "图标角标 · 心跳脉冲 · HeartbeatPulseBadge",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Heartbeatpulsebadge tweak for 03 主屏幕 on iOS 27. / Твик Heartbeatpulsebadge для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Heartbeatpulsebadge 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.heartbeatpulsebadge-1.0.0-zh1.json?v=1f7d1be1",
+      "sha256": "1f7d1be165cdbf5316929c573c63e32bc500966d42ae5d323730eff42f566c91",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.heartbeatpulsebadge.png"
     },
     {
       "id": "com.diditweaks.hapticicons",
@@ -8620,6 +9439,30 @@
       "app": "com.apple.mobilenotes"
     },
     {
+      "id": "com.exlon360.comichalftoneui",
+      "name": "备忘录外观 · 漫画半调网点 · ComicHalftoneUI",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Comichalftoneui tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Comichalftoneui для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Comichalftoneui 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.comichalftoneui-1.0.0-zh1.json?v=82e6a85a",
+      "sha256": "82e6a85a05a922bb17ab54341887121790249be2ce770947e5444ea224555a9a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.comichalftoneui.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
+      "id": "com.pomona.petalkeys.notes",
+      "name": "备忘录表情键盘行 · PetalKeys (Notes)",
+      "version": "0.2.0-zh1",
+      "author": "Pomona · 007over汉化",
+      "description": "Notes tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Notes для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Notes 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.petalkeys.notes-0.2.0-zh1.json?v=ea5d1769",
+      "sha256": "ea5d1769589931b5a40663bb815125401ed659fcb27edee759f40dd4294a26c3",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.petalkeys.notes.png",
+      "app": "com.apple.mobilenotes"
+    },
+    {
       "id": "com.houdini27.retroos",
       "name": "复古系统风格 · RetroOS",
       "version": "1.0-zh1",
@@ -8644,12 +9487,12 @@
     {
       "id": "com.fluxxis.noliquidglass",
       "name": "外观 · 去液态玻璃 · NoLiquidGlass",
-      "version": "1.1-zh1",
+      "version": "1.2-zh1",
       "author": "Fluxxis · 007over汉化",
       "description": "Noliquidglass tweak for 10 外观动画 on iOS 27. / Твик Noliquidglass для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Noliquidglass 插件。",
       "section": "10 外观动画",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.noliquidglass-1.1-zh1.json?v=b6d037d7",
-      "sha256": "b6d037d715ad35114b6ff6705f66d6e9df888f3830bf8eead3648f712329216b",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.noliquidglass-1.2-zh1.json?v=a2e95303",
+      "sha256": "a2e95303b29b6a82ce507fbf0178fd09f11a2280e2efd5393307bf16beacc2a6",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.fluxxis.noliquidglass.png"
     },
     {
@@ -8662,6 +9505,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.radesau8.killxpro-3.0.2-zh1.json?v=9e16a8b6",
       "sha256": "9e16a8b660a0ddffc35159b3f833f72975cbc204cf3e01911f23c902f477e2cb",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.radesau8.killxpro.png"
+    },
+    {
+      "id": "com.hjl.swipetowindow",
+      "name": "多任务上滑小窗 · Swipe to Window",
+      "version": "1.1",
+      "author": "HJL",
+      "description": "Swipetowindow tweak for 04 程序坞与多任务 on iOS 27. / Твик Swipetowindow для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Swipetowindow 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.hjl.swipetowindow-1.1.json?v=37458104",
+      "sha256": "37458104a9eb59a2288a37f654bc3e80dfc73ac4ae2d66c57ec5f136410b9a12",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.hjl.swipetowindow.png"
     },
     {
       "id": "com.alaaya.switcherstyle",
@@ -8750,6 +9604,28 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.switchercorners-1.0-zh1.json?v=320bf72c",
       "sha256": "320bf72ca4e684efd7e91302ddea967bb6c486e8f0ff883cc11ead85cd6d9d7d",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.switchercorners.png"
+    },
+    {
+      "id": "com.exlon360.origamiswitchapp",
+      "name": "多任务外观 · 折纸卡片 · OrigamiSwitchApp",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Origamiswitchapp tweak for 04 程序坞与多任务 on iOS 27. / Твик Origamiswitchapp для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Origamiswitchapp 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.origamiswitchapp-1.0.0-zh1.json?v=514cb810",
+      "sha256": "514cb8105ad537356a01591d30cb16de66e214949e83a66fc266cb04d94d722b",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.origamiswitchapp.png"
+    },
+    {
+      "id": "com.exlon360.switcherblurtint",
+      "name": "多任务外观 · 磨砂色晕背景 · SwitcherBlurTint",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Switcherblurtint tweak for 04 程序坞与多任务 on iOS 27. / Твик Switcherblurtint для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Switcherblurtint 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.switcherblurtint-1.0.0-zh1.json?v=33b9d5d3",
+      "sha256": "33b9d5d303cf3fa65d52a7cf53dad0dcb2b6ff4af70de6ee29d3f7c3e984f429",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.switcherblurtint.png"
     },
     {
       "id": "com.fluxxis.qennntwindows",
@@ -8863,6 +9739,18 @@
       "app": "com.apple.weather"
     },
     {
+      "id": "com.exlon360.weatheratmospherefx",
+      "name": "天气外观 · 暴雪闪电氛围 · WeatherAtmosphereFX",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Weatheratmospherefx tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Weatheratmospherefx для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Weatheratmospherefx 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.weatheratmospherefx-1.0.0-zh1.json?v=8acfbf24",
+      "sha256": "8acfbf24c0526fa3b3161a02ccf14fb14076fbc8dd21b2cc37fbb7477b288707",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.weatheratmospherefx.png",
+      "app": "com.apple.weather"
+    },
+    {
       "id": "com.xiaom.quarkdrive.adloc",
       "name": "夸克网盘去广告+虚拟定位",
       "version": "1.14",
@@ -8939,6 +9827,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.rok.ios18back.date-1.1.9-zh1.json?v=7e06d828",
       "sha256": "7e06d82852769879e1854bc00f5cfb347005d86e05b4c5ea573673634099214f",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.rok.ios18back.date.png"
+    },
+    {
+      "id": "com.ginsu.dodo.jinsb",
+      "name": "完整锁屏重设计 · Dodo",
+      "version": "5.0.9-zh1",
+      "author": "Ginsu (ported for jinsb) · 007over汉化",
+      "description": "Jinsb tweak for 02 锁屏与通知 on iOS 27. / Твик Jinsb для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Jinsb 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.ginsu.dodo.jinsb-5.0.9-zh1.json?v=4b9819a3",
+      "sha256": "4b9819a31495cc496a332264eb6fe8456291618e118252e132d1a8bd3d5f6d39",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.ginsu.dodo.jinsb.png"
     },
     {
       "id": "com.diditweaks.memoryclean",
@@ -9183,6 +10082,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.screenruler.png"
     },
     {
+      "id": "com.exlon360.crtscanlines",
+      "name": "屏幕滤镜 · CRT 扫描线 · CRTScanlines",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Crtscanlines tweak for 03 主屏幕 on iOS 27. / Твик Crtscanlines для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Crtscanlines 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.crtscanlines-1.0.0-zh1.json?v=5055ec91",
+      "sha256": "5055ec9131b9ebf5b7f9f8886d371fa964b87b32ffcb7fc10c4c42ec1e784439",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.crtscanlines.png"
+    },
+    {
       "id": "com.custom.edgeglow",
       "name": "屏幕边缘充电光效 · EdgeGlow",
       "version": "1.0-zh1",
@@ -9295,6 +10205,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.usagetimerbadge.png"
     },
     {
+      "id": "com.exlon360.applebundleexplorer",
+      "name": "应用信息 · 苹果应用包探索 · AppleBundleExplorer",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Applebundleexplorer tweak for 09 系统工具 on iOS 27. / Твик Applebundleexplorer для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Applebundleexplorer 插件。",
+      "section": "09 系统工具",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.applebundleexplorer-1.0.0-zh1.json?v=f9ef5ead",
+      "sha256": "f9ef5ead7dba8859f1386fce97fd150d34448fe3dec56e4711344fa8f3ae88df",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.applebundleexplorer.png"
+    },
+    {
       "id": "com.craneway.craneliteproxy",
       "name": "应用分身代理 · CraneLite Proxy",
       "version": "1.0.0-zh1",
@@ -9365,12 +10286,12 @@
     {
       "id": "com.bsxhb.hbappdata",
       "name": "应用数据 · HBAppData",
-      "version": "1.12",
+      "version": "1.13",
       "author": "bsxhb",
       "description": "Hbappdata tweak for 09 系统工具 on iOS 27. / Твик Hbappdata для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Hbappdata 插件。",
       "section": "09 系统工具",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.bsxhb.hbappdata-1.12.json?v=5dd1c22f",
-      "sha256": "5dd1c22f26080d05c28a32c4ef77672536e8f72601b61f3db05cdd84bef9116c",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.bsxhb.hbappdata-1.13.json?v=7866f2a5",
+      "sha256": "7866f2a58bc4e0b1163b3f758f7853905d4c0a4f464f2a5929994c2cee2b9575",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.bsxhb.hbappdata.png"
     },
     {
@@ -9952,12 +10873,12 @@
     {
       "id": "com.chiinl.pulloverx",
       "name": "悬浮窗多开 · PullOverX",
-      "version": "2.4.1-zh1",
+      "version": "2.4.2-zh1",
       "author": "c1d3rDev · mlgm · akusio · ChiinL · 007over汉化",
       "description": "Pulloverx tweak for 04 程序坞与多任务 on iOS 27. / Твик Pulloverx для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pulloverx 插件。",
       "section": "04 程序坞与多任务",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.chiinl.pulloverx-2.4.1-zh1.json?v=6854097b",
-      "sha256": "6854097bda036cd687ef75a920a8931d012c646c288ed375c0ad21a993a0a6a6",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.chiinl.pulloverx-2.4.2-zh1.json?v=afcaddbd",
+      "sha256": "afcaddbda0e286df38c04e22956c134f728d3c368d160cf327637902ebb7e1f2",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.chiinl.pulloverx.png"
     },
     {
@@ -9985,12 +10906,12 @@
     {
       "id": "com.pomona.context",
       "name": "情景自动化规则 · Context",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Context tweak for 08 效率与手势 on iOS 27. / Твик Context для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Context 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.context-0.2.0-zh1.json?v=ba150133",
-      "sha256": "ba150133658a1b2a92ca6264b7c498f9446a78e7dce107d2d380f698bc0ec987",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.context-0.3.0-zh1.json?v=7a5f9d31",
+      "sha256": "7a5f9d314d17d83cc8fcdcb7ff7e5bd772ad6fa9dec16e80329ce6addd7a218c",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.context.png"
     },
     {
@@ -10141,6 +11062,18 @@
       "app": "com.ss.iphone.ugc.Aweme"
     },
     {
+      "id": "com.mingzi.jinsb.douyin",
+      "name": "抖音去广告与净化 · Douyin Clean",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "Douyin tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Douyin для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Douyin 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.mingzi.jinsb.douyin-1.0.json?v=3670b287",
+      "sha256": "3670b2878c9b4f429d18616f35e1ece258fc91cebb73ff6f0c3e37aa17acfad5",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.mingzi.jinsb.douyin.png",
+      "app": "com.ss.iphone.ugc.Aweme"
+    },
+    {
       "id": "com.xiaofan.dyyy-save",
       "name": "抖音双击存相册 · DYYY",
       "version": "1.0.0",
@@ -10188,24 +11121,24 @@
     {
       "id": "com.potato.sparkkeeper",
       "name": "抖音续火花 · 抖音一键续火花 · SparkKeeper",
-      "version": "1.0",
+      "version": "2.0",
       "author": "potato",
       "description": "Sparkkeeper tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Sparkkeeper для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sparkkeeper 插件。",
       "section": "06 应用增强 · 其他应用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.sparkkeeper-1.0.json?v=1771f047",
-      "sha256": "1771f04719e56e4398e24e628714ce1c04f01eabca2e5e3a5e483b20fcee1540",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.sparkkeeper-2.0.json?v=e9eb873c",
+      "sha256": "e9eb873c56980692e79f5ed9d88e5daa4e98d1aeec370c1a18836d96f2691866",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.potato.sparkkeeper.png",
       "app": "com.ss.iphone.ugc.Aweme"
     },
     {
       "id": "com.pomona.surecall",
       "name": "拨号前确认 · SureCall",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Surecall tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Surecall для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Surecall 插件。",
       "section": "06 应用增强 · 其他应用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.surecall-0.2.0-zh1.json?v=11c3823e",
-      "sha256": "11c3823e7e4deb4886e0bbf5dae0d0c4c1588e0606de0a34e10c33ea5815265e",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.surecall-0.3.0-zh1.json?v=0227e30b",
+      "sha256": "0227e30b187bb00f5dee0060cbf83c1aed71fc0fb1b04e6ca165c0f3a04c51aa",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.surecall.png"
     },
     {
@@ -10306,6 +11239,28 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.evgeniy558.controlcenter18-0.1.6-zh1.json?v=6c70f957",
       "sha256": "6c70f957c4fd7c26896d5bfd28a410048ae5445a17cb7be806ca63587c3b10bc",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.evgeniy558.controlcenter18.png"
+    },
+    {
+      "id": "com.exlon360.customccshapes",
+      "name": "控制中心外观 · 按钮异形裁切 · CustomCCShapes",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Customccshapes tweak for 05 控制中心 on iOS 27. / Твик Customccshapes для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Customccshapes 插件。",
+      "section": "05 控制中心",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.customccshapes-1.0.0-zh1.json?v=a8d7df3d",
+      "sha256": "a8d7df3d218fea3d730b3977bee8ccec1032ed10996eb7436ba72a8744a4e378",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.customccshapes.png"
+    },
+    {
+      "id": "com.exlon360.prismblurcontrolcenter",
+      "name": "控制中心外观 · 棱镜模糊 · PrismBlurControlCenter",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Prismblurcontrolcenter tweak for 05 控制中心 on iOS 27. / Твик Prismblurcontrolcenter для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Prismblurcontrolcenter 插件。",
+      "section": "05 控制中心",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.prismblurcontrolcenter-1.0.0-zh1.json?v=9549b23d",
+      "sha256": "9549b23d8a14c738fc7fcd38f51f3c7410713c781f7644098c7e6b85807899d0",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.prismblurcontrolcenter.png"
     },
     {
       "id": "com.diditweaks.ccbounce",
@@ -10574,12 +11529,12 @@
     {
       "id": "com.pomona.tweakdoctor",
       "name": "插件冲突医生 · Tweak Doctor",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Tweakdoctor tweak for 09 系统工具 on iOS 27. / Твик Tweakdoctor для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Tweakdoctor 插件。",
       "section": "09 系统工具",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.tweakdoctor-0.2.0-zh1.json?v=03deae56",
-      "sha256": "03deae5631de577c47e0492b6e51ca60d9a270b7b30c8e26b3391447400dc306",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.tweakdoctor-0.3.0-zh1.json?v=3f2dac7a",
+      "sha256": "3f2dac7a91808a39a1566b75ebac2704d2ad4ad673cd0a4c3f3a45c51b2eb904",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.tweakdoctor.png"
     },
     {
@@ -10659,6 +11614,39 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.foldercornerradius-1.0-zh1.json?v=88f53f0e",
       "sha256": "88f53f0ee9ce2a2409831efbe66a9d4305bea9d4ba3c0d4e2bd1b3bd75e83a5d",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.foldercornerradius.png"
+    },
+    {
+      "id": "com.exlon360.bubblepopfolders",
+      "name": "文件夹外观 · 泡泡薄膜 · BubblePopFolders",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Bubblepopfolders tweak for 03 主屏幕 on iOS 27. / Твик Bubblepopfolders для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Bubblepopfolders 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.bubblepopfolders-1.0.0-zh1.json?v=d5b49ff0",
+      "sha256": "d5b49ff0fadc390d79eedbcb3d9d48089e2b6c22c8d1633eeffb60dd78e2f619",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.bubblepopfolders.png"
+    },
+    {
+      "id": "com.exlon360.liquidglassfolders",
+      "name": "文件夹外观 · 液态玻璃 · LiquidGlassFolders",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Liquidglassfolders tweak for 03 主屏幕 on iOS 27. / Твик Liquidglassfolders для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Liquidglassfolders 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.liquidglassfolders-1.0.0-zh1.json?v=a7ece25e",
+      "sha256": "a7ece25e5f89a9c755fdad9ce2d9a8996ae966aeb65cfc0fb9c8e500dfbf892e",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.liquidglassfolders.png"
+    },
+    {
+      "id": "com.lengleng.foldereffect",
+      "name": "文件夹展开效果 · FolderEffect",
+      "version": "1.0.5",
+      "author": "冷冷",
+      "description": "Foldereffect tweak for 03 主屏幕 on iOS 27. / Твик Foldereffect для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Foldereffect 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lengleng.foldereffect-1.0.5.json?v=fe7f7633",
+      "sha256": "fe7f763316d842277233d106858ac7e8b571bdba0dbe4c954a4f3a5ed24aa982",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.lengleng.foldereffect.png"
     },
     {
       "id": "com.diditweaks.colorfolders",
@@ -10817,12 +11805,12 @@
     {
       "id": "com.lanan1010.baobeicollection",
       "name": "文件夹透明 · Baobei Collection",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "author": "宝贝",
       "description": "Baobeicollection tweak for 03 主屏幕 on iOS 27. / Твик Baobeicollection для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Baobeicollection 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lanan1010.baobeicollection-1.1.3.json?v=ca74a23e",
-      "sha256": "ca74a23ef4dbf1489927d8fa607af429f7b25cf86f2ebce1c64d7e9de689d6f1",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lanan1010.baobeicollection-1.1.4.json?v=ed14fd06",
+      "sha256": "ed14fd06713232f8a64f8721fcffe5bd8d8053d86cc6d7f767434c4e02031d69",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.lanan1010.baobeicollection.png"
     },
     {
@@ -10927,12 +11915,12 @@
     {
       "id": "com.pomona.sundial",
       "name": "日光图标阴影 · Sundial",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Sundial tweak for 03 主屏幕 on iOS 27. / Твик Sundial для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sundial 插件。",
       "section": "03 主屏幕",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.sundial-0.2.0-zh1.json?v=d6c38655",
-      "sha256": "d6c38655db395d2b3031217fca25de19c00d9a9ae664e816cb81c25d998a93af",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.sundial-0.3.0-zh1.json?v=e07c507a",
+      "sha256": "e07c507a775b166428d8d7592da2fd557910df303f6bbd4e446c437f40aaaea1",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.sundial.png"
     },
     {
@@ -10979,6 +11967,18 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.clockbigdigits-1.0.0-zh1.json?v=c61adf89",
       "sha256": "c61adf89de95d37b209a35e37d73559a10578d7672d6769d58615a443dfedbdf",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.clockbigdigits.png",
+      "app": "com.apple.mobiletimer"
+    },
+    {
+      "id": "com.exlon360.frostedtabbars",
+      "name": "时钟外观 · 磨砂玻璃标签栏 · FrostedTabBars",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Frostedtabbars tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Frostedtabbars для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Frostedtabbars 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.frostedtabbars-1.0.0-zh1.json?v=be1e8aa9",
+      "sha256": "be1e8aa95d988ada43bbdcee8f3b84e50b6c437aa04fda2435df231993fb1908",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.frostedtabbars.png",
       "app": "com.apple.mobiletimer"
     },
     {
@@ -11074,12 +12074,12 @@
     {
       "id": "com.newbie.sbshot",
       "name": "框选截图 · newbieShot",
-      "version": "2.0.1",
+      "version": "2.0.3",
       "author": "newbie",
       "description": "Sbshot tweak for 08 效率与手势 on iOS 27. / Твик Sbshot для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Sbshot 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.newbie.sbshot-2.0.1.json?v=a8767a56",
-      "sha256": "a8767a56d2f731527bf1dc76a9c93a3d3a343191e1994b0259005a7315b21b26",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.newbie.sbshot-2.0.3.json?v=c81308d4",
+      "sha256": "c81308d4d71aecf8f81ef9f68cd9254ef33849761255b18e1cdc508b8254f6dd",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.newbie.sbshot.png"
     },
     {
@@ -11096,12 +12096,12 @@
     {
       "id": "com.ting.snip",
       "name": "框选截图 · 区域长截图翻译 · Screen Snip",
-      "version": "0.6.9-zh1",
+      "version": "0.6.10-zh1",
       "author": "ting · 007over汉化",
       "description": "Snip tweak for 08 效率与手势 on iOS 27. / Твик Snip для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Snip 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.ting.snip-0.6.9-zh1.json?v=876613a9",
-      "sha256": "876613a919183f85308bbf43fbc3d61e85488874292004f2145d6d1a7dd9e649",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.ting.snip-0.6.10-zh1.json?v=eff52400",
+      "sha256": "eff5240053cd46ecd8fab7e450c211b76d4151d5476c8fdd875cedff9757de51",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.ting.snip.png"
     },
     {
@@ -12214,12 +13214,12 @@
     {
       "id": "my.source.islandlyrics",
       "name": "灵动岛歌词 · Island Lyrics",
-      "version": "0.117.0",
+      "version": "0.119.0",
       "author": "QQ127",
       "description": "Islandlyrics tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Islandlyrics для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Islandlyrics 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/my.source.islandlyrics-0.117.0.json?v=52f3a4b4",
-      "sha256": "52f3a4b4298858b26450e17047dd083c282b4939d2c2e644b57e748e871e2b0e",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/my.source.islandlyrics-0.119.0.json?v=8db55f02",
+      "sha256": "8db55f020545da50f89c46be4824f74a93ca4e9a66f9e895b374c33f06e139e6",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/my.source.islandlyrics.png"
     },
     {
@@ -12327,12 +13327,12 @@
     {
       "id": "com.lengleng.islandnotify",
       "name": "灵动岛通知 · Island Notify（冷冷版）",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "冷冷",
       "description": "Islandnotify tweak for 02 锁屏与通知 on iOS 27. / Твик Islandnotify для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Islandnotify 插件。",
       "section": "02 锁屏与通知",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lengleng.islandnotify-1.0.3.json?v=37c7e538",
-      "sha256": "37c7e5389703754da66200cc7be9bde84da840a31d5f21005d0ac9da384a6cc2",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lengleng.islandnotify-1.0.4.json?v=c716a0ed",
+      "sha256": "c716a0eda2758a8b1cb38defffa93c0b424f6a6ce25c0f095a5a6e0c309b9080",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.lengleng.islandnotify.png"
     },
     {
@@ -12356,6 +13356,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.notisland.slim-1.0.json?v=3920e916",
       "sha256": "3920e9161881d9134c89d520329e7b06ff68f042a013eea3a9c7447b51df610b",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.notisland.slim.png"
+    },
+    {
+      "id": "com.pomona.halotint",
+      "name": "灵动岛通知光环 · HaloTint",
+      "version": "0.2.0-zh1",
+      "author": "Pomona · 007over汉化",
+      "description": "Halotint tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Halotint для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Halotint 插件。",
+      "section": "01 状态栏与灵动岛",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.halotint-0.2.0-zh1.json?v=d357b7fe",
+      "sha256": "d357b7fe588c637cb329b9603b952ca5e743d4f0128c6f2cb315ec5abc93f543",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.halotint.png"
     },
     {
       "id": "my.id.eskaseptian.islandglow",
@@ -12526,6 +13537,18 @@
       "app": "com.apple.mobileslideshow"
     },
     {
+      "id": "com.exlon360.photospolaroidframe",
+      "name": "照片外观 · 拍立得相框 · PhotosPolaroidFrame",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Photospolaroidframe tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Photospolaroidframe для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Photospolaroidframe 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.photospolaroidframe-1.0.0-zh1.json?v=ce514e32",
+      "sha256": "ce514e32a58504f67a515d0dd2049cd0c9e0535c114b326694401c8a33579555",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.photospolaroidframe.png",
+      "app": "com.apple.mobileslideshow"
+    },
+    {
       "id": "com.mrmohsen.airpodsbar",
       "name": "状态栏 AirPods 电量 · AirPodsBar",
       "version": "0.1.3-zh1",
@@ -12573,12 +13596,12 @@
     {
       "id": "com.manboy.jinsb.duosignalhud",
       "name": "状态栏双卡信号 · 右上角双卡信号 · DuoSignalHUD",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "author": "manboy",
       "description": "Duosignalhud tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Duosignalhud для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Duosignalhud 插件。",
       "section": "01 状态栏与灵动岛",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.manboy.jinsb.duosignalhud-1.3.1.json?v=7beca062",
-      "sha256": "7beca0624845a3f9820a975e4361251a44811a633a4949bd37365b0cb460a036",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.manboy.jinsb.duosignalhud-1.3.2.json?v=d48242e2",
+      "sha256": "d48242e262431a6b180706b72b3a4c3cc934660f208d82fce871c1d97c7aecf3",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.manboy.jinsb.duosignalhud.png",
       "only": "bar"
     },
@@ -13026,6 +14049,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.cleanstatusbar-1.0-zh1.json?v=d5921fb0",
       "sha256": "d5921fb09a6045dc15cf30a6db14ae50e1d761ca7639ab6123743804a9f55551",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.cleanstatusbar.png"
+    },
+    {
+      "id": "io.github.strezzy.voltcapsule.duo",
+      "name": "状态栏鱼缸胶囊 · Volt Capsule Duo",
+      "version": "0.1.13-duo2",
+      "author": "Strezzy (Duo 适配版)",
+      "description": "Duo tweak for 01 状态栏与灵动岛 on iOS 27. / Твик Duo для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Duo 插件。",
+      "section": "01 状态栏与灵动岛",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/io.github.strezzy.voltcapsule.duo-0.1.13-duo2.json?v=80e4f987",
+      "sha256": "80e4f98740362ed5f22a5172dcb1a59d1aec9a1ba140024d1fc66c1f29a4978e",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/io.github.strezzy.voltcapsule.duo.png"
     },
     {
       "id": "com.kotosti.icons",
@@ -13526,6 +14560,28 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.custom.dockglow.png"
     },
     {
+      "id": "com.exlon360.pixelpetdock",
+      "name": "程序坞外观 · 像素宠物 · PixelPetDock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Pixelpetdock tweak for 04 程序坞与多任务 on iOS 27. / Твик Pixelpetdock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pixelpetdock 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.pixelpetdock-1.0.0-zh1.json?v=36059d3c",
+      "sha256": "36059d3c3b61a2458fa4e1903867b1f5c47b853102eb4cbcbfb2039697873c5a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.pixelpetdock.png"
+    },
+    {
+      "id": "com.exlon360.equalizerdock",
+      "name": "程序坞外观 · 均衡器光条 · EqualizerDock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Equalizerdock tweak for 04 程序坞与多任务 on iOS 27. / Твик Equalizerdock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Equalizerdock 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.equalizerdock-1.0.0-zh1.json?v=92f5b1cf",
+      "sha256": "92f5b1cf2689c7650d2845c9903b3450e92caa7d8a220cb3c6100220f2a7b038",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.equalizerdock.png"
+    },
+    {
       "id": "com.custom.dockpet",
       "name": "程序坞小宠物 · DockPet",
       "version": "2.0-zh1",
@@ -13605,12 +14661,12 @@
     {
       "id": "dev.0ruka.paddock",
       "name": "程序坞布局 · iPad悬浮Dock · Pad Dock",
-      "version": "0.1.7-zh1",
+      "version": "0.1.8-zh1",
       "author": "Jamie · 007over汉化",
       "description": "Paddock tweak for 04 程序坞与多任务 on iOS 27. / Твик Paddock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Paddock 插件。",
       "section": "04 程序坞与多任务",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/dev.0ruka.paddock-0.1.7-zh1.json?v=a8c01281",
-      "sha256": "a8c01281514efa4007e93b0090909a4efe6cbccaa5bb0f227b7b510f9d6719a0",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/dev.0ruka.paddock-0.1.8-zh1.json?v=3fe285a0",
+      "sha256": "3fe285a0f708cb3d31c7fb6b6aaf48d17c734d69ffb4640f01022d93b55be10d",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/dev.0ruka.paddock.png"
     },
     {
@@ -13927,12 +14983,12 @@
     {
       "id": "com.mazen.pointerlab",
       "name": "系统指针 · PointerLab Cursor",
-      "version": "2.1-zh1",
+      "version": "3.3-zh1",
       "author": "MAZEN · 007over汉化",
       "description": "Pointerlab tweak for 10 外观动画 on iOS 27. / Твик Pointerlab для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Pointerlab 插件。",
       "section": "10 外观动画",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.mazen.pointerlab-2.1-zh1.json?v=169a7c0e",
-      "sha256": "169a7c0ecbade97224e226b796fbd4ff5b7d5a90ea20f23c58b70307511dbc6d",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.mazen.pointerlab-3.3-zh1.json?v=50ece396",
+      "sha256": "50ece396f9f9650f28bdb16f7f8abef25fafbce2a9e78b2e47374687a0a6c021",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.mazen.pointerlab.png"
     },
     {
@@ -14051,12 +15107,12 @@
     {
       "id": "com.jinsb.meituan.shield",
       "name": "美团众包风控对抗 · 美团盾",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "author": "@leaf5740",
       "description": "Shield tweak for 99 特殊 · 实验/损坏/慎用 on iOS 27. / Твик Shield для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Shield 插件。",
       "section": "99 特殊 · 实验/损坏/慎用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.jinsb.meituan.shield-2.1.0.json?v=85c6b314",
-      "sha256": "85c6b3141a536f2e96f51a2b1096696df361810e9dd0a70a631aa6c91a21b65b",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.jinsb.meituan.shield-2.1.1.json?v=c3e2093a",
+      "sha256": "c3e2093a291a725a5af4e67017e3e61997fc20a9b17b57736a985168da7c394d",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.jinsb.meituan.shield.png",
       "app": "com.meituan.banma.crowdsource"
     },
@@ -14116,6 +15172,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.airpodsbatterypop.png"
     },
     {
+      "id": "com.exlon360.spotlightcyberhud",
+      "name": "聚焦搜索外观 · 赛博 HUD · SpotlightCyberHUD",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Spotlightcyberhud tweak for 03 主屏幕 on iOS 27. / Твик Spotlightcyberhud для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Spotlightcyberhud 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.spotlightcyberhud-1.0.0-zh1.json?v=1e4af49e",
+      "sha256": "1e4af49e1466957103b18ee8410f4a8566ca5b47d1f7b6eb51116480593e756e",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.spotlightcyberhud.png"
+    },
+    {
       "id": "com.8dcool.blurtune",
       "name": "背景模糊调节 · BlurTune",
       "version": "0.1.32-zh1",
@@ -14140,12 +15207,12 @@
     {
       "id": "com.pomona.circuit",
       "name": "自动化连线面板 · Circuit",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Circuit tweak for 08 效率与手势 on iOS 27. / Твик Circuit для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Circuit 插件。",
       "section": "08 效率与手势",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.circuit-0.2.0-zh1.json?v=ca30828e",
-      "sha256": "ca30828e14097a31d24b4307724aaeb3ca65ad8de0ab5a7d3b6f1d1ee067c484",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.circuit-0.3.0-zh1.json?v=d2dfa278",
+      "sha256": "d2dfa2781bca95016820cf88ef1c578f0f092028ed6cdda2ef56d12816496bac",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.circuit.png"
     },
     {
@@ -14194,6 +15261,17 @@
       "sha256": "549c03817b470878346fbb8d27e762f169838d5350f59d2c3f6c71aadcf52807",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.yan.autoscroll.alipay.png",
       "app": "com.alipay.iphoneclient"
+    },
+    {
+      "id": "com.pomona.iconbloom",
+      "name": "自定义图标照片 · IconBloom",
+      "version": "0.2.0-zh1",
+      "author": "Pomona · 007over汉化",
+      "description": "Iconbloom tweak for 03 主屏幕 on iOS 27. / Твик Iconbloom для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Iconbloom 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.iconbloom-0.2.0-zh1.json?v=e3c9b553",
+      "sha256": "e3c9b55367de29e399efc54e79ecad61fa317e8ae7cc0baca4900abcf48f13d7",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.iconbloom.png"
     },
     {
       "id": "com.martinn000.freepip",
@@ -14407,6 +15485,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/dev.0ruka.crt.png"
     },
     {
+      "id": "com.long.watchboth27",
+      "name": "解锁通知同步 Watch · WatchBoth 27",
+      "version": "0.1.0-zh1",
+      "author": "Long · 007over汉化",
+      "description": "Watchboth27 tweak for 02 锁屏与通知 on iOS 27. / Твик Watchboth27 для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Watchboth27 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.long.watchboth27-0.1.0-zh1.json?v=9fcbf02f",
+      "sha256": "9fcbf02fb7db03c470db70233ae6310e266984224495d51d68c50d831c3e92b8",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.long.watchboth27.png"
+    },
+    {
       "id": "com.wgj.touchdot",
       "name": "触摸圆点 · TouchDot",
       "version": "0.3.3",
@@ -14432,12 +15521,12 @@
     {
       "id": "com.exlon360.exlonmanager",
       "name": "设备管理 · 三指设备管理器 · ExlonManager",
-      "version": "1.2.0-zh1",
+      "version": "1.3.0-zh1",
       "author": "Exlon360 · 007over汉化",
       "description": "Exlonmanager tweak for 09 系统工具 on iOS 27. / Твик Exlonmanager для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Exlonmanager 插件。",
       "section": "09 系统工具",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.exlonmanager-1.2.0-zh1.json?v=1315750d",
-      "sha256": "1315750dc1b0899282ff76365b9aba4c950676d6511fc03cb92a822fd653c53a",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.exlonmanager-1.3.0-zh1.json?v=cb48f438",
+      "sha256": "cb48f438fac3d78926f320e1576fc25ff15117b0c5b954f4c8250ce68ccada41",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.exlonmanager.png"
     },
     {
@@ -14462,6 +15551,30 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.trueblackmodals-1.0.0-zh1.json?v=6c51fc4c",
       "sha256": "6c51fc4c224ae629dff2e166561109f5ed73378dca7feda0ef5b50e7bac0ed32",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.trueblackmodals.png",
+      "app": "com.apple.Preferences"
+    },
+    {
+      "id": "com.exlon360.retro95windowchrome",
+      "name": "设置外观 · 复古95窗口 · Retro95WindowChrome",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Retro95Windowchrome tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Retro95Windowchrome для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Retro95Windowchrome 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.retro95windowchrome-1.0.0-zh1.json?v=18440eea",
+      "sha256": "18440eeacc08cd0936afbf3c44357344a5247d0e2c1b53d02430aa2b81a8c917",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.retro95windowchrome.png",
+      "app": "com.apple.Preferences"
+    },
+    {
+      "id": "com.exlon360.settingsneonicons",
+      "name": "设置外观 · 霓虹图标描边 · SettingsNeonIcons",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Settingsneonicons tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Settingsneonicons для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Settingsneonicons 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.settingsneonicons-1.0.0-zh1.json?v=9c210723",
+      "sha256": "9c210723699db0d10e87b7cdc06da84d10f3e2957ae2faf28208ae49fae18480",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.settingsneonicons.png",
       "app": "com.apple.Preferences"
     },
     {
@@ -14490,12 +15603,12 @@
     {
       "id": "com.libraryhome.tweak",
       "name": "资源库主屏幕 · Library Home",
-      "version": "1.22-zh1",
+      "version": "1.23-zh1",
       "author": "Me（backroom-app）· 007over汉化",
       "description": "Tweak tweak for 99 特殊 · 实验/损坏/慎用 on iOS 27. / Твик Tweak для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Tweak 插件。",
       "section": "99 特殊 · 实验/损坏/慎用",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.libraryhome.tweak-1.22-zh1.json?v=a069d5fb",
-      "sha256": "a069d5fb0b48a25cc7cd92c11e736c6c142e393b59c926a2a98c3c7a585b7de7",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.libraryhome.tweak-1.23-zh1.json?v=f4170d01",
+      "sha256": "f4170d01a3146e58b568d54dc658258331cf1144bbe370c73df83f2e81db0a79",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.libraryhome.tweak.png"
     },
     {
@@ -14679,12 +15792,12 @@
     {
       "id": "com.pomona.rewind",
       "name": "通知时光回溯 · Rewind",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Rewind tweak for 02 锁屏与通知 on iOS 27. / Твик Rewind для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Rewind 插件。",
       "section": "02 锁屏与通知",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.rewind-0.2.0-zh1.json?v=cb77391d",
-      "sha256": "cb77391da017a7aede7d6eeade2aec9d8592b96c6c784782e69d728e8e0c7d22",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.rewind-0.3.0-zh1.json?v=ee615759",
+      "sha256": "ee61575950d70b90a737d6725aa3749d82e49f60e7a5477dcbf8eadf1fa23747",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.rewind.png"
     },
     {
@@ -14763,6 +15876,28 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/my.id.eskaseptian.axonrebornlite-1.3.3-zh1.json?v=eff93db6",
       "sha256": "eff93db64d1a7c8aa83c65d29ecf06200319759722e1602e89114a478321e68d",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/my.id.eskaseptian.axonrebornlite.png"
+    },
+    {
+      "id": "com.exlon360.typewriternotifs",
+      "name": "通知横幅 · 打字机显现 · TypewriterNotifs",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Typewriternotifs tweak for 02 锁屏与通知 on iOS 27. / Твик Typewriternotifs для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Typewriternotifs 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.typewriternotifs-1.0.0-zh1.json?v=ccb958ce",
+      "sha256": "ccb958ce47fe5c2022335fe051a94b0b223be9bf1a67cdd3bea265f93fbad985",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.typewriternotifs.png"
+    },
+    {
+      "id": "com.exlon360.glownotifbanners",
+      "name": "通知横幅 · 霓虹光晕描边 · GlowNotifBanners",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Glownotifbanners tweak for 02 锁屏与通知 on iOS 27. / Твик Glownotifbanners для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Glownotifbanners 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.glownotifbanners-1.0.0-zh1.json?v=394a9a4e",
+      "sha256": "394a9a4e936f846d8628bfae785f12165187696a1b759d3703c4c51f06732f8a",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.glownotifbanners.png"
     },
     {
       "id": "com.diditweaks.bannerbounce",
@@ -14957,12 +16092,12 @@
     {
       "id": "com.pomona.nextalarm",
       "name": "锁屏下个闹钟 · NextAlarm",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Nextalarm tweak for 02 锁屏与通知 on iOS 27. / Твик Nextalarm для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Nextalarm 插件。",
       "section": "02 锁屏与通知",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.nextalarm-0.2.0-zh1.json?v=baea0ffd",
-      "sha256": "baea0ffde648b4c921c58c6d2eb5ee4c2a51282e1bf41f1518614f3833fef57e",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.nextalarm-0.3.0-zh1.json?v=deeffddf",
+      "sha256": "deeffddfa3c1ea6dd0d5b5fc3b4e608b69e3f305e4fd694a4d5a6b5dd6ae4775",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.nextalarm.png"
     },
     {
@@ -15034,12 +16169,12 @@
     {
       "id": "com.pomona.diorama",
       "name": "锁屏微缩世界 · Diorama",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Diorama tweak for 02 锁屏与通知 on iOS 27. / Твик Diorama для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Diorama 插件。",
       "section": "02 锁屏与通知",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.diorama-0.2.0-zh1.json?v=5b67d998",
-      "sha256": "5b67d998d10dcf61eb10645ee8b75b3780882d5fdf4cd84342b54e266cba5e1b",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.diorama-0.3.0-zh1.json?v=1aaf6280",
+      "sha256": "1aaf6280ad01628919181ca7e78b6b34a3928aa3b795fcb523a773efb40e0680",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.diorama.png"
     },
     {
@@ -15200,12 +16335,12 @@
     {
       "id": "com.abs571.fanhuadate",
       "name": "锁屏时钟 · 繁华日期",
-      "version": "2.0.2",
+      "version": "2.0.4",
       "author": "Muse",
       "description": "Fanhuadate tweak for 02 锁屏与通知 on iOS 27. / Твик Fanhuadate для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Fanhuadate 插件。",
       "section": "02 锁屏与通知",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.abs571.fanhuadate-2.0.2.json?v=21c0fa9e",
-      "sha256": "21c0fa9e241e8f45602c4f2b610b82d60c39c56d2609f01c2866adfef0634109",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.abs571.fanhuadate-2.0.4.json?v=a7d7bae1",
+      "sha256": "a7d7bae1ef5bb70fe362b3ab86ac809b7132ad521d73035c7a1fa4e6ee12b44a",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.abs571.fanhuadate.png"
     },
     {
@@ -15295,6 +16430,127 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.trouplei.conurelocklyrics-2.8-zh1.json?v=267a4f22",
       "sha256": "267a4f22b1fdf4a2a546d43dad340aa2c33f1eb34924b3323962f74d77a84954",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.trouplei.conurelocklyrics.png"
+    },
+    {
+      "id": "com.exlon360.spookyfoglock",
+      "name": "锁屏特效 · 幽雾弥漫 · SpookyFogLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Spookyfoglock tweak for 02 锁屏与通知 on iOS 27. / Твик Spookyfoglock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Spookyfoglock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.spookyfoglock-1.0.0-zh1.json?v=aec5bd46",
+      "sha256": "aec5bd469660e4ff32b856fdf49fc11b457b619a56071bcaaaba672d93fad98c",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.spookyfoglock.png"
+    },
+    {
+      "id": "com.exlon360.rainbowchargingwave",
+      "name": "锁屏特效 · 彩虹充电波浪 · RainbowChargingWave",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Rainbowchargingwave tweak for 02 锁屏与通知 on iOS 27. / Твик Rainbowchargingwave для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Rainbowchargingwave 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.rainbowchargingwave-1.0.0-zh1.json?v=217b0837",
+      "sha256": "217b0837194990b237630178fad89b742400c4198811bd5cb05cf999bc65365e",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.rainbowchargingwave.png"
+    },
+    {
+      "id": "com.exlon360.glitchclock",
+      "name": "锁屏特效 · 故障时钟 · GlitchClock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Glitchclock tweak for 02 锁屏与通知 on iOS 27. / Твик Glitchclock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Glitchclock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.glitchclock-1.0.0-zh1.json?v=146fba8f",
+      "sha256": "146fba8fbb02cad8fc8e2728e8f1523323064574ee9719888182832e3e09582d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.glitchclock.png"
+    },
+    {
+      "id": "com.exlon360.cozycandlelock",
+      "name": "锁屏特效 · 温馨烛火 · CozyCandleLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Cozycandlelock tweak for 02 锁屏与通知 on iOS 27. / Твик Cozycandlelock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Cozycandlelock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.cozycandlelock-1.0.0-zh1.json?v=442ae5df",
+      "sha256": "442ae5dfd2d934f9d28ef4a28d2fed886d8dc7597f8ec691d23cef98d256a898",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.cozycandlelock.png"
+    },
+    {
+      "id": "com.exlon360.customlockglyph",
+      "name": "锁屏特效 · 自定义像素锁图标 · CustomLockGlyph",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Customlockglyph tweak for 02 锁屏与通知 on iOS 27. / Твик Customlockglyph для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Customlockglyph 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.customlockglyph-1.0.0-zh1.json?v=367b19be",
+      "sha256": "367b19bea5b39eb8efa55d45de4ea5dcb9a76c114c63161582a482902a8ee146",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.customlockglyph.png"
+    },
+    {
+      "id": "com.exlon360.fireflieslock",
+      "name": "锁屏特效 · 萤火虫 · FirefliesLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Fireflieslock tweak for 02 锁屏与通知 on iOS 27. / Твик Fireflieslock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Fireflieslock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.fireflieslock-1.0.0-zh1.json?v=b9c79d24",
+      "sha256": "b9c79d24aa30a3ca8ca9d79ff3e711bf17278538feac2d4877cf4726d1f865e3",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.fireflieslock.png"
+    },
+    {
+      "id": "com.exlon360.vaporwavesunset",
+      "name": "锁屏特效 · 蒸汽波落日 · VaporwaveSunset",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Vaporwavesunset tweak for 02 锁屏与通知 on iOS 27. / Твик Vaporwavesunset для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Vaporwavesunset 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.vaporwavesunset-1.0.0-zh1.json?v=c224fca1",
+      "sha256": "c224fca10bfeecf4b27566edadddb991969c3d24426e31e788a735adaa3f44f2",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.vaporwavesunset.png"
+    },
+    {
+      "id": "com.exlon360.shatterunlock",
+      "name": "锁屏特效 · 解锁碎玻璃 · ShatterUnlock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Shatterunlock tweak for 02 锁屏与通知 on iOS 27. / Твик Shatterunlock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Shatterunlock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.shatterunlock-1.0.0-zh1.json?v=9b500651",
+      "sha256": "9b500651a794debc1fe005b23395757b9cd3a6096ed4e32f22824625f7da5c5d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.shatterunlock.png"
+    },
+    {
+      "id": "com.exlon360.cybergridlock",
+      "name": "锁屏特效 · 赛博透视网格 · CyberGridLock",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Cybergridlock tweak for 02 锁屏与通知 on iOS 27. / Твик Cybergridlock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Cybergridlock 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.cybergridlock-1.0.0-zh1.json?v=487dff5f",
+      "sha256": "487dff5fc13cfc31087fd17d0ac356e0d00df6f18efb61104fd126c2160c76cb",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.cybergridlock.png"
+    },
+    {
+      "id": "com.exlon360.raindropglass",
+      "name": "锁屏特效 · 雨滴玻璃 · RaindropGlass",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Raindropglass tweak for 02 锁屏与通知 on iOS 27. / Твик Raindropglass для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Raindropglass 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.raindropglass-1.0.0-zh1.json?v=b5cf3059",
+      "sha256": "b5cf3059cbdd286f7c8e07bba79e9bef75515b3c6daa03453550228941ff2d0d",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.raindropglass.png"
+    },
+    {
+      "id": "com.exlon360.radarsweephud",
+      "name": "锁屏特效 · 雷达扫描 HUD · RadarSweepHUD",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Radarsweephud tweak for 02 锁屏与通知 on iOS 27. / Твик Radarsweephud для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Radarsweephud 插件。",
+      "section": "02 锁屏与通知",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.radarsweephud-1.0.0-zh1.json?v=f7db2334",
+      "sha256": "f7db2334d5850e160f3133c55687f786cd18e5aa4d77679f3ef009de1572dcaf",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.radarsweephud.png"
     },
     {
       "id": "com.diditweaks.lockbattery",
@@ -15387,12 +16643,12 @@
     {
       "id": "com.pomona.stackbar",
       "name": "锁屏通知图标栏 · StackBar",
-      "version": "0.2.0-zh1",
+      "version": "0.3.0-zh1",
       "author": "Pomona · 007over汉化",
       "description": "Stackbar tweak for 02 锁屏与通知 on iOS 27. / Твик Stackbar для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Stackbar 插件。",
       "section": "02 锁屏与通知",
-      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.stackbar-0.2.0-zh1.json?v=f2d80e02",
-      "sha256": "f2d80e028e590f1890369bb0ae8b77b2e4d3ddfdcda9639d183f6a0d9a7ee872",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.stackbar-0.3.0-zh1.json?v=a86f9dce",
+      "sha256": "a86f9dce98873f0e47a793c1fd8a7a89274b385b3cdb943be06021ed5295762b",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.stackbar.png"
     },
     {
@@ -15941,6 +17197,17 @@
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.nodock.png"
     },
     {
+      "id": "com.pomona.baredock",
+      "name": "隐藏 Dock 背景 · BareDock",
+      "version": "0.5.0-zh1",
+      "author": "Pomona · 007over汉化",
+      "description": "Baredock tweak for 04 程序坞与多任务 on iOS 27. / Твик Baredock для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Baredock 插件。",
+      "section": "04 程序坞与多任务",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.pomona.baredock-0.5.0-zh1.json?v=c74cc896",
+      "sha256": "c74cc8960dd3c15fa3f4b163cd8e9b1b928f5d3dc107e9ace962acf06c26965f",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.pomona.baredock.png"
+    },
+    {
       "id": "com.diditweaks.nodockdots",
       "name": "隐藏 Dock 页面点 · NoDockDots",
       "version": "1.0-zh1",
@@ -15961,6 +17228,17 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.hidehomebar-1.0-zh1.json?v=cefbd4be",
       "sha256": "cefbd4bee54fa07321ae7576fb389c780a0f8614475e59baf448465c25e035d0",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.hidehomebar.png"
+    },
+    {
+      "id": "com.afnas.badgehider.settings",
+      "name": "隐藏/玻璃角标 · 仅隐藏设置角标版 · GlassBadge",
+      "version": "2.2-zh1",
+      "author": "Afnas · 007over汉化 · 木斯修改",
+      "description": "Settings tweak for 03 主屏幕 on iOS 27. / Твик Settings для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Settings 插件。",
+      "section": "03 主屏幕",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.afnas.badgehider.settings-2.2-zh1.json?v=723bead0",
+      "sha256": "723bead079075395d53e75b02e9abf9c1f9d4d7fa6de211f8e78d0563234cb37",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.afnas.badgehider.settings.png"
     },
     {
       "id": "com.diditweaks.notodayview",
@@ -16525,6 +17803,18 @@
       "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.musiclyricscopy-1.0.0-zh1.json?v=1c4395f3",
       "sha256": "1c4395f35f2003fe4c5f9b61a001d69d2510c341941887eb2eebe2d35b1c7681",
       "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.musiclyricscopy.png",
+      "app": "com.apple.Music"
+    },
+    {
+      "id": "com.exlon360.musicvinylspin",
+      "name": "音乐外观 · 黑胶唱片旋转 · MusicVinylSpin",
+      "version": "1.0.0-zh1",
+      "author": "Exlon360 · 007over汉化",
+      "description": "Musicvinylspin tweak for 06 应用增强 · 其他应用 on iOS 27. / Твик Musicvinylspin для iOS 27 на iOS 27. / 适用于 iOS 27 iOS 27的 Musicvinylspin 插件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.musicvinylspin-1.0.0-zh1.json?v=9d24fc22",
+      "sha256": "9d24fc2282cc0c75b113d7ad5be653d44c736b79841ae982fd26cfaf8c381243",
+      "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.musicvinylspin.png",
       "app": "com.apple.Music"
     },
     {
