@@ -1,6 +1,6 @@
 {
   "name": "Merged JINSB Repo",
-  "description": "1632 unique packages from 43 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 17:30 UTC",
+  "description": "1633 unique packages from 43 repositories • trilingual EN/RU/ZH • sorted by function • updated 2027-01-02 17:45 UTC",
   "packages": [
     {
       "id": "com.johndie.edgelauncher",
@@ -1561,6 +1561,17 @@
       "file": "https://jond-ie.github.io/jinsb-repo/packages/com.johndie.nocameraswipe-1.0.0.json",
       "sha256": "9b0f7350d5f0e0d8dec32a5da27b61a4904849cc124e14241a8aee61535429e4",
       "icon": "https://jond-ie.github.io/jinsb-repo/icons/com.johndie.nocameraswipe.png"
+    },
+    {
+      "id": "com.cla33ic.notitint",
+      "name": "NotiTint",
+      "version": "1.0",
+      "author": "cla33ic",
+      "description": "Tints the glass of each notification with the main color of its app's icon: on the lock screen, in Notification Center, and in banners. / Твик для экрана блокировки на iOS 27. / 适用于 iOS 27 锁屏的插件。",
+      "section": "Lock Screen",
+      "file": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/packages/com.cla33ic.notitint-1.0.json",
+      "sha256": "3ee70a91ecba74da840c750c5cb3df5ceccf67d2b58383bdd6ea4fe7b74b33d7",
+      "icon": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/icons/com.cla33ic.notitint.png"
     },
     {
       "id": "com.tiendz2k.passcodetheme",
