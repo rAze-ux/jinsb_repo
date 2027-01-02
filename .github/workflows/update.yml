@@ -39,6 +39,8 @@ jobs:
         timeout-minutes: 150
         env:
           BUILD_MINUTES: "120"   # stop translating after 2 hours, the next run continues
+          PYTHONUNBUFFERED: "1"  # show the log live
+          TR_DELAY: "1.2"        # seconds between translation requests (Google blocks fast clients)
         run: python build.py
 
       - name: Commit and push if updated
